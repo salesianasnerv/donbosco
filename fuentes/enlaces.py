@@ -6,6 +6,17 @@ WEB = "https://donbosco-nervion.vercel.app/"
 
 # (expresión, destino). El destino puede depender de la etapa: {carnet}.
 REGLAS = [
+    # Cuentos ilustrados de Infantil (profesorado de Infantil)
+    (r"«Mamá Margarita y el pequeño Juan»", "pdf/cuentos-infantil/martes-12-enero-mama-margarita-cuento.pdf"),
+    (r"«El sueño que Juan nunca olvidó»", "pdf/cuentos-infantil/miercoles-13-enero-sueno-de-juan-cuento.pdf"),
+    (r"«Juan dice la verdad»", "pdf/cuentos-infantil/jueves-14-enero-juan-dice-la-verdad-cuento.pdf"),
+    (r"«Juan aprende y comparte»", "pdf/cuentos-infantil/martes-19-enero-juan-aprende-y-comparte-cuento.pdf"),
+    (r"«Juan sigue su camino»", "pdf/cuentos-infantil/miercoles-20-enero-juan-sigue-su-camino-cuento.pdf"),
+    (r"«Laura Vicuña, una amiga que ayuda»", "pdf/cuentos-infantil/viernes-22-enero-laura-vicuna-cuento.pdf"),
+    (r"«El oratorio de Don Bosco»", "pdf/cuentos-infantil/martes-26-enero-oratorio-don-bosco-cuento.pdf"),
+    (r"«Miguel Rúa, juntos ayudamos mejor»", "pdf/cuentos-infantil/miercoles-27-enero-miguel-rua-cuento.pdf"),
+    (r"«Gris, el perro que protege a Don Bosco»", "pdf/cuentos-infantil/jueves-28-enero-gris-cuento.pdf"),
+    (r"«Juan, el pequeño saltimbanqui»", "pdf/cuentos-infantil/viernes-15-enero-juan-saltimbanqui.pdf"),
     (r"(?:su )?carnets? de aprendiz de mago", "recursos/carnets.html?tipo=aprendiz"),
     (r"carnets? de mago", "recursos/carnets.html?tipo=mago"),
     (r"(?:sello del |su |el )?carnet(?: firmado)?", "{carnet}"),

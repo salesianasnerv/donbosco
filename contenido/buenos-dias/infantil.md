@@ -18,9 +18,11 @@ Cuentos cortos, con lámina o con gestos, y una pregunta sencilla. Unos 5 minuto
 
 **Palabra mágica de la semana:** «¡Aquí estoy!».
 
-## Martes 12 · Cuento · Juanito y mamá Margarita
+**Nuestro carnet.** Cada niño recibe su carnet de aprendiz de mago, todavía sin sellos. Esta semana practicamos el primer reto para ser grandes magos, el lápiz bigote: el viernes veremos quién lo supera.
 
-**Cuento.** Juanito vivía en el campo, en una casita de un pueblo de Italia llamado I Becchi. Cuando era muy pequeño, su papá se puso malito y se fue al cielo. Su mamá, que se llamaba Margarita, se quedó sola con sus tres hijos. Trabajaba mucho en el campo, les hacía la comida, los cuidaba cuando estaban malos y, por la noche, rezaba con ellos. Mamá Margarita le enseñó a Juanito que Dios siempre nos ve y siempre nos quiere.
+## Martes 12 · Cuento ilustrado · Mamá Margarita y el pequeño Juan
+
+**Cuento ilustrado:** «Mamá Margarita y el pequeño Juan». Juan nace en una casita de campo, con sus hermanos José y Antonio. Cuando tiene dos años muere su papá, Francisco. Mamá Margarita trabaja en casa y en el campo, confía en Dios y reza con sus hijos a la Virgen. Sus manos trabajan mucho y también acarician; sus brazos fuertes también abrazan. De ella Juan aprende a trabajar, a confiar en Dios y a ayudar a los demás.
 
 **Hablamos.** ¿Quién nos cuida en casa? ¿Qué hacen por nosotros?
 
@@ -28,9 +30,9 @@ Cuentos cortos, con lámina o con gestos, y una pregunta sencilla. Unos 5 minuto
 
 **Reto.** Hoy en casa damos un abrazo y decimos «gracias».
 
-## Miércoles 13 · Cuento con lámina · El sueño de Juanito
+## Miércoles 13 · Cuento ilustrado · El sueño que Juan nunca olvidó
 
-**Cuento.** Una noche, cuando tenía nueve años, Juanito tuvo un sueño. Estaba en un prado con muchos niños que se peleaban y decían palabrotas. Juanito se enfadó y quiso pararlos a puñetazos. Pero apareció un señor vestido de blanco, con la cara llena de luz, que le dijo: «¡Así no! No con golpes, sino con cariño ganarás a estos amigos». Y entonces los niños se convirtieron en animales salvajes… ¡y luego en corderitos tranquilos que seguían a Juanito!
+**Cuento ilustrado:** «El sueño que Juan nunca olvidó». Con nueve años, Juan sueña con muchos niños: unos juegan y otros se pelean, y él también empieza a dar golpes. Jesús, con la cara llena de luz, le dice: «Los golpes hacen daño. Háblales con cariño» y le da una maestra, la Virgen María. Los niños se convierten en animales y luego en cabritos tranquilos. María le dice: «Cuando llegue el momento, lo entenderás». Juan nunca lo olvidó.
 
 **Hablamos.** Cuando alguien se enfada con nosotros, ¿qué hacemos? ¿Pegamos o hablamos con cariño?
 
@@ -38,23 +40,31 @@ Cuentos cortos, con lámina o con gestos, y una pregunta sencilla. Unos 5 minuto
 
 **Reto.** Si hoy me enfado, respiro hondo y hablo bajito.
 
-## Jueves 14 · Canción con gestos · Juanito el saltimbanqui
+## Jueves 14 · Cuento ilustrado · Juan dice la verdad
 
-**Cuento.** A Juanito le encantaba ir a las fiestas de los pueblos. Allí había saltimbanquis: artistas que hacían trucos de magia, malabares y caminaban por una cuerda muy alta. Juanito se fijaba mucho y luego practicaba en casa. ¡Se caía muchas veces, pero lo volvía a intentar! Cuando aprendió, ató una cuerda entre dos árboles e hizo un espectáculo para los niños del pueblo. Antes de empezar, rezaban todos juntos.
+**Cuento ilustrado:** «Juan dice la verdad». Jugando a empujones, Juan y su hermano José tiran la botella de aceite de mamá Margarita y se rompe. José sale corriendo; Juan se aparta de los cristales, espera a su madre y se lo cuenta: «Lo siento mucho». Mamá se enfada, pero le agradece que diga la verdad, y lo perdona con un abrazo.
 
-**Hacemos.** Imitamos al equilibrista: caminamos por una línea del suelo con los brazos abiertos. Cantamos una canción alegre con gestos.
+**Hablamos.** Cuando rompemos algo o nos equivocamos, ¿qué podemos hacer? (Decir la verdad, pedir perdón y pedir ayuda a un mayor).
 
-**Rezamos.** Jesús, quiero aprender cosas nuevas para hacer felices a los demás.
+**Rezamos.** Jesús, ayúdame a decir siempre la verdad y a pedir perdón.
 
-## Viernes 15 · Oración · Bienvenidos a la Escuela de magia
+**Reto.** Si hoy me equivoco, lo digo y pido perdón.
 
-**Recordamos.** Esta semana hemos conocido a Juanito: su mamá, su sueño y sus trucos.
+## Viernes 15 · Buenos días completo · Juan, el pequeño saltimbanqui
 
-**Presentamos la Escuela.** Somos aprendices de mago, como Juanito, que aprendía mirando. Cada uno recibe su carnet de aprendiz de mago.
+**Buenos días completo:** «Juan, el pequeño saltimbanqui», para leer o proyectar.
 
-**Rezamos.** Gracias, Jesús, por mis compañeros. Cada uno tiene algo bonito.
+**Introducción.** Hoy descubrimos cómo Juan compartía sus juegos y su alegría, y hablaba de Jesús a sus amigos.
 
-**Sello.** ¿Hemos dicho cosas bonitas a los compañeros? ¡Primer sello del carnet!
+**Cuento.** A Juan le encantaba ir a la feria a mirar a los saltimbanquis. En casa practicaba una y otra vez y, aunque los juegos no le salían, tenía paciencia. Un día preparó una función en un prado, entre dos perales. Antes de empezar invitó a sus amigos a rezar y cantar, y les contó una historia de Jesús que había oído en la iglesia. Después, malabares y trucos con pelotas. Les pedía decir la verdad, hablar bien de los demás y usar palabras amables. Al terminar, rezaban un Ave María.
+
+**Reflexión.** ¿Qué hacía Juan cuando un juego no le salía? ¿De quién hablaba Juan a sus amigos? ¿Qué podemos hacer para alegrar a los demás?
+
+**Rezamos.** María, ayúdanos a compartir nuestra alegría, a hablar con cariño y a tener paciencia cuando aprendemos algo nuevo. Gracias por nuestros amigos.
+
+**Primer reto para ser grandes magos: el lápiz bigote.** Hoy comprobamos quién ha superado la primera prueba del carnet de aprendiz de mago: un lápiz sin punta entre la nariz y el labio de arriba, ponemos morritos y lo sujetamos unos segundos sin manos. Todos podemos seguir intentándolo y celebramos lo que hemos practicado.
+
+**Sello.** ¡Primer sello del carnet!
 
 # Semana 2 · Juan, un chico alegre (adolescencia y juventud)
 
@@ -70,21 +80,23 @@ Cuentos cortos, con lámina o con gestos, y una pregunta sencilla. Unos 5 minuto
 
 **Palabra mágica de la semana:** «¡Te ayudo!».
 
-## Martes 19 · Cuento · Juan quiere aprender
+## Martes 19 · Cuento ilustrado · Juan aprende y comparte
 
-**Cuento.** Juan quería ser sacerdote, pero su familia era pobre y no podía ir al colegio. Entonces se fue a trabajar a una granja. Cuidaba las vacas y, cuando tenía un ratito, se sentaba debajo de un árbol a leer un libro. Un día conoció a un sacerdote mayor, don Calosso, que le dijo: «Yo te enseñaré». ¡Qué contento se puso Juan!
+**Cuento ilustrado:** «Juan aprende y comparte». En casa de Juan había poco dinero, pero se compartía: si alguien llamaba con hambre, mamá Margarita le daba sopa y pan. A Juan le encantaba aprender y leía bajo un árbol mientras cuidaba las vacas. Su hermano Antonio se enfadaba al verlo con libros, así que con doce años mamá Margarita le preparó ropa, dos libros y un pan, y lo acogió la familia Moglia, en cuya granja trabajaba y por la noche seguía leyendo.
 
-**Hablamos.** ¿Quién nos enseña cosas a nosotros? ¿Nos gusta aprender?
+**Hablamos.** ¿Qué compartimos en casa y en clase? ¿Quién nos enseña cosas a nosotros?
 
-**Rezamos.** Gracias, Jesús, por las personas que me enseñan.
+**Rezamos.** Gracias, Jesús, por las personas que me enseñan. Ayúdame a compartir lo que tengo.
 
-## Miércoles 20 · Juego · El club de la alegría
+## Miércoles 20 · Cuento ilustrado y juego · Juan sigue su camino
 
-**Cuento.** Juan se fue a estudiar a una ciudad que se llamaba Chieri. Allí formó con sus amigos un club: ¡la Sociedad de la Alegría! Las normas eran estar siempre alegres, portarse bien y hacer bien las tareas.
+**Cuento ilustrado:** «Juan sigue su camino». Con catorce años Juan conoce a don Calosso, un sacerdote mayor que se sorprende de todo lo que recuerda y empieza a darle clases. Un año después don Calosso muere y Juan llora mucho, pero con la ayuda de su madre sigue estudiando: aprende a coser, a tocar un instrumento y a trabajar en talleres, y se va a estudiar a Chieri. En sueños, la Virgen le dice: «Sé humilde y fuerte».
 
-**Jugamos.** Un juego alegre en el que nadie pierde: por ejemplo, pasar una sonrisa de uno en uno por toda la clase.
+**Y además.** En Chieri, Juan formó con sus amigos la Sociedad de la Alegría: estar siempre alegres, portarse bien y hacer bien las tareas.
 
-**Rezamos.** Jesús, quiero estar alegre y hacer felices a los demás.
+**Jugamos.** Un juego alegre en el que nadie pierde: pasar una sonrisa de uno en uno por toda la clase.
+
+**Rezamos.** Jesús, quiero aprender paso a paso, con esfuerzo y alegría.
 
 ## Jueves 21 · Cuento · Un buen amigo
 
@@ -94,13 +106,15 @@ Cuentos cortos, con lámina o con gestos, y una pregunta sencilla. Unos 5 minuto
 
 **Rezamos.** Jesús, gracias por mis amigos. Ayúdame a ser un buen amigo.
 
-## Viernes 22 · Cuento breve · Laura Vicuña
+## Viernes 22 · Cuento ilustrado · Laura Vicuña, una amiga que ayuda
 
-*Hoy es breve, porque vienen los mayores.*
+*Hoy vienen los mayores: si hace falta, se lee el cuento más corto.*
 
-**Cuento.** Laura era una niña de Chile que vivía en un colegio de las Hijas de María Auxiliadora, las mismas hermanas de nuestro colegio. Quería muchísimo a su mamá y rezaba mucho por ella. Le dijo a Jesús que le daba todo su amor para que su mamá fuera feliz. Hoy es su fiesta.
+**Cuento ilustrado:** «Laura Vicuña, una amiga que ayuda». Tras morir su padre, Laura, su madre Mercedes y su hermana Amanda se van de Chile a Argentina. En el colegio de las salesianas, las mismas hermanas de nuestro colegio, las reciben con cariño. Laura ayuda con cosas pequeñas: acompañar a una niña sola, compartir, ayudar a una compañera. Quería muchísimo a su mamá y rezaba por ella. Hoy es su fiesta.
 
-**Rezamos.** Beata Laura, enséñanos a querer mucho a nuestra familia.
+**Hablamos.** ¿A quién puedo ayudar hoy?
+
+**Rezamos.** Beata Laura, enséñanos a querer mucho a nuestra familia y a ayudar con gestos pequeños.
 
 **Sello.** ¡Hoy vienen los mayores a enseñarnos algo y nos ponen el segundo sello!
 
@@ -118,23 +132,27 @@ Cuentos cortos, con lámina o con gestos, y una pregunta sencilla. Unos 5 minuto
 
 **Palabra mágica de la semana:** «¡Sonríe!».
 
-## Martes 26 · Cuento · Bartolomé, el primer amigo
+## Martes 26 · Cuento ilustrado · El oratorio de Don Bosco
 
-**Cuento.** Un día, en una iglesia, Don Bosco vio a un chico al que el sacristán estaba echando a escobazos. Don Bosco le dijo: «Ven, no te asustes. ¿Cómo te llamas?». «Bartolomé». «¿Sabes leer?». «No». «¿Y silbar?». «¡Eso sí!», dijo sonriendo. Y se hicieron amigos. Al domingo siguiente, Bartolomé trajo a más amigos, y luego más y más…
+**Cuento ilustrado:** «El oratorio de Don Bosco». Don Bosco ve en un rincón de la iglesia a Bartolomé, solo y triste. Bartolomé no sabe leer ni cantar, pero ¡sabe silbar! Rezan juntos un Ave María y Don Bosco lo invita a volver el domingo con sus amigos. Cada vez llegan más chicos: juegan, aprenden, escuchan historias de Jesús y nadie se queda solo. Así empieza el oratorio.
 
-**Hablamos.** ¿Hay alguien que esté solo en el patio? ¿Cómo podemos hacernos amigos?
+**Hablamos.** ¿Hay alguien que esté solo en el patio? ¿Cómo podemos hacerle sitio?
 
 **Rezamos.** Jesús, que nadie esté solo en mi clase.
 
-## Miércoles 27 · Canción · La casa de la alegría
+## Miércoles 27 · Cuento ilustrado y canción · Miguel Rúa, juntos ayudamos mejor
 
-**Cuento.** Don Bosco hizo una casa enorme para los niños que no tenían familia. Mamá Margarita se fue a vivir con ellos y les hacía la comida y les cosía la ropa. Allí jugaban, aprendían, rezaban y, sobre todo, ¡estaban muy alegres!
+**Cuento ilustrado:** «Miguel Rúa, juntos ayudamos mejor». Miguel tiene ocho años y su papá ha muerto hace poco. Don Bosco reparte medallas y, cuando le llega el turno, ya no quedan. Le da la mano y le dice: «Miguel, nosotros dos lo haremos todo a medias». Miguel se siente querido; de mayor ayudó mucho a Don Bosco y siguió su obra al frente de la familia salesiana.
+
+**Hablamos.** ¿Qué podemos hacer «a medias» con un amigo? (Recoger, compartir, acompañar…)
 
 **Cantamos.** Una canción alegre del colegio.
 
-**Rezamos.** Gracias, Jesús, por nuestro colegio, que también es casa de alegría.
+**Rezamos.** Gracias, Jesús, por nuestro colegio, que es casa de alegría. Ayúdanos a ayudar juntos.
 
-## Jueves 28 · Oración · ¡Graduación de aprendices de mago!
+## Jueves 28 · Cuento ilustrado y oración · ¡Graduación de aprendices de mago!
+
+**Cuento ilustrado (corto):** «Gris, el perro que protege a Don Bosco». Cuando Don Bosco volvía de noche al oratorio aparecía un perro grande y gris que lo acompañaba; una noche de niebla lo defendió de dos hombres que querían hacerle daño. Cuando tenemos miedo, podemos pedir ayuda a un adulto que nos quiera.
 
 **Recordamos.** Juanito, Juan y Don Bosco: un niño que aprendía, un chico alegre y un sacerdote amigo de los niños.
 
