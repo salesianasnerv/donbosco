@@ -266,9 +266,9 @@ ESO, Bachillerato y CCFF preparan en la hora de tutoría del **viernes 15** algo
 
 Como la tutoría del 15 es solo una hora, conviene que el profesorado tenga antes una ficha con ideas y herramientas gratuitas, y que los grupos puedan terminar durante la semana del 18.
 
-## Parte 3 · Concurso de la Escuela de magia
+## Parte 3 · Concurso «Abracadabra»
 
-Un concurso para todo el colegio, con una propuesta distinta en cada etapa. Los trabajos se entregan a Pastoral hasta el martes 26 y los ganadores se anuncian en el Buenos días del jueves 28.
+«Abracadabra» es el concurso para todo el colegio, con una propuesta distinta en cada etapa. Los trabajos se entregan a Pastoral hasta el martes 26 y los ganadores se anuncian en el Buenos días del jueves 28.
 
 | Etapa | Modalidad | Participación |
 | --- | --- | --- |
