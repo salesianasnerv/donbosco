@@ -39,3 +39,5 @@ footer{text-align:center;padding:24px;background:#fff;border-top:4px solid var(-
 footer img{height:40px}
 @media (max-width:760px){.portada{grid-template-columns:1fr}.cartel{max-width:300px}.tarjeta{padding:4px 16px 14px}}
 .cita{font-style:italic;margin:.3em 0 0;opacity:.9}
+h3{font-family:Kalam,cursive;font-size:1.45rem;color:var(--asfalto);margin:1.4em 0 .3em;padding-top:.6em;border-top:2px dashed #e6e0d4}
+td:first-child{white-space:nowrap;font-weight:600}
