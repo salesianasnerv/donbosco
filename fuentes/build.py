@@ -113,6 +113,42 @@ def recursos():
             f'<div class="recursos">{tarjetas}</div>')
 
 
+TIPOS = {"equipo": "Equipo de Pastoral", "bbdd": "Buenos días", "magia": "Escuela de magia",
+         "concurso": "Concurso", "deco": "Decoración", "fiesta": "Fiesta"}
+
+def calendario():
+    """Calendario de organización a partir de contenido/calendario.md."""
+    texto = re.sub(r"<!--.*?-->", "", leer("calendario.md"), flags=re.S)
+    dias = {}
+    for bloque in re.split(r"^# ", texto, flags=re.M)[1:]:
+        cab, *lineas = bloque.strip().split("\n")
+        items = []
+        for l in lineas:
+            m = re.match(r"-\s*(\w+)\s*\|\s*(.+)", l.strip())
+            if m:
+                items.append((m.group(1), m.group(2)))
+        dias[cab.split("·")[0].strip()] = (cab.split("·")[1].strip() if "·" in cab else "", items)
+    def chips(items):
+        return "".join(f'<li class="oc-{t}">{html.escape(x)}</li>' for t, x in items)
+    out = '<h2>Calendario para organizarnos</h2><div class="org-leyenda">' + "".join(
+        f'<span class="oc-{k}">{v}</span>' for k, v in TIPOS.items() if k != "fiesta") + '</div>'
+    out += '<div class="org-previo">'
+    for k in ("antes", "vuelta"):
+        if k in dias:
+            out += f'<div class="org-bloque"><h3>{html.escape(dias[k][0])}</h3><ul>{chips(dias[k][1])}</ul></div>'
+    out += '</div><div class="org-cal"><div class="org-h"><span></span><span>Lunes</span><span>Martes</span><span>Miércoles</span><span>Jueves</span><span>Viernes</span></div>'
+    nombres = ["lun", "mar", "mié", "jue", "vie"]
+    for n, inicio in ((1, 11), (2, 18), (3, 25)):
+        out += f'<div class="org-w w{n}"><span class="org-n">{n}ª<small>semana</small></span>'
+        for d in range(inicio, inicio + 5):
+            items = dias.get(str(d), ("", []))[1]
+            cls = " fiesta" if d == 29 else ""
+            out += (f'<div class="org-d{cls}"><b><small>{nombres[d - inicio]}</small> {d}</b>'
+                    f'<ul>{chips(items)}</ul></div>')
+        out += '</div>'
+    return out + '</div>'
+
+
 nav, paneles = [], []
 for clave, nombre, carpeta, etapas in PESTANAS:
     nav.append(f'<a href="#{clave}" data-tab="{clave}">{html.escape(nombre)}</a>')
@@ -120,6 +156,7 @@ for clave, nombre, carpeta, etapas in PESTANAS:
         cuerpo = recursos()
     elif carpeta is None:
         cuerpo = (f'<section class="tarjeta">{md(leer("hilo.md"))}</section>'
+                  f'<section class="tarjeta org" id="calendario">{calendario()}</section>'
                   f'<section class="tarjeta"><h2>Organización y materiales</h2>{md(leer("organizacion.md"))}</section>')
     else:
         sub = "".join(f'<a href="#{clave}/{e}" data-sub="{e}">{html.escape(n)}</a>' for e, n in etapas)

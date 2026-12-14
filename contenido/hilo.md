@@ -20,12 +20,3 @@ La campaña tiene tres partes que van en paralelo del 11 al 28 de enero de 2027 
 | Maestros de magos | ESO, Bachillerato y CCFF | De sacerdote, Don Bosco enseñó a otros a educar y fundó los salesianos y, con Madre Mazzarello, las Hijas de María Auxiliadora (sacerdote y fundador) | Diploma de maestro de magos al presentar su trabajo el día 22 |
 
 El lema une los tres grados: aprender, practicar y enseñar, siempre para alegrar a otros. El carnet o el diploma es el único símbolo de la campaña; no hay más símbolos de aula.
-
-**Calendario.**
-
-| Semana | Días lectivos | Buenos días: vida de Don Bosco | Escuela de magia |
-| --- | --- | --- | --- |
-| 1ª | 11–15 ene (5 días) | Infancia: I Becchi, mamá Margarita, el sueño de los nueve años, el pequeño saltimbanqui | Viernes 15: los mayores crean en tutoría |
-| 2ª | 18–22 ene (5 días) | Adolescencia y juventud: Moglia, Chieri, la Sociedad de la Alegría, el seminario | Viernes 22: los mayores bajan a Infantil y Primaria |
-| 3ª | 25–28 ene (4 días) | Sacerdote y fundador: el Oratorio, Valdocco, los salesianos, Madre Mazzarello y las Hijas de María Auxiliadora | Jueves 28: cierre en clase, carnets y ganadores del concurso |
-| Fiesta | Viernes 29 ene | Fiesta de Don Bosco (su día litúrgico, el 31, cae en domingo) | Eucaristía y pasacalles, organizados por la comisión de fiestas |

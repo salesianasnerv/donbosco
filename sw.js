@@ -1,5 +1,5 @@
 // Generado por fuentes/generar_sw.py: no editar a mano.
-const VERSION = "donbosco-v5";
+const VERSION = "donbosco-v6";
 const ARCHIVOS = [
   "./",
   "./index.html",
@@ -10,6 +10,7 @@ const ARCHIVOS = [
   "./js/pestanas.js",
   "./js/pwa.js",
   "./recursos/carnets.html",
+  "./recursos/carteles.html",
   "./recursos/concurso.html",
   "./recursos/diploma.html",
   "./recursos/laminas.html",

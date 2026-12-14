@@ -149,3 +149,34 @@ a.cal-d:hover{transform:translateY(-2px);box-shadow:0 6px 16px -8px rgba(0,0,0,.
   .dl.sm{margin-left:0}
 }
 @media print{.tabs,.hero,.etapas,.pie,.totop,.dlbar,.cal,.dl,details.intro,.instalar{display:none}.day{break-inside:avoid}}
+
+/* Calendario de organización (Hilo conductor) */
+.org h2{margin-top:0}
+.org-leyenda{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
+.org-leyenda span,.org li{--t:var(--azul)}
+.org-leyenda span{font:600 .78rem var(--f-display);padding:3px 10px;border-radius:99px;background:color-mix(in srgb,var(--t) 16%,#fff);border-left:4px solid var(--t)}
+.oc-equipo{--t:#1d2c33!important}.oc-bbdd{--t:#3490b0!important}.oc-magia{--t:#ee712a!important}.oc-concurso{--t:#b6bc00!important}.oc-deco{--t:#ffc000!important}.oc-fiesta{--t:#22708c!important}
+.org ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px}
+.org li{font-size:.76rem;line-height:1.25;padding:4px 7px;border-radius:7px;background:color-mix(in srgb,var(--t) 13%,#fff);border-left:3px solid var(--t)}
+.org-previo{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
+.org-bloque{border:1px dashed var(--line);border-radius:12px;padding:10px 12px}
+.org-bloque h3{font:700 .95rem var(--f-display);margin:0 0 8px}
+.org-cal{display:flex;flex-direction:column;gap:6px}
+.org-h,.org-w{display:grid;grid-template-columns:3.4em repeat(5,minmax(0,1fr));gap:6px}
+.org-h span{font:700 .72rem var(--f-display);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-align:center}
+.org-n{font:800 1.05rem var(--f-display);display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:10px;color:#fff;background:var(--c)}
+.org-n small{font-size:.6rem;font-weight:600;opacity:.9}
+.org-w.w1{--c:var(--azul)}.org-w.w2{--c:var(--verde-ink)}.org-w.w3{--c:var(--naranja)}
+.org-d{border:1px solid var(--line);border-radius:10px;padding:7px;background:var(--surface);min-height:84px;display:flex;flex-direction:column;gap:6px}
+.org-d b{font:800 1.05rem var(--f-display);color:var(--ink)}
+.org-d b small{font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.org-d.fiesta{background:var(--azul-ink);border-color:var(--azul-ink)}.org-d.fiesta b,.org-d.fiesta b small{color:#fff}
+.org-d.fiesta li{background:rgba(255,255,255,.14);color:#fff;border-left-color:#ffc000}
+@media (max-width:760px){
+  .org-previo{grid-template-columns:1fr}
+  .org-h{display:none}
+  .org-w{grid-template-columns:1fr}
+  .org-n{flex-direction:row;gap:6px;padding:6px}
+  .org-d{min-height:0}
+  .org-d:has(ul:empty){display:none}
+}
