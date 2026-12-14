@@ -106,9 +106,22 @@ def inline(p, texto, base_rpr=None):
         elif trozo.startswith("*"): _texto(p, trozo[1:-1], base_rpr, italic=True)
         else: _texto(p, trozo, base_rpr)
 
-def caja(d, etiqueta, lineas):
+# Colores de cada semana (borde, fondo, texto de la etiqueta), como en la web
+COLOR_SEMANA = {1: ("3490B0", "E8F3F7", "22708C"), 2: ("B6BC00", "F4F5DC", "737800"), 3: ("EE712A", "FDEDE3", "C4531A")}
+
+def semana_de(fecha):
+    n = int(re.search(r"\d+", fecha).group(0))
+    return 1 if n <= 15 else 2 if n <= 22 else 3
+
+def caja(d, etiqueta, lineas, semana=1):
     p = parrafo(d, "inicio" if etiqueta == "Inicio" else "final")
-    _run(p, etiqueta + "  ", REF_LABEL)
+    borde, fondo, texto = COLOR_SEMANA[semana]
+    W = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
+    for e in p._p.iter(W + "left"):
+        if e.getparent().tag == W + "pBdr": e.set(W + "color", borde)
+    for e in p._p.iter(W + "shd"): e.set(W + "fill", fondo)
+    r = _run(p, etiqueta + "  ", REF_LABEL)
+    r.font.color.rgb = docx.shared.RGBColor.from_string(texto)
     for k, l in enumerate(lineas):
         r = _run(p, l)
         if k < len(lineas) - 1: r.add_break()
@@ -145,7 +158,7 @@ def dia(d, cabecera, cuerpo, salto=True):
     p = parrafo(d, "h2", salto)
     _run(p, fecha + " ene", PROTO["h2"].runs[0]._r)
     _run(p, f"   {tipo} · {titulo}", REF_H2_SUB)
-    caja(d, "Inicio", [INICIO])
+    caja(d, "Inicio", [INICIO], semana_de(fecha))
     for bloque in re.split(r"\n\s*\n", cuerpo):
         bloque = bloque.strip()
         if not bloque: continue
@@ -167,7 +180,7 @@ def dia(d, cabecera, cuerpo, salto=True):
                 inline(parrafo(d, "cuerpo"), " ".join(resto.split("\n")))
         else:
             inline(parrafo(d, "cuerpo"), " ".join(lineas))
-    caja(d, "Para terminar", FINAL)
+    caja(d, "Para terminar", FINAL, semana_de(fecha))
 
 def slug(cabecera):
     fecha = cabecera.split("·")[0].strip()
