@@ -8,13 +8,17 @@ contenido/
   escuela/intro.md + una por etapa
   estandarte/intro.md + una por etapa
 """
-import re, html, pathlib, markdown
+import re, html, pathlib, sys, markdown
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from enlaces import enlazar_html
 
 R = pathlib.Path(__file__).resolve().parent.parent
 C = R / "contenido"
 
-def md(texto):
+def md(texto, etapa=None, enlaces=True):
     h = markdown.markdown(texto, extensions=["tables", "sane_lists"])
+    if enlaces:
+        h = enlazar_html(h, etapa)
     h = h.replace("<table>", '<div class="tabla"><table>').replace("</table>", "</table></div>")
     h = h.replace("<li>[ ] ", '<li class="tarea">')
     return h
@@ -57,7 +61,7 @@ def buenos_dias(texto, etapa, nombre_etapa):
             tarjetas += (f'<article class="day" id="{ident}"><header><span class="when">{html.escape(dia)} ene</span>'
                          f'<span class="what">{html.escape(tipo)} · {html.escape(nombre)}</span>'
                          f'{descargas(etapa, f"s{n}_{DIAS_SLUG[nom_dia]}-{num}-ene", "dl sm")}</header>'
-                         f'<div class="prose">{INICIO}{md(dias[j + 1])}{FINAL}</div></article>')
+                         f'<div class="prose">{INICIO}{md(dias[j + 1], etapa)}{FINAL}</div></article>')
         if n == 3:
             cal += '<span class="cal-d fiesta"><b>29</b><span>Fiesta de Don Bosco</span></span>'
         cal += '</div>'
@@ -115,7 +119,7 @@ def recursos():
         f'<span class="r-para">{html.escape(para)}</span><strong>{html.escape(t)}</strong>'
         f'<span class="r-desc">{html.escape(d)}</span><span class="r-boton">{html.escape(b)} →</span></a>'
         for c, i, t, para, d, u, b in RECURSOS)
-    return (f'<section class="tarjeta mascota-recursos"><img src="img/donbosco-mago-400.png" alt="Don Bosco mago"><div>{md(leer("recursos.md"))}</div></section>'
+    return (f'<section class="tarjeta mascota-recursos"><img src="img/donbosco-mago-400.png" alt="Don Bosco mago"><div>{md(leer("recursos.md"), enlaces=False)}</div></section>'
             f'<div class="recursos">{tarjetas}</div>')
 
 
@@ -176,7 +180,7 @@ for clave, nombre, carpeta, etapas in PESTANAS:
         for e, n in etapas:
             t = leer(f"{carpeta}/{e}.md")
             t = re.sub(r"^### .+\n", "", t, count=1)  # el título ya va en la subpestaña
-            cuerpo_e = buenos_dias(t, e, n) if carpeta == "buenos-dias" else md(t)
+            cuerpo_e = buenos_dias(t, e, n) if carpeta == "buenos-dias" else md(t, e)
             if carpeta == "buenos-dias":
                 cont += f'<div class="subpanel" data-sub="{e}">{cuerpo_e}</div>'
             else:

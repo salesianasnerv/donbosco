@@ -64,7 +64,7 @@
 <script>
 const LOGO='../img/logo-nervion.png';
 function ficha(t,n){
-  return `<article class="ficha ${t.color}"><span class="f-num">${n}</span>
+  return `<article class="ficha ${t.color}" id="${t.id}"><span class="f-num">${n}</span>
     <div class="f-cab"><img class="f-db" src="../img/donbosco-mago-400.png" alt="Don Bosco mago"><div class="f-tit"><div class="f-quien">${t.quien}</div><h2 class="f-titulo">${t.titulo}</h2></div><img class="f-logo" src="${LOGO}" alt="Salesianas Nervión"></div>
     <div class="f-material"><b>Material:</b> ${t.material}</div>
     <div class="f-cuerpo"><ol class="f-pasos">${t.pasos.map(p=>`<li>${p}</li>`).join('')}</ol>
@@ -73,15 +73,17 @@ function ficha(t,n){
     <div class="f-pie"><span class="lema">Escuela de Magia de Don Bosco · La alegría tiene truco</span><span>Aquí y ahora · Curso 26-27</span></div></article>`;
 }
 function pintar(f){
-  const lista=TRUCOS.filter(t=>f==='todas'||t.etapa.includes(f));
+  const solo=new URLSearchParams(location.search).get('truco');
+  const lista=solo&&f==='uno'?TRUCOS.filter(t=>t.id===solo):TRUCOS.filter(t=>f==='todas'||t.etapa.includes(f));
   let html='';
   for(let i=0;i<lista.length;i+=2) html+=`<div class="hoja a4">${ficha(lista[i],i+1)}${lista[i+1]?ficha(lista[i+1],i+2):''}</div>`;
   document.getElementById('hojas').innerHTML=html;
   document.querySelectorAll('#filtros button').forEach(b=>b.classList.toggle('activo',b.dataset.f===f));
-  document.getElementById('pdf').href='../pdf/trucos-'+f+'.pdf';
+  document.getElementById('pdf').href='../pdf/trucos-'+(f==='uno'?'todas':f)+'.pdf';
 }
 document.querySelectorAll('#filtros button').forEach(b=>b.onclick=()=>pintar(b.dataset.f));
-pintar(new URLSearchParams(location.search).get('etapa')||'todas');
+const Q=new URLSearchParams(location.search);
+pintar(Q.get('truco')?'uno':(Q.get('etapa')||'todas'));
 </script>
 <script src="ajustar.js"></script>
 <script src="../js/pwa.js"></script>

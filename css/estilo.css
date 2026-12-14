@@ -191,3 +191,8 @@ details.plegable>summary:hover{color:var(--azul-ink)}
 .plegable-c{padding:0 18px 16px}
 .plegable-c>*:first-child{margin-top:0}
 @media print{details.plegable>summary::before{display:none}}
+
+/* Enlaces a recursos dentro de los textos */
+a.recurso-link{color:var(--azul-ink);font-weight:600;text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--naranja) 70%,transparent);text-decoration-thickness:2px;text-underline-offset:3px}
+a.recurso-link::after{content:" ↗";font-size:.8em;opacity:.7}
+a.recurso-link:hover{color:var(--naranja-ink)}

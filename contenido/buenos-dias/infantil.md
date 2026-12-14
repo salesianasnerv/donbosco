@@ -140,6 +140,6 @@ Cuentos cortos, con lámina o con gestos, y una pregunta sencilla. Unos 5 minuto
 
 **Rezamos.** Gracias, Jesús, por la Escuela de magia. Quiero usar mi magia para hacer felices a los demás.
 
-**Nuestro estandarte.** Enseñamos el dibujo que hemos elegido: mañana será el estandarte de la clase en el pasacalles de Don Bosco.
+**Nuestras banderitas.** Enseñamos las banderitas que hemos coloreado: mañana las llevamos en el pasacalles de Don Bosco.
 
 **Graduación.** Cada uno enseña su truco y recibe el tercer sello y su carnet firmado.

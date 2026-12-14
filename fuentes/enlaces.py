@@ -1,0 +1,76 @@
+"""Enlaces automáticos a la página de Recursos cuando un texto menciona un recurso.
+Se usan en la web (build.py, rutas relativas) y en los Word/PDF (generar_bbdd.py, URL completas)."""
+import re
+
+WEB = "https://donbosco-nervion.vercel.app/"
+
+# (expresión, destino). El destino puede depender de la etapa: {carnet}.
+REGLAS = [
+    (r"(?:su )?carnets? de aprendiz de mago", "recursos/carnets.html?tipo=aprendiz"),
+    (r"carnets? de mago", "recursos/carnets.html?tipo=mago"),
+    (r"(?:sello del |su |el )?carnet(?: firmado)?", "{carnet}"),
+    (r"diplomas? de maestro de magos", "recursos/diploma.html"),
+    (r"(?:el )?lápiz que se pega a la mano", "recursos/trucos.html?truco=lapiz-pegado"),
+    (r"(?:el )?pañuelo que desaparece(?: en el puño)?", "recursos/trucos.html?truco=panuelo"),
+    (r"(?:la )?moneda que pasa(?: de mano)?", "recursos/trucos.html?truco=moneda"),
+    (r"(?:la )?cuerda cortada(?: que se une)?", "recursos/trucos.html?truco=cuerda"),
+    (r"(?:el )?lápiz de goma", "recursos/trucos.html?truco=lapiz-goma"),
+    (r"(?:la )?carta adivinada", "recursos/trucos.html?truco=carta"),
+    (r"(?:la )?cinta de Möbius", "recursos/trucos.html?truco=mobius"),
+    (r"malabares (?:de|con) pañuelos", "recursos/trucos.html?truco=panuelos"),
+    (r"pelotas de malabares de globo[^,.;)]*|globo relleno de arroz", "recursos/trucos.html?truco=pelotas"),
+    (r"marionetas? de calcetín(?: reciclado)?", "recursos/trucos.html?truco=marioneta"),
+    (r"(?:el truco de )?la pimienta que huye del jabón", "recursos/trucos.html?truco=pimienta"),
+    (r"«la poción mágica»|(?:el )?agua que cambia de color(?: con col lombarda)?", "recursos/trucos.html?truco=pocion"),
+    (r"fichas(?: de trucos)?(?: ilustradas)?", "recursos/trucos.html"),
+    (r"(?:enseña|hace|aprende|enseñan|aprenden) (?:su |un )?truco(?: sencillo)?", "recursos/trucos.html?etapa={etapa_trucos}"),
+    (r"(?:cuento )?con lámina|láminas? (?:para colorear|de Don Bosco(?: mago)?)", "recursos/laminas.html"),
+    (r"plantilla(?: común| del estandarte)?", "recursos/estandarte.html#plantilla"),
+    (r"(?:nuestras |su |sus |las )?banderitas?(?: que hemos coloreado)?", "recursos/estandarte.html#banderitas"),
+    (r"(?:el )?estandarte de (?:la|su) clase|(?:el )?dibujo que hemos elegido", "recursos/estandarte.html#ejemplos"),
+    (r"ficha (?:de|para) (?:la )?tutoría(?: del (?:viernes )?15)?", "recursos/estandarte.html#tutoria"),
+    (r"(?:la )?línea del tiempo", "recursos/linea-tiempo.html"),
+    (r"carteles? de (?:pasillo|la [123]ª semana)|cartel del lema", "recursos/carteles.html"),
+]
+PATRON = re.compile("|".join(f"(?P<g{i}>(?<!\\w)(?:{r})(?!\\w))" for i, (r, _) in enumerate(REGLAS)), re.I)
+
+def destino(m, etapa):
+    i = int(m.lastgroup[1:])
+    d = REGLAS[i][1]
+    infantil = etapa and etapa.startswith("infantil")
+    d = d.replace("{carnet}", "recursos/carnets.html?tipo=" + ("aprendiz" if infantil else "mago"))
+    et = "infantil" if infantil else "primaria" if etapa and etapa.startswith("primaria") else \
+         "eso" if etapa == "eso" else "ccff" if etapa in ("ccff", "bach-ccff", "bachillerato") else "todas"
+    return d.replace("{etapa_trucos}", et)
+
+def trozos(texto, etapa=None):
+    """Divide un texto plano en [(texto, url|None)]. Cada recurso se enlaza una vez por texto."""
+    out, pos, usados = [], 0, set()
+    for m in PATRON.finditer(texto):
+        url = destino(m, etapa)
+        base = url.split("?")[0].split("#")[0] + ("#" + url.split("#")[1] if "#" in url else "") + (url.split("truco=")[1] if "truco=" in url else "")
+        if base in usados:
+            continue
+        usados.add(base)
+        out.append((texto[pos:m.start()], None)); out.append((m.group(0), url)); pos = m.end()
+    out.append((texto[pos:], None))
+    return [(t, u) for t, u in out if t]
+
+def enlazar_html(h, etapa=None, prefijo=""):
+    """Añade <a class="recurso-link"> en el texto de un HTML (fuera de enlaces, títulos y resúmenes)."""
+    partes = re.split(r"(<[^>]+>)", h)
+    dentro = 0
+    res = []
+    for p in partes:
+        if p.startswith("<"):
+            tag = re.match(r"</?\s*(\w+)", p)
+            if tag and tag.group(1).lower() in ("a", "h1", "h2", "h3", "summary", "th"):
+                dentro += -1 if p.startswith("</") else 1
+            res.append(p)
+        elif dentro or not p.strip():
+            res.append(p)
+        else:
+            import html as _h
+            for t, u in trozos(p, etapa):
+                res.append(f'<a class="recurso-link" href="{prefijo}{_h.escape(u)}">{t}</a>' if u else t)
+    return "".join(res)

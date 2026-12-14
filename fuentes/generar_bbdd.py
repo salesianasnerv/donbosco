@@ -6,6 +6,9 @@ Base de estilos: fuentes/base-bbdd-adviento.docx (un Word de Adviento: membrete 
 """
 import copy, re, sys, subprocess, pathlib, shutil
 import docx
+import docx.opc.constants, docx.oxml, docx.oxml.ns, docx.shared
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from enlaces import trozos, WEB
 from docx.shared import Mm
 
 R = pathlib.Path(__file__).resolve().parent.parent
@@ -80,13 +83,28 @@ def parrafo(d, tipo, salto=None):
         p.paragraph_format.page_break_before = salto
     return p
 
+ETAPA_ACTUAL = None
+
+def _hipervinculo(p, texto, url, base_rpr=None, bold=None, italic=None):
+    """Run con enlace (azul subrayado) a la web de recursos."""
+    rid = p.part.relate_to(url, docx.opc.constants.RELATIONSHIP_TYPE.HYPERLINK, is_external=True)
+    h = docx.oxml.OxmlElement("w:hyperlink"); h.set(docx.oxml.ns.qn("r:id"), rid)
+    r = _run(p, texto, base_rpr, bold=bold, italic=italic)
+    r.font.color.rgb = docx.shared.RGBColor(0x22, 0x70, 0x8C); r.font.underline = True
+    r._r.getparent().remove(r._r); h.append(r._r); p._p.append(h)
+
+def _texto(p, texto, base_rpr=None, bold=None, italic=None):
+    for t, u in trozos(texto, ETAPA_ACTUAL):
+        if u: _hipervinculo(p, t, WEB + u, base_rpr, bold, italic)
+        else: _run(p, t, base_rpr, bold=bold, italic=italic)
+
 def inline(p, texto, base_rpr=None):
-    """**negrita** y *cursiva* dentro de un párrafo."""
+    """**negrita** y *cursiva* dentro de un párrafo, con enlaces a los recursos."""
     for trozo in re.split(r"(\*\*[^*]+\*\*|\*[^*]+\*)", texto):
         if not trozo: continue
         if trozo.startswith("**"): _run(p, trozo[2:-2], base_rpr, bold=True)
-        elif trozo.startswith("*"): _run(p, trozo[1:-1], base_rpr, italic=True)
-        else: _run(p, trozo, base_rpr)
+        elif trozo.startswith("*"): _texto(p, trozo[1:-1], base_rpr, italic=True)
+        else: _texto(p, trozo, base_rpr)
 
 def caja(d, etiqueta, lineas):
     p = parrafo(d, "inicio" if etiqueta == "Inicio" else "final")
@@ -168,6 +186,8 @@ def main():
     for etapa, nombre_etapa in ETAPAS:
         carpeta = R / "descargas" / etapa
         if carpeta.exists(): shutil.rmtree(carpeta)
+        global ETAPA_ACTUAL
+        ETAPA_ACTUAL = etapa
         intro, semanas = leer(etapa)
         pie = f"Escuela de Magia de Don Bosco · Buenos días · {nombre_etapa}"
         # Completo
