@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Línea del tiempo de Don Bosco · Escuela de Magia de Don Bosco</title>
+<link rel="icon" href="../favicon.ico?v=3" sizes="any">
+<link rel="icon" href="../favicon.svg?v=3" type="image/svg+xml">
+<link rel="icon" href="../img/iconos/favicon-32.png?v=3" sizes="32x32" type="image/png">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta name="theme-color" content="#22708c">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fira+Sans+Condensed:wght@600;700;800&family=Fira+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="recursos.css">
+<style>
+@page{size:A4 landscape;margin:0}
+.hito{color:var(--asfalto);background:#fff}
+.h-banda{position:absolute;left:0;right:0;top:0;height:24mm;background:var(--c);color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 14mm;font-family:var(--f-display)}
+.h-banda .sem{font-weight:800;font-size:15pt;letter-spacing:.08em;text-transform:uppercase}
+.h-banda .esc{font-weight:600;font-size:10.5pt;letter-spacing:.14em;text-transform:uppercase;opacity:.9}
+.h-cuerpo{position:absolute;left:16mm;right:16mm;top:34mm;bottom:40mm;display:flex;gap:12mm;align-items:center}
+.h-txt{flex:1;min-width:0}
+.h-anio{font-family:var(--f-display);font-weight:800;font-size:92pt;line-height:.85;color:var(--ci);letter-spacing:-.01em}
+.h-anio small{font-size:.42em;font-weight:700;margin-right:2mm}
+.h-fecha{font-family:var(--f-hand);font-weight:700;font-size:26pt;color:var(--c);margin:1mm 0 3mm;min-height:8mm}
+.h-tit{font-family:var(--f-display);font-weight:800;font-size:29pt;line-height:1.05;margin:0 0 4mm}
+.h-texto{font-size:14.5pt;line-height:1.45;margin:0;color:#2b393f}
+.solo .h-tit{font-size:36pt}.solo .h-texto{font-size:18pt;max-width:235mm}.solo .h-anio{font-size:110pt}
+.h-img{width:118mm;height:118mm;border-radius:8mm;overflow:hidden;flex:none;border:2.5mm solid var(--c);background:#fff}
+.h-img img{width:100%;height:100%;object-fit:cover;display:block}
+.h-img.mascota{border:0;background:none;border-radius:50%}
+/* La línea: continúa de una hoja a la siguiente */
+.h-linea{position:absolute;left:0;right:0;bottom:16mm;height:10mm;background:var(--asfalto)}
+.h-linea::after{content:"";position:absolute;left:0;right:0;top:50%;border-top:.8mm dashed #ffc000;transform:translateY(-50%)}
+.h-nodo{position:absolute;left:50%;bottom:11mm;width:20mm;height:20mm;margin-left:-10mm;border-radius:50%;background:var(--c);border:2mm solid #fff;box-shadow:0 0 0 1mm var(--asfalto);z-index:2;display:flex;align-items:center;justify-content:center}
+.h-nodo svg{width:10mm;height:10mm}
+.h-pie{position:absolute;left:14mm;right:14mm;bottom:4mm;display:flex;justify-content:space-between;font-size:8pt;color:#7a878c}
+.w1{--c:#3490b0;--ci:#22708c}.w2{--c:#9aa000;--ci:#737800}.w3{--c:#ee712a;--ci:#c4531a}.w0{--c:#1d2c33;--ci:#1d2c33}.w4{--c:#22708c;--ci:#22708c}
+/* Cabecera */
+.cabecera .h-banda{background:#1d2c33}
+.cabecera .h-cuerpo{justify-content:center}
+.cabecera .h-tit{font-size:48pt}
+.cabecera .h-tit span{color:var(--rosa)}
+.cabecera .h-mano{font-family:var(--f-hand);font-weight:700;font-size:30pt;color:#22708c}
+.cabecera .h-logo{height:15mm;margin-top:6mm}
+.filtros{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:10px}
+</style>
+</head>
+<body>
+<div class="herramientas">
+  <a class="volver" href="../#recursos">← Volver</a>
+  <h1>Línea del tiempo de Don Bosco</h1>
+  <div class="grupo">
+    <a class="boton pdf" href="../pdf/linea-tiempo.pdf" download>PDF completo (15 hojas A4)</a>
+    <a class="boton" href="../pdf/linea-tiempo-cabecera.pdf" download>Cabecera</a><a class="boton" href="../pdf/linea-tiempo-semana1.pdf" download>1ª semana</a><a class="boton" href="../pdf/linea-tiempo-semana2.pdf" download>2ª semana</a><a class="boton" href="../pdf/linea-tiempo-semana3.pdf" download>3ª semana</a>
+  </div>
+</div>
+<div class="ayuda">
+  <b>Para el recibidor.</b> Hojas A4 horizontales que se colocan una junto a otra: la franja azul de abajo forma una sola línea. Antes del día 11 se cuelga la cabecera; cada lunes se añaden los hitos de esa semana (1ª: infancia, 2ª: adolescencia y juventud, 3ª: sacerdote y fundador). La última hoja, «Aquí y ahora», conecta su historia con nuestro cole.
+  <div class="filtros no-imprimir" id="filtros"></div>
+</div>
+<div class="envoltorio" id="hojas"></div>
+<script>
+const LOGO='../img/logo-nervion.png';
+const ESTRELLA='<svg viewBox="0 0 24 24"><path d="M12 1.5l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.6l-6.4 3.5L7 14l-5.3-5 7.2-.9z" fill="#ffc000"/></svg>';
+const SEM={1:'1ª semana · Infancia',2:'2ª semana · Adolescencia y juventud',3:'3ª semana · Sacerdote y fundador',4:'Aquí y ahora'};
+const HITOS=[
+ {s:1,anio:'1815',fecha:'16 de agosto',tit:'Nace Juanito Bosco',txt:'En I Becchi, una aldea de las colinas del Piamonte (Italia). Su padre muere cuando él tiene dos años y su madre, Mamá Margarita, lo educa con fe, trabajo y mucho cariño.'},
+ {s:1,anio:'1824',fecha:'A los nueve años',tit:'El sueño de los nueve años',txt:'Sueña con un grupo de chicos que se pelean. Quiere arreglarlo a golpes, pero una Señora le dice que debe ganárselos con la bondad y el cariño. Ese sueño marcará toda su vida.'},
+ {s:1,anio:'1826',pre:'Hacia',fecha:'En las ferias del pueblo',tit:'El pequeño saltimbanqui',txt:'Mira a los titiriteros y aprende juegos de manos, malabares y a andar sobre la cuerda. Reúne a los chicos para su función… y antes, todos rezan con él.',img:'../img/carteles/semana1.jpg'},
+ {s:2,anio:'1831',fecha:'Estudiante en Chieri',tit:'Trabaja para poder estudiar',txt:'Se va a estudiar a la ciudad de Chieri. Para pagarse los estudios trabaja de sastre, de camarero, de panadero… y nunca pierde la alegría ni las ganas de aprender.'},
+ {s:2,anio:'1832',fecha:'Con sus amigos',tit:'La Sociedad de la Alegría',txt:'Funda con sus compañeros un grupo con una regla sencilla: estar alegres, cumplir bien los deberes y ayudarse como buenos amigos.',img:'../img/carteles/semana2.jpg'},
+ {s:2,anio:'1835',fecha:'30 de octubre',tit:'Entra en el seminario',txt:'Decide hacerse sacerdote para dedicar su vida entera a los jóvenes, sobre todo a los más pobres y a los que nadie quiere.'},
+ {s:3,anio:'1841',fecha:'5 de junio',tit:'Sacerdote',txt:'Es ordenado sacerdote en Turín. Desde ese día, todo su tiempo y sus fuerzas serán para los chicos.'},
+ {s:3,anio:'1841',fecha:'8 de diciembre',tit:'Bartolomé Garelli',txt:'En una sacristía conoce a un chico solo, sin familia ni estudios. Rezan juntos un avemaría y le enseña el catecismo. Así empieza el Oratorio.'},
+ {s:3,anio:'1846',fecha:'12 de abril',tit:'Valdocco, la casa de los chicos',txt:'El Oratorio encuentra por fin un sitio en Valdocco (Turín): patio para jugar, escuela, iglesia y un hogar para los chicos de la calle.',img:'../img/carteles/semana3.jpg'},
+ {s:3,anio:'1859',fecha:'18 de diciembre',tit:'Nacen los Salesianos',txt:'Con algunos de sus chicos, ya mayores, funda la Congregación Salesiana. Toman el nombre de san Francisco de Sales, el santo de la amabilidad.'},
+ {s:3,anio:'1872',fecha:'5 de agosto',tit:'Las Hijas de María Auxiliadora',txt:'Con santa María Dominica Mazzarello funda en Mornese las Salesianas, para educar a las chicas con el mismo estilo. ¡Son las religiosas de nuestro cole!'},
+ {s:3,anio:'1888',fecha:'31 de enero',tit:'Vuelve a la casa del Padre',txt:'Muere en Turín, rodeado de los suyos. Por eso su fiesta es el 31 de enero. A sus salesianos les deja un encargo: cuidar de los jóvenes.'},
+ {s:3,anio:'1934',fecha:'1 de abril',tit:'San Juan Bosco',txt:'El papa Pío XI lo declara santo. Hoy salesianos y salesianas siguen su sueño en todo el mundo, en escuelas, oratorios y hogares.'},
+ {s:4,anio:'2027',fecha:'Aquí y ahora',tit:'Su historia sigue en nuestro cole',txt:'En Salesianas Nervión seguimos el sueño de Don Bosco: aprender, compartir y alegrar a los demás. «El Reino de Dios está en medio de nosotros» (Lc 17, 21).',img:'../img/donbosco-mago.png',mascota:true},
+];
+function pie(n){return `<div class="h-pie"><span>Escuela de Magia de Don Bosco · Línea del tiempo</span><span>${n}</span></div>`;}
+function cabecera(){return `<div class="hoja a4h hito cabecera w0" data-s="0"><div class="h-banda"><span class="sem">Se completa cada lunes</span><span class="esc">Salesianas Nervión · Enero 2027</span></div>
+  <div class="h-cuerpo"><div class="h-img mascota"><img src="../img/donbosco-mago.png" alt="Don Bosco mago"></div>
+  <div class="h-txt"><div class="h-tit">Línea del tiempo <span>de Don Bosco</span></div><div class="h-mano">La alegría tiene truco</div><img class="h-logo" src="${LOGO}" alt="Salesianas Nervión"></div></div>
+  <div class="h-linea"></div><div class="h-nodo">${ESTRELLA}</div>${pie('Cabecera')}</div>`;}
+function hito(h,i){return `<div class="hoja a4h hito w${h.s}${h.img?'':' solo'}" data-s="${h.s}"><div class="h-banda"><span class="sem">${SEM[h.s]}</span><span class="esc">Escuela de Magia de Don Bosco</span></div>
+  <div class="h-cuerpo"><div class="h-txt"><div class="h-anio">${h.pre?`<small>${h.pre}</small>`:''}${h.anio}</div><div class="h-fecha">${h.fecha}</div><h2 class="h-tit">${h.tit}</h2><p class="h-texto">${h.txt}</p></div>
+  ${h.img?`<div class="h-img${h.mascota?' mascota':''}"><img src="${h.img}" alt=""></div>`:''}</div>
+  <div class="h-linea"></div><div class="h-nodo">${ESTRELLA}</div>${pie(`Hito ${i+1} de ${HITOS.length}`)}</div>`;}
+const q=new URLSearchParams(location.search), sem=q.get('semana');
+function pintar(s){
+  let html='';
+  if(!s||s==='0') html+=cabecera();
+  HITOS.forEach((h,i)=>{if(!s||String(h.s)===s|| (s==='3'&&h.s===4)) html+=hito(h,i);});
+  document.getElementById('hojas').innerHTML=html;
+}
+const F=[['','Todo'],['0','Cabecera'],['1','1ª semana'],['2','2ª semana'],['3','3ª semana']];
+document.getElementById('filtros').innerHTML=F.map(([v,t])=>`<button class="boton" data-v="${v}">${t}</button>`).join('');
+document.getElementById('filtros').onclick=e=>{const v=e.target.dataset.v;if(v===undefined)return;pintar(v);};
+pintar(sem);
+</script>
+<script src="ajustar.js"></script>
+<script src="../js/pwa.js"></script>
+</body>
+</html>

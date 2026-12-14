@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carteles de pasillo · Escuela de Magia de Don Bosco</title>
+<link rel="icon" href="../favicon.ico?v=3" sizes="any">
+<link rel="icon" href="../favicon.svg?v=3" type="image/svg+xml">
+<link rel="icon" href="../img/iconos/favicon-32.png?v=3" sizes="32x32" type="image/png">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta name="theme-color" content="#22708c">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fira+Sans+Condensed:wght@600;700;800&family=Fira+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="recursos.css">
+<style>
+/* Cartel real: 1000 × 400 mm. El PDF en hojas A3 se genera con fuentes/generar_mosaico.py. */
+.cartel{width:1000mm;height:400mm;position:relative;overflow:hidden;color:#fff;font-family:"Fira Sans",sans-serif}
+.c-fondo{position:absolute;inset:0}
+.c-estrellas{position:absolute;inset:0;width:100%;height:100%}
+.c-ilus{position:absolute;left:30mm;top:24mm;width:450mm;height:300mm;background:#fff;border-radius:18mm;overflow:hidden;box-shadow:0 4mm 0 rgba(0,0,0,.18);border:5mm solid #fff}
+.c-ilus img{width:100%;height:100%;object-fit:cover;border-radius:13mm;display:block}
+.c-texto{position:absolute;left:520mm;right:40mm;top:24mm;bottom:56mm;display:flex;flex-direction:column;justify-content:center}
+.c-eyebrow{font-family:var(--f-display);font-weight:700;font-size:19mm;letter-spacing:.12em;text-transform:uppercase;opacity:.95}
+.c-semana{display:inline-block;align-self:flex-start;background:#fff;border-radius:99mm;padding:2mm 11mm;font-family:var(--f-display);font-weight:800;font-size:17mm;margin-bottom:6mm}
+.c-titulo{font-family:var(--f-display);font-weight:800;font-size:54mm;line-height:.95;margin:2mm 0 5mm}
+.c-mano{font-family:var(--f-hand);font-weight:700;font-size:30mm;line-height:1.05;color:var(--acento)}
+.c-pie{position:absolute;left:0;right:0;bottom:0;height:46mm;background:rgba(0,0,0,.22);display:flex;align-items:center;gap:14mm;padding:0 40mm 0 30mm}
+.c-pie .logo{height:30mm;background:#fff;border-radius:6mm;padding:3mm 6mm;margin-left:auto}
+.c-pie .lema{font-family:var(--f-display);font-weight:700;font-size:13.5mm;letter-spacing:.04em}
+.c-pie .lema b{font-family:var(--f-hand);font-size:20mm;font-weight:700;color:var(--acento);margin-right:4mm;letter-spacing:0}
+.c-db{position:absolute;width:120mm;right:40mm;top:22mm;transform:rotate(6deg);filter:drop-shadow(0 3mm 0 rgba(0,0,0,.18))}
+.s1{background:#3490b0;--acento:#ffc000}.s1 .c-semana{color:#22708c}
+.s2{background:#9aa000;--acento:#fff4b8}.s2 .c-semana{color:#737800}
+.s3{background:#ee712a;--acento:#fff1a6}.s3 .c-semana{color:#c4531a}
+/* Cartel del lema */
+.lema-c{background:#1d2c33;--acento:#ffc000}
+.lema-c .c-db2{position:absolute;left:55mm;top:40mm;width:300mm;filter:drop-shadow(0 4mm 0 rgba(0,0,0,.3))}
+.lema-c .c-texto{left:410mm;right:50mm;top:40mm;bottom:70mm}
+.lema-c .c-titulo{font-size:66mm}
+.lema-c .c-titulo span{color:#ffc000}
+.lema-c .c-mano{font-size:44mm;color:#fff;margin-top:3mm}
+.lema-c .c-pie{padding-left:55mm}
+
+/* Vista en pantalla */
+.hoja.cartel-hoja{width:1000mm;height:400mm}
+</style>
+</head>
+<body>
+<div class="herramientas">
+  <a class="volver" href="../#recursos">← Volver</a>
+  <h1>Carteles de pasillo · 100 × 40 cm</h1>
+  <div class="grupo">
+    <a class="boton pdf" href="../pdf/carteles-100x40.pdf" download>PDF a tamaño real (imprenta)</a>
+    <a class="boton pdf" href="../pdf/carteles-mosaico-a3.pdf" download>PDF en hojas A3 (cole)</a>
+  </div>
+</div>
+<div class="ayuda">
+  <b>Uno por semana y otro con el lema.</b> El lunes de cada semana se cuelga el cartel de esa etapa de la vida de Don Bosco; el del lema puede estar desde el primer día en la entrada.
+  Para la imprenta, usa el PDF a tamaño real (100 × 40 cm). Para imprimirlo en el cole, el PDF en A3 reparte cada cartel en <b>4 hojas A3 verticales</b>: se recorta por la línea de puntos y cada hoja se pega sobre la franja rayada de la anterior (1 cm de solape).
+</div>
+<div class="envoltorio" id="hojas"></div>
+<script>
+const LOGO='../img/logo-nervion.png';
+function estrella(x,y,r,c,o){const p=[];for(let i=0;i<10;i++){const a=Math.PI/5*i-Math.PI/2,rr=i%2?r*.45:r;p.push((x+rr*Math.cos(a)).toFixed(1)+','+(y+rr*Math.sin(a)).toFixed(1));}return `<polygon points="${p.join(' ')}" fill="${c}" opacity="${o}"/>`;}
+const EST=`<svg class="c-estrellas" viewBox="0 0 1000 400">${[[500,40,9,'#fff',.35],[960,120,12,'#fff',.3],[505,300,7,'#fff',.25],[985,280,8,'#fff',.25],[15,20,8,'#fff',.3],[12,360,10,'#fff',.25],[740,24,6,'#fff',.3],[880,330,6,'#fff',.2]].map(a=>estrella(...a)).join('')}</svg>`;
+const CARTELES=[
+ {id:'semana1',cls:'s1',semana:'1ª semana · 11-15 enero',eyebrow:'Infancia',titulo:'Juanito, el pequeño saltimbanqui',mano:'Aprendió trucos para alegrar a los demás y acercarlos a Dios',img:'../img/carteles/semana1.jpg'},
+ {id:'semana2',cls:'s2',semana:'2ª semana · 18-22 enero',eyebrow:'Adolescencia y juventud',titulo:'Juan y la Sociedad de la Alegría',mano:'Estar alegres, cumplir los deberes y ser buenos amigos',img:'../img/carteles/semana2.jpg'},
+ {id:'semana3',cls:'s3',semana:'3ª semana · 25-28 enero',eyebrow:'Sacerdote y fundador',titulo:'Don Bosco, padre y maestro',mano:'«Basta que seáis jóvenes para que os ame mucho»',img:'../img/carteles/semana3.jpg'},
+];
+function pie(){return `<div class="c-pie"><div class="lema"><b>Aquí y ahora</b>«El Reino de Dios está en medio de nosotros» (Lc 17, 21)</div><img class="logo" src="${LOGO}" alt="Salesianas Nervión"></div>`;}
+function cartel(c){
+  if(c.id==='lema') return `<div class="cartel lema-c">${EST}<img class="c-db2" src="../img/donbosco-mago.png" alt="Don Bosco mago">
+    <div class="c-texto"><div class="c-eyebrow">Salesianas Nervión · Enero 2027</div><div class="c-titulo">Escuela de Magia <span>de Don Bosco</span></div><div class="c-mano">La alegría tiene truco</div></div>${pie()}</div>`;
+  return `<div class="cartel ${c.cls}">${EST}<div class="c-ilus"><img src="${c.img}" alt=""></div>
+    <div class="c-texto"><span class="c-semana">${c.semana}</span><div class="c-eyebrow">${c.eyebrow}</div><div class="c-titulo">${c.titulo}</div><div class="c-mano">${c.mano}</div></div>
+    ${pie()}</div>`;
+}
+const TODOS=[{id:'lema'},...CARTELES];
+const q=new URLSearchParams(location.search);
+const solo=q.get('id');
+const lista=solo?TODOS.filter(c=>c.id===solo):TODOS;
+let html='';
+{
+  document.head.insertAdjacentHTML('beforeend','<style>@page{size:1000mm 400mm;margin:0}</style>');
+  html=lista.map(c=>`<div class="hoja cartel-hoja">${cartel(c)}</div>`).join('');
+}
+document.getElementById('hojas').innerHTML=html;
+</script>
+<script src="ajustar.js"></script>
+<script src="../js/pwa.js"></script>
+</body>
+</html>

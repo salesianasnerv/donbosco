@@ -1,11 +1,11 @@
 """Escribe sw.js con la lista de archivos de la web. Ejecutar tras cada cambio (lo llama build.py).
 Sube VERSION en cada publicación para que los móviles descarguen la versión nueva."""
 import pathlib
-VERSION = "donbosco-v6"
+VERSION = "donbosco-v7"
 R = pathlib.Path(__file__).resolve().parent.parent
 incluir = ["index.html", "manifest.webmanifest", "favicon.svg", "favicon.ico"]
 for carpeta, patrones in [("css", ["*.css"]), ("js", ["*.js"]), ("recursos", ["*.html", "*.css", "*.js"]),
-                          ("img", ["*.png", "*.jpg", "*.svg"]), ("img/iconos", ["*.png"]), ("img/laminas", ["*.png", "*.jpg"]), ("pdf", ["*.pdf"])]:
+                          ("img", ["*.png", "*.jpg", "*.svg"]), ("img/iconos", ["*.png"]), ("img/laminas", ["*.png", "*.jpg"]), ("img/carteles", ["*.jpg"]), ("pdf", ["*.pdf"])]:
     for patron in patrones:
         incluir += sorted(str(p.relative_to(R)) for p in (R / carpeta).glob(patron))
 lista = ",\n  ".join(f'"./{a}"' for a in ["", *incluir])

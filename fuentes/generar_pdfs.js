@@ -11,6 +11,9 @@ const TAREAS = [
   ...['bases', 'etiquetas', 'jurado', 'tutoria'].map(d => [`recursos/concurso.html?v=${d}#${d}`, `concurso-${d}`]),
   ['recursos/laminas.html', 'laminas-todas'],
   ...['aprendiz-mago', 'juanito-malabares', 'donbosco-chistera'].map(i => [`recursos/laminas.html?id=${i}`, `laminas-${i}`]),
+  ['recursos/carteles.html', 'carteles-100x40'],
+  ['recursos/linea-tiempo.html', 'linea-tiempo'],
+  ...['0', '1', '2', '3'].map(s => [`recursos/linea-tiempo.html?semana=${s}`, `linea-tiempo-${['cabecera', 'semana1', 'semana2', 'semana3'][s]}`]),
 ];
 (async () => {
   fs.mkdirSync(path.join(R, 'pdf'), {recursive: true});
@@ -44,5 +47,6 @@ const TAREAS = [
     console.log('✓', nombre);
   }
   await b.close();
+  require('child_process').execSync('python3 ' + path.join(__dirname, 'generar_mosaico.py'), {stdio: 'inherit'});
   if (problemas) { console.log(problemas, 'documentos con contenido fuera de la hoja'); process.exitCode = 1; }
 })();

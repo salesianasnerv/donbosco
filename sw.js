@@ -1,5 +1,5 @@
 // Generado por fuentes/generar_sw.py: no editar a mano.
-const VERSION = "donbosco-v6";
+const VERSION = "donbosco-v7";
 const ARCHIVOS = [
   "./",
   "./index.html",
@@ -14,6 +14,7 @@ const ARCHIVOS = [
   "./recursos/concurso.html",
   "./recursos/diploma.html",
   "./recursos/laminas.html",
+  "./recursos/linea-tiempo.html",
   "./recursos/trucos.html",
   "./recursos/recursos.css",
   "./recursos/ajustar.js",
@@ -38,8 +39,13 @@ const ARCHIVOS = [
   "./img/laminas/aprendiz-mago.png",
   "./img/laminas/donbosco-chistera.png",
   "./img/laminas/juanito-malabares.png",
+  "./img/carteles/semana1.jpg",
+  "./img/carteles/semana2.jpg",
+  "./img/carteles/semana3.jpg",
   "./pdf/carnets-aprendiz.pdf",
   "./pdf/carnets-mago.pdf",
+  "./pdf/carteles-100x40.pdf",
+  "./pdf/carteles-mosaico-a3.pdf",
   "./pdf/concurso-bases.pdf",
   "./pdf/concurso-etiquetas.pdf",
   "./pdf/concurso-jurado.pdf",
@@ -49,6 +55,11 @@ const ARCHIVOS = [
   "./pdf/laminas-donbosco-chistera.pdf",
   "./pdf/laminas-juanito-malabares.pdf",
   "./pdf/laminas-todas.pdf",
+  "./pdf/linea-tiempo-cabecera.pdf",
+  "./pdf/linea-tiempo-semana1.pdf",
+  "./pdf/linea-tiempo-semana2.pdf",
+  "./pdf/linea-tiempo-semana3.pdf",
+  "./pdf/linea-tiempo.pdf",
   "./pdf/trucos-ccff.pdf",
   "./pdf/trucos-eso.pdf",
   "./pdf/trucos-infantil.pdf",

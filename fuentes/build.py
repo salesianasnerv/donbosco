@@ -101,6 +101,12 @@ RECURSOS = [
     ("rosa", "🖍️", "Láminas para colorear", "Infantil y Primaria",
      "Don Bosco mago y Juanito saltimbanqui, para colorear en clase o presentar al concurso.",
      "recursos/laminas.html", "Abrir láminas"),
+    ("azul", "🪧", "Carteles de pasillo", "Espacios comunes",
+     "Cuatro carteles de 100 × 40 cm: el lema y uno por semana con la vida de Don Bosco. PDF para imprenta y en hojas A3 para imprimir en el cole.",
+     "recursos/carteles.html", "Abrir carteles"),
+    ("verde", "🕰️", "Línea del tiempo de Don Bosco", "Recibidor",
+     "De 1815 a hoy en hojas A4 que se unen en una sola línea. Se completa cada lunes con los hitos de la semana.",
+     "recursos/linea-tiempo.html", "Abrir línea del tiempo"),
 ]
 
 def recursos():
