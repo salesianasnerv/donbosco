@@ -113,6 +113,20 @@ def semana_de(fecha):
     n = int(re.search(r"\d+", fecha).group(0))
     return 1 if n <= 15 else 2 if n <= 22 else 3
 
+def tenir(d, desde, semana):
+    """Cambia el azul de la plantilla por el color de la semana en los elementos añadidos desde «desde»."""
+    if semana == 1: return
+    borde, fondo, texto = COLOR_SEMANA[semana]
+    W = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
+    for el in list(d.element.body)[desde:]:
+        for e in el.iter():
+            for atr in ("val", "color", "fill"):
+                v = e.get(W + atr)
+                if v is None: continue
+                v2 = {"22708C": texto, "3490B0": borde, "E8F3F7": fondo}.get(v.upper())
+                if v2 and (e.tag != W + "shd" or atr == "fill") and (atr != "val" or e.tag == W + "color"):
+                    e.set(W + atr, v2)
+
 def caja(d, etiqueta, lineas, semana=1):
     p = parrafo(d, "inicio" if etiqueta == "Inicio" else "final")
     borde, fondo, texto = COLOR_SEMANA[semana]
@@ -143,6 +157,11 @@ def leer(etapa):
     return intro, semanas
 
 def portada_semana(d, n, titulo, salto):
+    desde = len(d.element.body) - 1
+    _portada_semana(d, n, titulo, salto)
+    tenir(d, desde, n)
+
+def _portada_semana(d, n, titulo, salto):
     nombre = titulo.split("·", 1)[-1].strip()
     p = parrafo(d, "antetitulo", salto); _run(p, f"{n}ª SEMANA  ·  {SEMANAS[n]}", PROTO["antetitulo"].runs[0]._r)
     p = parrafo(d, "h1"); _run(p, nombre, PROTO["h1"].runs[0]._r)
@@ -155,6 +174,7 @@ def portada_semana(d, n, titulo, salto):
 def dia(d, cabecera, cuerpo, salto=True):
     trozos = [t.strip() for t in cabecera.split("·")]
     fecha, tipo, titulo = (trozos + ["", ""])[:3]
+    desde = len(d.element.body) - 1
     p = parrafo(d, "h2", salto)
     _run(p, fecha + " ene", PROTO["h2"].runs[0]._r)
     _run(p, f"   {tipo} · {titulo}", REF_H2_SUB)
@@ -181,6 +201,7 @@ def dia(d, cabecera, cuerpo, salto=True):
         else:
             inline(parrafo(d, "cuerpo"), " ".join(lineas))
     caja(d, "Para terminar", FINAL, semana_de(fecha))
+    tenir(d, desde, semana_de(fecha))
 
 def slug(cabecera):
     fecha = cabecera.split("·")[0].strip()

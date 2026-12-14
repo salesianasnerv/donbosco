@@ -212,3 +212,4 @@ table.t-semanas td:last-child a{display:inline-block;margin:1px 0}
 /* Inicio y Para terminar con el color de la semana */
 .block .prose p.rito{background:color-mix(in srgb,var(--c) 13%,#fff);border-left:4px solid var(--c)}
 .block .prose p.rito strong{color:var(--ci)}
+.block .prose a.recurso-link{color:var(--ci)}
