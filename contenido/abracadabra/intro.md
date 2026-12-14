@@ -8,4 +8,4 @@
 | ESO | De todo: canción (pueden usar IA), dibujo o cartel, número de magia o malabares, o categoría libre (vídeo con IA, manualidad...) | En grupos; puede presentarse lo que crearon para el día 22 |
 | Bachillerato y CCFF | Las mismas categorías que ESO | Opcional |
 
-**Premios y uso.** Un ganador por etapa o categoría, elegido por un jurado de Pastoral con algunos alumnos de Bachillerato. Los trabajos ganadores pueden exponerse en los pasillos o en la web, y la canción ganadora se puede ofrecer a la comisión de fiestas por si quiere usarla en el pasacalles del 29.
+**Premios y uso.** Un ganador por etapa o categoría, elegido por un jurado de Pastoral con algunos voluntarios de Bachillerato. Los trabajos ganadores pueden exponerse en los pasillos o en la web, y la canción ganadora se puede ofrecer a la comisión de fiestas por si quiere usarla en el pasacalles del 29.

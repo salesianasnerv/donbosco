@@ -6,7 +6,7 @@ El hilo de los tres grados (aprendices de mago, magos y maestros de magos) está
 ### Los mayores bajan a los pequeños
 
 
-ESO, Bachillerato y CCFF preparan en la hora de tutoría del **viernes 15** algo para los pequeños, en grupos. El **viernes 22** bajan a su clase madrina de Infantil o Primaria y se lo hacen.
+ESO y CCFF preparan en la hora de tutoría del **viernes 15** (en Bachillerato, solo los voluntarios) algo para los pequeños, en grupos. El **viernes 22** bajan a su clase madrina de Infantil o Primaria y se lo hacen.
 
 | Qué pueden preparar | Cómo lo presentan el día 22 |
 | --- | --- |
@@ -21,7 +21,7 @@ ESO, Bachillerato y CCFF preparan en la hora de tutoría del **viernes 15** algo
 
 | Mayores | Bajan a |
 | --- | --- |
-| Bachillerato y CCFF | Infantil |
+| CCFF y voluntarios de Bachillerato | Infantil |
 | 1º-2º ESO | 1º-3º Primaria |
 | 3º-4º ESO | 4º-6º Primaria |
 
