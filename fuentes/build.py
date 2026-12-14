@@ -6,7 +6,7 @@ contenido/
   organizacion.md              materiales y decisiones (dentro de «Hilo conductor»)
   buenos-dias/intro.md + una por etapa (# = semana, ## = día)
   escuela/intro.md + una por etapa
-  abracadabra/intro.md + una por etapa
+  estandarte/intro.md + una por etapa
 """
 import re, html, pathlib, markdown
 
@@ -73,7 +73,7 @@ PESTANAS = [
     ("escuela", "Parte 2 · Escuela de magia", "escuela", [
         ("infantil", "Infantil"), ("primaria", "Primaria"), ("eso", "ESO"),
         ("bachillerato", "Bachillerato"), ("ccff", "CCFF")]),
-    ("abracadabra", "Parte 3 · Abracadabra", "abracadabra", [
+    ("estandarte", "Parte 3 · Estandarte", "estandarte", [
         ("infantil", "Infantil"), ("primaria", "Primaria"), ("eso", "ESO"), ("bach-ccff", "Bachillerato y CCFF")]),
     ("recursos", "Recursos", None, None),
 ]
@@ -92,14 +92,14 @@ RECURSOS = [
     ("verde", "🪄", "Fichas de trucos", "Todas las etapas",
      "Doce fichas con material, pasos, el secreto y el mensaje de cada truco: magia, malabares, marionetas y los talleres de los ciclos.",
      "recursos/trucos.html", "Abrir fichas"),
-    ("amarillo", "🏆", "Concurso «Abracadabra»", "Todo el colegio",
-     "Bases para los tutores, etiquetas para pegar detrás de cada trabajo y hoja del jurado.",
-     "recursos/concurso.html#bases", "Abrir concurso"),
+    ("amarillo", "🚩", "Plantilla del estandarte", "Todo el colegio",
+     "Hoja A4 para dibujar el estandarte de la clase, banderitas para colorear de Infantil y guía para los tutores: votación, ampliar a A3 e imprimir.",
+     "recursos/estandarte.html#plantilla", "Abrir estandarte"),
     ("azul", "🧑‍🏫", "Ficha de la tutoría del viernes 15", "Profesorado de ESO, Bachillerato y CCFF",
      "La hora paso a paso, categorías, ideas y herramientas gratuitas para preparar lo del día 22.",
-     "recursos/concurso.html#tutoria", "Abrir ficha"),
+     "recursos/estandarte.html#tutoria", "Abrir ficha"),
     ("rosa", "🖍️", "Láminas para colorear", "Infantil y Primaria",
-     "Don Bosco mago y Juanito saltimbanqui, para colorear en clase o presentar al concurso.",
+     "Don Bosco mago y Juanito saltimbanqui, para colorear en clase.",
      "recursos/laminas.html", "Abrir láminas"),
     ("azul", "🪧", "Carteles de pasillo", "Espacios comunes",
      "Cuatro carteles de 100 × 40 cm: el lema y uno por semana con la vida de Don Bosco. PDF para imprenta y en hojas A3 para imprimir en el cole.",
@@ -120,7 +120,7 @@ def recursos():
 
 
 TIPOS = {"equipo": "Equipo de Pastoral", "bbdd": "Buenos días", "magia": "Escuela de magia",
-         "concurso": "Concurso", "deco": "Decoración", "fiesta": "Fiesta"}
+         "estandarte": "Estandarte", "deco": "Decoración", "fiesta": "Fiesta"}
 
 def calendario():
     """Calendario de organización a partir de contenido/calendario.md."""
@@ -161,9 +161,15 @@ for clave, nombre, carpeta, etapas in PESTANAS:
     if clave == "recursos":
         cuerpo = recursos()
     elif carpeta is None:
-        cuerpo = (f'<section class="tarjeta">{md(leer("hilo.md"))}</section>'
-                  f'<section class="tarjeta org" id="calendario">{calendario()}</section>'
-                  f'<section class="tarjeta"><h2>Organización y materiales</h2>{md(leer("organizacion.md"))}</section>')
+        secciones = re.split(r"^## ", leer("hilo.md"), flags=re.M)[1:]
+        org, pend = leer("organizacion.md").split("<!-- corte -->")
+        def plegable(titulo, cuerpo_html, abierto=False, extra=""):
+            return (f'<details class="tarjeta plegable{extra}"{" open" if abierto else ""}><summary>{html.escape(titulo)}</summary>'
+                    f'<div class="plegable-c">{cuerpo_html}</div></details>')
+        cuerpo = "".join(plegable(sec.split("\n", 1)[0].strip(), md(sec.split("\n", 1)[1]), i == 0) for i, sec in enumerate(secciones))
+        cuerpo += plegable("Calendario para organizarnos", calendario().replace("<h2>Calendario para organizarnos</h2>", ""), extra=" org")
+        cuerpo += plegable("Organización y materiales", md(org))
+        cuerpo += plegable("Decisiones pendientes", md(pend))
     else:
         sub = "".join(f'<a href="#{clave}/{e}" data-sub="{e}">{html.escape(n)}</a>' for e, n in etapas)
         cont = ""

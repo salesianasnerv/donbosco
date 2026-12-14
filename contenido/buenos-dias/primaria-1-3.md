@@ -134,6 +134,6 @@ Historias cortas, una dinámica o una canción y una pregunta para hablar. Unos 
 
 **Rezamos.** Gracias, Señor, por Don Bosco y por nuestro colegio. Quiero usar mi magia para hacer felices a los demás.
 
-**Concurso «Abracadabra».** Anunciamos a los ganadores.
+**Nuestro estandarte.** Enseñamos el dibujo que hemos elegido: mañana será el estandarte de la clase en el pasacalles de Don Bosco.
 
 **Escuela de magia.** Tercer sello y carnet de mago firmado.

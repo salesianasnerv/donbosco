@@ -132,4 +132,4 @@ Textos breves de la vida de Don Bosco (muchos de sus Memorias del Oratorio), una
 
 **Rezamos.** Gracias, Señor, por Don Bosco y por los pequeños que nos han enseñado tanto estos días.
 
-**Concurso «Abracadabra».** Anunciamos a los ganadores.
+**Nuestro estandarte.** Enseñamos el dibujo que hemos elegido: mañana será el estandarte de la clase en el pasacalles de Don Bosco.

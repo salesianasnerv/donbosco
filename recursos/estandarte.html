@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estandarte de la clase y tutoría del 15 · Escuela de Magia de Don Bosco</title>
+<link rel="icon" href="../favicon.ico?v=3" sizes="any">
+<link rel="icon" href="../favicon.svg?v=3" type="image/svg+xml">
+<link rel="icon" href="../img/iconos/favicon-32.png?v=3" sizes="32x32" type="image/png">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta name="theme-color" content="#22708c">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fira+Sans+Condensed:wght@600;700;800&family=Fira+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="recursos.css">
+<style>
+@page{size:A4 portrait;margin:0}
+.doc{padding:14mm 16mm 12mm;display:flex;flex-direction:column;font-size:10.5pt;line-height:1.45}
+.doc-cab{display:flex;justify-content:space-between;align-items:center;border-bottom:1.2mm solid var(--amarillo);padding-bottom:3mm;margin-bottom:4mm}
+.doc-cab{gap:5mm}.doc-tit{flex:1}.doc-cab img{height:13mm}.doc-cab img.doc-db{width:24mm;height:24mm}
+.doc-cab .esc{font-size:8.5pt;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:#6b6258}
+.doc h1{font-family:var(--f-display);font-weight:800;font-size:30pt;line-height:1;margin:1mm 0 0}
+.doc h1 span{color:var(--rosa)}
+.doc h2{font-family:var(--f-display);font-weight:800;font-size:15pt;margin:4mm 0 1mm;color:var(--asfalto)}
+.doc p{margin:1mm 0 2mm}
+.doc table{border-collapse:collapse;width:100%;font-size:9.5pt;margin:1mm 0 2mm}
+.doc th{background:var(--asfalto);color:var(--tiza);text-align:left;padding:1.6mm 2.4mm}
+.doc td{border-bottom:.3mm solid #e0d8c9;padding:1.6mm 2.4mm;vertical-align:top}
+.doc ul,.doc ol{margin:1mm 0 2mm;padding-left:6mm}
+.doc li{margin:.6mm 0}
+.destacado{background:var(--tiza);border-left:2mm solid var(--rosa);border-radius:2mm;padding:2.5mm 4mm;margin:2mm 0}
+.doc-pie{margin-top:auto;display:flex;justify-content:space-between;font-size:8pt;color:#8a8175;border-top:.3mm solid #e0d8c9;padding-top:2mm}
+.doc-pie b{font-family:var(--f-display);font-weight:800;font-size:11pt;color:var(--asfalto)}
+.tiempo{display:inline-block;background:var(--azul);color:#fff;border-radius:99px;padding:0 2.5mm;font-weight:600;font-size:9pt;margin-right:1.5mm}
+/* Plantilla del estandarte */
+.plantilla{padding:9mm}
+.pl-marco{position:absolute;inset:7mm;border:2.4mm solid var(--asfalto);border-radius:4mm}
+.pl-marco::after{content:"";position:absolute;inset:1.5mm;border:.5mm solid #d6a300;border-radius:2.5mm}
+.pl-cab{position:absolute;left:12mm;right:12mm;top:12mm;height:34mm;display:flex;align-items:center;gap:5mm}
+.pl-cab img.db{width:32mm;height:32mm}
+.pl-cab .t{flex:1}
+.pl-cab .esc{font:700 10pt var(--f-display);letter-spacing:.18em;text-transform:uppercase;color:#22708c}
+.pl-cab .curso{font:800 30pt/1 var(--f-display);color:var(--asfalto);margin-top:1mm}
+.pl-cab .curso span{color:var(--rosa)}
+.pl-cab img.logo{height:14mm;align-self:flex-start;margin-top:2mm}
+.pl-zona{position:absolute;left:14mm;right:14mm;top:50mm;bottom:56mm;border:.35mm dashed #b6c3c8;border-radius:3mm}
+.pl-aviso{position:absolute;left:14mm;right:14mm;top:47mm;transform:translateY(-100%);font-size:7.5pt;color:#7a878c;text-align:right}
+.pl-clase{position:absolute;left:14mm;right:14mm;bottom:14mm;height:36mm;border-radius:3mm;background:#fff7dc;border:.6mm solid #ffc000;display:flex;align-items:center;padding:0 7mm;gap:5mm}
+.pl-clase b{font:800 22pt var(--f-display);color:var(--asfalto)}
+.pl-clase .l{flex:1;border-bottom:.5mm solid var(--asfalto);height:20mm}
+.pl-estrella{position:absolute;width:6mm;height:6mm}
+/* Banderitas de Infantil */
+.banderitas{display:flex;flex-direction:column;justify-content:space-around;align-items:center;padding:8mm 0}
+.bandera{position:relative;width:186mm;height:126mm}
+.bandera svg.forma{position:absolute;inset:0;width:100%;height:100%}
+.b-pliegue{position:absolute;left:3mm;top:10mm;bottom:10mm;width:12mm;writing-mode:vertical-rl;transform:rotate(180deg);font-size:7pt;color:#8a969b;text-align:center;letter-spacing:.06em}
+.b-db{position:absolute;left:22mm;top:12mm;width:72mm;height:72mm}
+.b-txt{position:absolute;left:98mm;right:30mm;top:12mm;text-align:center}
+.b-viva{font:800 30pt/1 var(--f-display);color:#fff;-webkit-text-stroke:.6mm var(--asfalto);letter-spacing:.02em}
+.b-curso{font:800 15pt var(--f-display);color:#fff;-webkit-text-stroke:.35mm var(--asfalto);margin-top:3mm}
+.b-esc{font-size:7.5pt;letter-spacing:.12em;text-transform:uppercase;color:#6d7a80;margin-top:2mm}
+.b-clase{position:absolute;left:22mm;right:30mm;bottom:12mm;display:flex;align-items:flex-end;gap:3mm;font:700 13pt var(--f-display)}
+.b-clase .l{flex:1;border-bottom:.4mm solid var(--asfalto);height:9mm}
+.b-estrellas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.b-logo{position:absolute;right:31mm;top:62mm;height:9mm}
+</style>
+</head>
+<body>
+<div class="herramientas">
+  <a class="volver" href="../#recursos">← Volver</a>
+  <h1>Estandarte de la clase y tutoría del 15</h1>
+  <div class="grupo" id="docs">
+    <button data-d="plantilla" class="activo">Plantilla para dibujar</button>
+    <button data-d="banderitas">Banderitas de Infantil</button>
+    <button data-d="guia">Guía para tutores</button>
+    <button data-d="tutoria">Ficha tutoría 15</button>
+  </div>
+  <div class="grupo"><a class="boton pdf" id="pdf" href="../pdf/estandarte-plantilla.pdf" download>Descargar PDF</a><button class="imprimir" onclick="print()">Imprimir</button></div>
+</div>
+<div class="ayuda">Elige el documento y <b>descarga su PDF</b> para imprimirlo a tamaño real (A4 vertical). La plantilla se fotocopia una por alumno; el dibujo elegido se amplía a A3 al 141 %.</div>
+<div class="envoltorio">
+
+<div class="hoja a4 plantilla" data-d="plantilla">
+  <div class="pl-marco"></div>
+  <div class="pl-cab"><img class="db" src="../img/donbosco-mago-400.png" alt="Don Bosco mago"><div class="t"><div class="esc">Escuela de Magia de Don Bosco</div><div class="curso">Curso <span>2026/27</span></div></div><img class="logo" src="../img/logo-nervion.png" alt="Salesianas Nervión"></div>
+  <div class="pl-aviso">Dibuja a Don Bosco dentro de la línea de puntos, con colores vivos y trazo grueso</div>
+  <div class="pl-zona"></div>
+  <div class="pl-clase"><b>Clase:</b><div class="l"></div></div>
+</div>
+
+<div class="hoja a4 banderitas" data-d="banderitas">
+  <div class="bandera">
+    <svg class="forma" viewBox="0 0 186 126"><path d="M2 2H184L160 63L184 124H2Z" fill="#fff" stroke="#1d2c33" stroke-width=".8"/><path d="M17 2V124" stroke="#9aa6ab" stroke-width=".4" stroke-dasharray="2 2"/></svg>
+    <div class="b-pliegue">Pliega aquí y pega al palo</div>
+    <img class="b-db" src="../img/donbosco-colorear.png" alt="Don Bosco mago para colorear">
+    <div class="b-txt"><div class="b-viva">¡Viva<br>Don Bosco!</div><div class="b-curso">Curso 2026/27</div><div class="b-esc">Escuela de Magia de Don Bosco</div></div>
+    <img class="b-logo" src="../img/logo-nervion.png" alt="Salesianas Nervión">
+    <svg class="b-estrellas" viewBox="0 0 186 126"><polygon points="25.0,10.0 26.1,12.5 28.8,12.8 26.7,14.6 27.4,17.2 25.0,15.8 22.6,17.2 23.3,14.6 21.2,12.8 23.9,12.5" fill="#fff" stroke="#1d2c33" stroke-width=".5"/><polygon points="92.0,88.0 93.1,90.5 95.8,90.8 93.7,92.6 94.4,95.2 92.0,93.8 89.6,95.2 90.3,92.6 88.2,90.8 90.9,90.5" fill="#fff" stroke="#1d2c33" stroke-width=".5"/><polygon points="145.0,94.5 145.9,96.7 148.3,96.9 146.5,98.5 147.1,100.8 145.0,99.6 142.9,100.8 143.5,98.5 141.7,96.9 144.1,96.7" fill="#fff" stroke="#1d2c33" stroke-width=".5"/><polygon points="23.0,93.0 23.8,94.9 25.9,95.1 24.3,96.4 24.8,98.4 23.0,97.3 21.2,98.4 21.7,96.4 20.1,95.1 22.2,94.9" fill="#fff" stroke="#1d2c33" stroke-width=".5"/></svg>
+    <div class="b-clase">Me llamo:<div class="l"></div>Clase:<div class="l" style="flex:.7"></div></div>
+  </div>
+  <div class="bandera">
+    <svg class="forma" viewBox="0 0 186 126"><path d="M2 2H184L160 63L184 124H2Z" fill="#fff" stroke="#1d2c33" stroke-width=".8"/><path d="M17 2V124" stroke="#9aa6ab" stroke-width=".4" stroke-dasharray="2 2"/></svg>
+    <div class="b-pliegue">Pliega aquí y pega al palo</div>
+    <img class="b-db" src="../img/donbosco-colorear.png" alt="Don Bosco mago para colorear">
+    <div class="b-txt"><div class="b-viva">¡Viva<br>Don Bosco!</div><div class="b-curso">Curso 2026/27</div><div class="b-esc">Escuela de Magia de Don Bosco</div></div>
+    <img class="b-logo" src="../img/logo-nervion.png" alt="Salesianas Nervión">
+    <svg class="b-estrellas" viewBox="0 0 186 126"><polygon points="25.0,10.0 26.1,12.5 28.8,12.8 26.7,14.6 27.4,17.2 25.0,15.8 22.6,17.2 23.3,14.6 21.2,12.8 23.9,12.5" fill="#fff" stroke="#1d2c33" stroke-width=".5"/><polygon points="92.0,88.0 93.1,90.5 95.8,90.8 93.7,92.6 94.4,95.2 92.0,93.8 89.6,95.2 90.3,92.6 88.2,90.8 90.9,90.5" fill="#fff" stroke="#1d2c33" stroke-width=".5"/><polygon points="145.0,94.5 145.9,96.7 148.3,96.9 146.5,98.5 147.1,100.8 145.0,99.6 142.9,100.8 143.5,98.5 141.7,96.9 144.1,96.7" fill="#fff" stroke="#1d2c33" stroke-width=".5"/><polygon points="23.0,93.0 23.8,94.9 25.9,95.1 24.3,96.4 24.8,98.4 23.0,97.3 21.2,98.4 21.7,96.4 20.1,95.1 22.2,94.9" fill="#fff" stroke="#1d2c33" stroke-width=".5"/></svg>
+    <div class="b-clase">Me llamo:<div class="l"></div>Clase:<div class="l" style="flex:.7"></div></div>
+  </div>
+</div>
+
+<div class="hoja a4 doc" data-d="guia">
+  <div class="doc-cab"><img class="doc-db" src="../img/donbosco-mago-400.png" alt="Don Bosco mago"><div class="doc-tit"><div class="esc">Para todos los tutores</div><h1>El estandarte <span>de la clase</span></h1></div><img src="../img/logo-nervion.png" alt="Salesianas Nervión"></div>
+  <p>Cada clase de Primaria, ESO, Bachillerato y CCFF lleva su estandarte en el <b>pasacalles del viernes 29</b>; en Infantil, cada niño lleva su banderita. Cada alumno hace un dibujo en la plantilla; la clase elige uno y ese dibujo, ampliado a A3, es el estandarte. No es un concurso: no hay premios ni jurado.</p>
+  <h2>Lo que tiene que llevar</h2>
+  <ul><li><b>Don Bosco</b>: Juanito saltimbanqui, el joven de la Sociedad de la Alegría, el sacerdote con sus chicos o Don Bosco mago.</li>
+    <li><b>Curso 2026/27</b> (ya viene en la plantilla).</li>
+    <li><b>La clase</b>, en grande: por ejemplo «3º B Primaria».</li></ul>
+  <h2>Por etapas</h2>
+  <table><tr><th>Etapa</th><th>Cómo</th><th>Cuándo</th></tr>
+    <tr><td><b>Infantil</b></td><td>En vez de estandarte, <b>cada niño colorea su banderita</b> (2 por A4) y la lleva en el pasacalles pegada a un palo</td><td>Semanas 2 y 3</td></tr>
+    <tr><td><b>Primaria</b></td><td>Cada alumno, en la plantilla</td><td>Semanas 1 y 2 (Plástica o tutoría)</td></tr>
+    <tr><td><b>ESO, Bachillerato y CCFF</b></td><td>Cada alumno, en la plantilla</td><td>Tutoría del viernes 15</td></tr></table>
+  <h2>Fechas</h2>
+  <table><tr><th style="width:30%">Cuándo</th><th>Qué hace el tutor</th></tr>
+    <tr><td><b>Hasta el lunes 25</b></td><td>Recoge los dibujos</td></tr>
+    <tr><td><b>Lunes 25</b></td><td>La clase vota (por ejemplo, con gomets en la pared) y el tutor confirma</td></tr>
+    <tr><td><b>Martes 26 – miércoles 27</b></td><td>Amplía el dibujo a A3: fotocopia en color al <b>141 %</b>, o escaneado e impresión en A3. Lo plastifica si puede</td></tr>
+    <tr><td><b>Jueves 28</b></td><td>Lo presenta en clase en el último Buenos días</td></tr>
+    <tr><td><b>Viernes 29</b></td><td>Pasacalles: cómo se lleva y quién lo lleva lo indica la comisión de fiestas</td></tr></table>
+  <div class="destacado"><b>Para que luzca:</b> rotulador mejor que lápiz, colores vivos, nada pegado al borde y el nombre de la clase bien grande. Después, los estandartes pueden exponerse en los pasillos.</div>
+  <div class="doc-pie"><b>Escuela de Magia de Don Bosco · La alegría tiene truco</b><span>Salesianas Nervión · Pastoral</span></div>
+</div>
+
+<div class="hoja a4 doc" data-d="tutoria">
+  <div class="doc-cab"><img class="doc-db" src="../img/donbosco-mago-400.png" alt="Don Bosco mago"><div class="doc-tit"><div class="esc">Para el profesorado de ESO, Bachillerato y CCFF</div><h1>Tutoría del <span>viernes 15</span></h1></div><img src="../img/logo-nervion.png" alt="Salesianas Nervión"></div>
+  <p><b>Objetivo:</b> que <b>todos</b> hagan su dibujo para el estandarte de la clase y, de forma <b>opcional</b>, que los grupos que quieran preparen algo para bajar el <b>viernes 22</b> a su clase madrina de Infantil o Primaria.</p>
+  <h2>La hora, paso a paso</h2>
+  <ol><li><span class="tiempo">5 min</span>Contamos el reto: Don Bosco aprendió trucos de los saltimbanquis para alegrar a los chicos y llevarlos a Dios. Ahora los maestros de magos sois vosotros.</li>
+    <li><span class="tiempo">30 min</span>Cada alumno dibuja su estandarte en la plantilla: Don Bosco, «Curso 2026/27» y la clase. Se entrega al tutor hasta el lunes 25.</li>
+    <li><span class="tiempo">20 min</span><b>Opcional:</b> los grupos que quieran eligen qué llevarán el día 22 (abajo) y empiezan. Se puede terminar durante la semana del 18.</li>
+    <li><span class="tiempo">5 min</span>Recogemos dibujos y apuntamos los grupos que bajarán el 22.</li></ol>
+  <h2>Ideas para el día 22 (opcional)</h2>
+  <table><tr><th>Qué</th><th>Ideas</th><th>Herramientas gratuitas</th></tr>
+    <tr><td><b>Canción de Don Bosco</b></td><td>Letra sobre Don Bosco o «la alegría tiene truco» con estribillo fácil y gestos para los pequeños</td><td>Gemini o ChatGPT para la letra, Suno para la música, desde la cuenta del profesor</td></tr>
+    <tr><td><b>Trucos de magia y malabares</b></td><td>Un número de 3 minutos y un truco sencillo para enseñarles</td><td>Las fichas de trucos de esta web</td></tr>
+    <tr><td><b>Vídeo</b></td><td>Un episodio de la vida de Don Bosco contado en 2 minutos</td><td>Canva o CapCut, sin caras ni voces de alumnos</td></tr>
+    <tr><td><b>Cuento, juego o marionetas</b></td><td>Juanito saltimbanqui, el sueño de los nueve años, Bartolomé Garelli</td><td>Marionetas de calcetín, cartulina</td></tr></table>
+  <div class="destacado"><b>Cuidado con la IA.</b> Muchas herramientas exigen 14 años o más, o permiso de las familias. Úsalas desde la cuenta del profesor o en grupo, y no subas fotos ni voces de alumnos.</div>
+  <h2>El viernes 22</h2>
+  <p>CCFF baja a Infantil (los voluntarios de Bachillerato, en el recreo); 1º-2º ESO a 1º-3º de Primaria; 3º-4º ESO a 4º-6º. Llevan lo preparado, ponen el 2º sello en los carnets y reciben su diploma de maestro de magos.</p>
+  <div class="doc-pie"><b>Escuela de Magia de Don Bosco · La alegría tiene truco</b><span>Salesianas Nervión · Pastoral</span></div>
+</div>
+
+</div>
+<script>
+const DOCS=['plantilla','banderitas','guia','tutoria'];
+function ver(d){document.querySelectorAll('.hoja').forEach(h=>h.classList.toggle('oculto',h.dataset.d!==d));
+  document.querySelectorAll('#docs button').forEach(b=>b.classList.toggle('activo',b.dataset.d===d));history.replaceState(null,'','#'+d);document.getElementById('pdf').href='../pdf/estandarte-'+d+'.pdf';}
+document.querySelectorAll('#docs button').forEach(b=>b.onclick=()=>ver(b.dataset.d));
+ver(DOCS.includes(location.hash.slice(1))?location.hash.slice(1):'plantilla');
+</script>
+<script src="ajustar.js"></script>
+<script src="../js/pwa.js"></script>
+</body>
+</html>

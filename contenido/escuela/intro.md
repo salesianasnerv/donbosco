@@ -6,14 +6,14 @@ El hilo de los tres grados (aprendices de mago, magos y maestros de magos) está
 ### Los mayores bajan a los pequeños
 
 
-ESO y CCFF preparan en la hora de tutoría del **viernes 15** (en Bachillerato, solo los voluntarios) algo para los pequeños, en grupos. El **viernes 22** bajan a su clase madrina de Infantil o Primaria y se lo hacen.
+En la hora de tutoría del **viernes 15**, ESO, Bachillerato y CCFF dibujan el estandarte de su clase (Parte 3) y, **de forma opcional**, preparan en grupos algo para los pequeños (en Bachillerato, solo los voluntarios). El **viernes 22** bajan a su clase madrina de Infantil o Primaria y se lo hacen.
 
-| Qué pueden preparar | Cómo lo presentan el día 22 |
+| Qué pueden preparar (opcional) | Cómo lo presentan el día 22 |
 | --- | --- |
 | Una canción sobre Don Bosco o la Escuela de magia (pueden usar IA para la música o la letra) | La cantan y la enseñan con gestos |
-| Un dibujo o cartel de Don Bosco mago o de un episodio de su vida | Lo regalan a la clase y lo explican |
+| Un cuento o un juego sobre Don Bosco | Lo cuentan o juegan con ellos |
 | Un número corto de magia, malabares o marionetas | Lo representan y enseñan un truco sencillo |
-| Algo libre: vídeo hecho con IA, manualidad, cuento, juego... | Lo proyectan, lo hacen con ellos o lo regalan |
+| Algo libre: vídeo hecho con IA, manualidad, dibujo... | Lo proyectan, lo hacen con ellos o lo regalan |
 
 **Cuidado con la IA.** Muchas herramientas de IA exigen 14 años o más, o el permiso de las familias. Conviene usar solo herramientas gratuitas, desde la cuenta del profesor o en grupo, y no subir fotos ni voces de alumnos.
 

@@ -12,21 +12,21 @@
 | Fichas de malabares y marionetas | ESO, CCFF, Primaria | Incluye cómo hacer las pelotas de globo y arroz |
 | Carteles de pasillo 100 × 40 cm | Espacios comunes | Uno por semana (infancia, juventud, sacerdote y fundador), más el lema |
 | Línea del tiempo de Don Bosco en el recibidor | Espacios comunes | Opcional: se completa cada lunes con la etapa de su vida |
-| Ficha del concurso para tutores | Tutores de ESO, Bachillerato y CCFF | Categorías, ideas y herramientas gratuitas |
+| Plantilla del estandarte y ficha de la tutoría del 15 | Todos los tutores | Plantilla A4 para dibujar; se amplía a A3 |
 
 **Vídeos.** Un vídeo de presentación y tutoriales animados de 4 a 6 trucos, con manos ilustradas y voz de Alma (castellano) en ElevenLabs. Sin grabar a alumnos ni profesores. Máximo uno por semana en los Buenos días.
 
 **Web.** Esta misma web (donbosco-nervion.vercel.app) recoge todo el material y se irá completando con las fichas, láminas y vídeos.
 
-**Jueves 28 · Cierre de la campaña en clase.** Último Buenos días con el anuncio de los ganadores del concurso. Graduación en clase: Infantil recibe el carnet de aprendiz de mago y Primaria el de mago, firmados.
+**Jueves 28 · Cierre de la campaña en clase.** Último Buenos días con la presentación del estandarte de la clase. Graduación en clase: Infantil recibe el carnet de aprendiz de mago y Primaria el de mago, firmados.
 
-**Decisiones pendientes**
+<!-- corte -->
 
 - [ ] Visto bueno del equipo de Pastoral al planteamiento.
 - [ ] Si se pone la línea del tiempo en el recibidor o basta con los carteles.
 - [ ] Comprobar el lema del Aguinaldo 2027 del Rector Mayor por si conviene enlazarlo.
 - [ ] Confirmar con cada ciclo (Informática, Administrativo, Auxiliar de enfermería, Farmacia y parafarmacia) su aportación.
-- [x] Bachillerato entero (1º y 2º) participa como voluntario: bajan a Infantil en el recreo del viernes 22.
-- [x] Jurado del concurso: solo el equipo de Pastoral.
+- ✓ Bachillerato entero (1º y 2º) participa como voluntario: bajan a Infantil en el recreo del viernes 22.
+- ✓ Se quita el concurso: cada clase hace su estandarte para el pasacalles (entrega lunes 25).
 - [ ] Reparto definitivo de clases madrinas, hora de la visita del 22.
-- [ ] Hablar con la comisión de fiestas por si quiere usar la canción ganadora en el pasacalles del 29.
+- [ ] Hablar con la comisión de fiestas: estandartes en el pasacalles (cómo se llevan y quién los lleva).

@@ -155,7 +155,7 @@ a.cal-d:hover{transform:translateY(-2px);box-shadow:0 6px 16px -8px rgba(0,0,0,.
 .org-leyenda{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
 .org-leyenda span,.org li{--t:var(--azul)}
 .org-leyenda span{font:600 .78rem var(--f-display);padding:3px 10px;border-radius:99px;background:color-mix(in srgb,var(--t) 16%,#fff);border-left:4px solid var(--t)}
-.oc-equipo{--t:#1d2c33!important}.oc-bbdd{--t:#3490b0!important}.oc-magia{--t:#ee712a!important}.oc-concurso{--t:#b6bc00!important}.oc-deco{--t:#ffc000!important}.oc-fiesta{--t:#22708c!important}
+.oc-equipo{--t:#1d2c33!important}.oc-bbdd{--t:#3490b0!important}.oc-magia{--t:#ee712a!important}.oc-estandarte{--t:#b6bc00!important}.oc-deco{--t:#ffc000!important}.oc-fiesta{--t:#22708c!important}
 .org ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px}
 .org li{font-size:.76rem;line-height:1.25;padding:4px 7px;border-radius:7px;background:color-mix(in srgb,var(--t) 13%,#fff);border-left:3px solid var(--t)}
 .org-previo{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
@@ -180,3 +180,14 @@ a.cal-d:hover{transform:translateY(-2px);box-shadow:0 6px 16px -8px rgba(0,0,0,.
   .org-d{min-height:0}
   .org-d:has(ul:empty){display:none}
 }
+
+/* Secciones plegables (Hilo conductor) */
+details.plegable{padding:0}
+details.plegable>summary{cursor:pointer;list-style:none;padding:15px 18px;font:800 1.2rem var(--f-display);display:flex;align-items:center;gap:12px}
+details.plegable>summary::-webkit-details-marker{display:none}
+details.plegable>summary::before{content:"";width:9px;height:9px;border-right:2.5px solid var(--naranja);border-bottom:2.5px solid var(--naranja);transform:rotate(-45deg);transition:transform .2s;flex:none}
+details.plegable[open]>summary::before{transform:rotate(45deg)}
+details.plegable>summary:hover{color:var(--azul-ink)}
+.plegable-c{padding:0 18px 16px}
+.plegable-c>*:first-child{margin-top:0}
+@media print{details.plegable>summary::before{display:none}}

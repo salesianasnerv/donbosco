@@ -8,7 +8,7 @@ const TAREAS = [
   ['recursos/carnets.html?tipo=mago', 'carnets-mago'],
   ['recursos/diploma.html', 'diploma'],
   ...['todas', 'infantil', 'primaria', 'eso', 'ccff'].map(e => [`recursos/trucos.html?etapa=${e}`, `trucos-${e}`]),
-  ...['bases', 'etiquetas', 'jurado', 'tutoria'].map(d => [`recursos/concurso.html?v=${d}#${d}`, `concurso-${d}`]),
+  ...['plantilla', 'banderitas', 'guia', 'tutoria'].map(d => [`recursos/estandarte.html?v=${d}#${d}`, `estandarte-${d}`]),
   ['recursos/laminas.html', 'laminas-todas'],
   ...['aprendiz-mago', 'juanito-malabares', 'donbosco-chistera'].map(i => [`recursos/laminas.html?id=${i}`, `laminas-${i}`]),
   ['recursos/carteles.html', 'carteles-100x40'],

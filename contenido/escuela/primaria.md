@@ -2,11 +2,11 @@
 
 Toda Primaria consigue el carnet de mago. Los de 4º-6º, además, pueden enseñar un truco a Infantil en la 3ª semana.
 
-| Semana | Escuela de magia | Sello y concurso |
+| Semana | Escuela de magia | Sello y estandarte |
 | --- | --- | --- |
 | 1ª · 11–15 | Reciben el carnet de mago. 1º-3º: la cuerda cortada que se une. 4º-6º: la cuerda y malabares de pañuelos | Viernes 15: 1er sello |
 | 2ª · 18–22 | 1º-3º: el lápiz de goma. 4º-6º: la carta adivinada y la cinta de Möbius | Viernes 22: visita de su clase madrina de ESO y 2º sello |
-| 3ª · 25–28 | 1º-3º: repasan sus trucos. 4º-6º: si se quiere, enseñan un truco a Infantil | Concurso: dibujo hasta el martes 26. Jueves 28: 3er sello y carnet firmado |
+| 3ª · 25–28 | 1º-3º: repasan sus trucos. 4º-6º: si se quiere, enseñan un truco a Infantil | Lunes 25: entrega y votación del estandarte. Jueves 28: 3er sello y carnet firmado |
 
 **1º-3º · Carnet de mago.** Igual que Infantil, pero cada sello exige además aprender un truco y saber explicar su mensaje.
 

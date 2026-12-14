@@ -1,9 +1,11 @@
 <!-- Calendario de organización (pestaña Hilo conductor).
      Cada «# » es un día (número de enero) o un bloque previo (antes, vuelta).
-     Cada línea: - tipo | texto. Tipos: equipo, bbdd, magia, concurso, deco -->
+     Cada línea: - tipo | texto. Tipos: equipo, bbdd, magia, estandarte, deco -->
 # antes · Antes de Navidad
 - equipo | Visto bueno del equipo de Pastoral y presentación al claustro
-- magia | Fichas de trucos y tutoría del 15 en manos del profesorado de ESO y CCFF
+- magia | Fichas de trucos y ficha de la tutoría del 15 al profesorado de ESO, Bachillerato y CCFF
+- estandarte | Plantilla del estandarte a todos los tutores
+- equipo | Hablar con la comisión de fiestas: estandartes en el pasacalles
 - magia | Bachillerato: abrir la lista de voluntarios
 - deco | Encargar o imprimir los carteles de pasillo y la línea del tiempo
 
@@ -27,7 +29,8 @@
 - bbdd | Infancia
 
 # 15
-- magia | Tutoría: ESO y CCFF preparan lo del día 22
+- estandarte | Tutoría de ESO, Bachillerato y CCFF: dibujo del estandarte
+- magia | Opcional: preparar lo del día 22
 - magia | 1er sello en los carnets
 
 # 18
@@ -51,17 +54,17 @@
 # 25
 - bbdd | Sacerdote y fundador (Palabra de Dios) y recuerdo de San Francisco de Sales
 - deco | Cartel de la 3ª semana e hitos 1841-1934
+- estandarte | Entrega de dibujos y votación en cada clase (Infantil: terminar las banderitas)
 
 # 26
-- concurso | Último día para entregar los trabajos
-- concurso | El jurado (Pastoral) empieza a valorar
+- estandarte | Ampliar a A3 e imprimir los estandartes
 
 # 27
-- concurso | Jurado: elegir ganadores
+- estandarte | Último día para imprimir y plastificar
 
 # 28
-- bbdd | Último Buenos días: ganadores del concurso
+- bbdd | Último Buenos días: presentamos el estandarte de la clase
 - magia | Cierre en clase: 3er sello y carnets firmados
 
 # 29
-- fiesta | Fiesta de Don Bosco: Eucaristía y pasacalles (comisión de fiestas)
+- fiesta | Fiesta de Don Bosco: Eucaristía y pasacalles con los estandartes (comisión de fiestas)

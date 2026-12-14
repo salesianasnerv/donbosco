@@ -138,4 +138,4 @@ Textos breves con más fondo, una pregunta personal y un momento de silencio. Un
 
 **Rezamos.** Gracias, Señor, por Don Bosco y por todo lo que he recibido aquí.
 
-**Concurso «Abracadabra».** Anunciamos a los ganadores.
+**Nuestro estandarte.** Enseñamos el dibujo que hemos elegido: mañana será el estandarte de la clase en el pasacalles de Don Bosco.

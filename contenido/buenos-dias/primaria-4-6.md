@@ -136,6 +136,6 @@ Historias con algo más de detalle, una noticia, un vídeo a la semana y dinámi
 
 **Rezamos.** Gracias, Señor, por Don Bosco. Que sepamos usar nuestra magia para alegrar a los demás.
 
-**Concurso «Abracadabra».** Anunciamos a los ganadores.
+**Nuestro estandarte.** Enseñamos el dibujo que hemos elegido: mañana será el estandarte de la clase en el pasacalles de Don Bosco.
 
 **Escuela de magia.** Tercer sello y carnet de mago firmado.

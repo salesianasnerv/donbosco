@@ -1,5 +1,5 @@
 // Generado por fuentes/generar_sw.py: no editar a mano.
-const VERSION = "donbosco-v7";
+const VERSION = "donbosco-v9";
 const ARCHIVOS = [
   "./",
   "./index.html",
@@ -11,8 +11,8 @@ const ARCHIVOS = [
   "./js/pwa.js",
   "./recursos/carnets.html",
   "./recursos/carteles.html",
-  "./recursos/concurso.html",
   "./recursos/diploma.html",
+  "./recursos/estandarte.html",
   "./recursos/laminas.html",
   "./recursos/linea-tiempo.html",
   "./recursos/trucos.html",
@@ -20,6 +20,7 @@ const ARCHIVOS = [
   "./recursos/ajustar.js",
   "./recursos/laminas.js",
   "./recursos/trucos.js",
+  "./img/donbosco-colorear.png",
   "./img/donbosco-mago-400.png",
   "./img/donbosco-mago.png",
   "./img/firma-don-bosco-blanca.png",
@@ -46,11 +47,11 @@ const ARCHIVOS = [
   "./pdf/carnets-mago.pdf",
   "./pdf/carteles-100x40.pdf",
   "./pdf/carteles-mosaico-a3.pdf",
-  "./pdf/concurso-bases.pdf",
-  "./pdf/concurso-etiquetas.pdf",
-  "./pdf/concurso-jurado.pdf",
-  "./pdf/concurso-tutoria.pdf",
   "./pdf/diploma.pdf",
+  "./pdf/estandarte-banderitas.pdf",
+  "./pdf/estandarte-guia.pdf",
+  "./pdf/estandarte-plantilla.pdf",
+  "./pdf/estandarte-tutoria.pdf",
   "./pdf/laminas-aprendiz-mago.pdf",
   "./pdf/laminas-donbosco-chistera.pdf",
   "./pdf/laminas-juanito-malabares.pdf",
