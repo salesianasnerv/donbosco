@@ -53,19 +53,20 @@
 .pl-clase .l{flex:1;border-bottom:.5mm solid var(--asfalto);height:20mm}
 .pl-estrella{position:absolute;width:6mm;height:6mm}
 /* Ejemplos */
-.ej-fila{display:flex;justify-content:space-between;gap:4mm;margin:3mm 0}
-.ej{width:58mm;text-align:center;font-size:8.5pt;color:#55636a}
-.ej .mini{width:56mm;height:79.2mm;position:relative;overflow:hidden;box-shadow:0 .6mm 2mm rgba(0,0,0,.25);border-radius:1mm;background:#fff}
-.ej .mini .mini-hoja{position:absolute;left:0;top:0;width:210mm;height:297mm;background:#fff;transform:scale(.2667);transform-origin:0 0}
+.ej-fila{display:flex;justify-content:space-between;gap:12mm;margin:4mm 0 2mm}
+.ej{flex:1;text-align:center;font-size:8.5pt;color:#55636a;background:#f3f7f9;border:.4mm solid #d6e3e9;border-radius:3mm;padding:5mm 3mm 4mm;overflow:hidden}
+.ej b{display:block;margin-top:3mm;font-size:10pt;color:var(--azul-ink)}
+.ej .mini{width:44mm;height:62.2mm;position:relative;overflow:hidden;box-shadow:0 .6mm 2mm rgba(0,0,0,.25);border-radius:1mm;background:#fff}
+.ej .mini .mini-hoja{position:absolute;left:0;top:0;width:210mm;height:297mm;background:#fff;transform:scale(.20952);transform-origin:0 0}
 .ej .palo{display:none}
-.ej .sop{position:relative;width:56mm;height:104mm;margin:0 auto;isolation:isolate}
-.ej .sop .mini{position:absolute;left:0;top:6mm}
-.ej .palo1{position:absolute;left:27mm;top:0;width:2.2mm;height:104mm;background:#b98b55;border-radius:1mm;z-index:-1}
-.ej .palo2{position:absolute;top:0;width:2.2mm;height:96mm;background:#b98b55;border-radius:1mm}
-.ej .trav{position:absolute;left:-3mm;right:-3mm;top:0;height:2.6mm;background:#b98b55;border-radius:1.3mm}
-.ej .trav-c{position:absolute;top:2mm;width:.5mm;height:5mm;background:#8a6a43}
-.ej .trav-p{position:absolute;left:27mm;top:-6mm;width:2.2mm;height:102mm;background:#b98b55;border-radius:1mm;z-index:-1}
-.ej .cinta{position:absolute;top:85mm;width:3mm;height:11mm;border-radius:0 0 1mm 1mm}
+.ej .sop{position:relative;width:44mm;height:86mm;margin:0 auto;isolation:isolate}
+.ej .sop .mini{position:absolute;left:0;top:8mm}
+.ej .palo1{position:absolute;left:20.9mm;top:2mm;width:2.2mm;height:84mm;background:#b98b55;border-radius:1mm;z-index:-1}
+.ej .palo2{position:absolute;top:2mm;width:2.2mm;height:84mm;background:#b98b55;border-radius:1mm}
+.ej .trav{position:absolute;left:-3mm;right:-3mm;top:2mm;height:2.6mm;background:#b98b55;border-radius:1.3mm}
+.ej .trav-c{position:absolute;top:4.6mm;width:.5mm;height:3.4mm;background:#8a6a43}
+.ej .trav-p{position:absolute;left:20.9mm;top:0;width:2.2mm;height:86mm;background:#b98b55;border-radius:1mm;z-index:-1}
+.ej .cinta{position:absolute;top:70.2mm;width:3mm;height:11mm;border-radius:0 0 1mm 1mm}
 
 .pl-dibujo{position:absolute;left:20mm;right:20mm;top:56mm;bottom:61mm;border-radius:3mm;overflow:hidden}
 .pl-dibujo img{width:100%;height:100%;object-fit:cover}
@@ -138,15 +139,15 @@
     <div class="ej"><div class="sop"><div class="palo1"></div><div class="mini"><div class="mini-hoja plantilla"><div class="pl-marco"></div>
   <div class="pl-cab"><img class="db" src="../img/donbosco-mago-400.png" alt=""><div class="t"><div class="esc">Escuela de Magia de Don Bosco</div><div class="curso">Curso <span>2026/27</span></div></div><img class="logo" src="../img/logo-nervion.png" alt=""></div>
   <div class="pl-dibujo"><img src="../img/estandartes/primaria.jpg" style="object-position:50% 50%" alt=""></div>
-  <div class="pl-clase"><b>Clase:</b><div class="escrito">2º A Primaria</div></div></div></div></div><b>Con un palo</b><br>Listón de 1 m pegado por detrás con cinta americana. Lo lleva un alumno.</div>
-    <div class="ej"><div class="sop"><div class="palo2" style="left:-2.5mm"></div><div class="palo2" style="right:-2.5mm"></div><div class="mini"><div class="mini-hoja plantilla"><div class="pl-marco"></div>
+  <div class="pl-clase"><b>Clase:</b><div class="escrito">2º A Primaria</div></div></div></div></div><b>1 · Con un palo</b>Listón de 1 m pegado por detrás con cinta americana. Lo lleva un alumno.</div>
+    <div class="ej"><div class="sop"><div class="palo2" style="left:-2.2mm"></div><div class="palo2" style="right:-2.2mm"></div><div class="mini"><div class="mini-hoja plantilla"><div class="pl-marco"></div>
   <div class="pl-cab"><img class="db" src="../img/donbosco-mago-400.png" alt=""><div class="t"><div class="esc">Escuela de Magia de Don Bosco</div><div class="curso">Curso <span>2026/27</span></div></div><img class="logo" src="../img/logo-nervion.png" alt=""></div>
   <div class="pl-dibujo"><img src="../img/estandartes/eso.jpg" style="object-position:50% 35%" alt=""></div>
-  <div class="pl-clase"><b>Clase:</b><div class="escrito">3º ESO B</div></div></div></div></div><b>Con dos palos</b><br>Uno a cada lado: lo llevan dos alumnos y no gira con el viento.</div>
+  <div class="pl-clase"><b>Clase:</b><div class="escrito">3º ESO B</div></div></div></div></div><b>2 · Con dos palos</b>Uno a cada lado: lo llevan dos alumnos y no gira con el viento.</div>
     <div class="ej"><div class="sop"><div class="trav-p"></div><div class="trav"></div><div class="trav-c" style="left:6mm"></div><div class="trav-c" style="right:6mm"></div><div class="mini"><div class="mini-hoja plantilla"><div class="pl-marco"></div>
   <div class="pl-cab"><img class="db" src="../img/donbosco-mago-400.png" alt=""><div class="t"><div class="esc">Escuela de Magia de Don Bosco</div><div class="curso">Curso <span>2026/27</span></div></div><img class="logo" src="../img/logo-nervion.png" alt=""></div>
   <div class="pl-dibujo"><img src="../img/estandartes/ccff.jpg" style="object-position:50% 50%" alt=""></div>
-  <div class="pl-clase"><b>Clase:</b><div class="escrito">1º Farmacia</div></div></div></div><div class="cinta" style="left:8mm;background:#3490b0"></div><div class="cinta" style="left:20mm;background:#b6bc00"></div><div class="cinta" style="left:32mm;background:#ee712a"></div><div class="cinta" style="left:44mm;background:#ffc000"></div></div><b>Colgado de un travesaño</b><br>Tipo estandarte procesional, con cintas de colores abajo.</div>
+  <div class="pl-clase"><b>Clase:</b><div class="escrito">1º Farmacia</div></div></div></div><div class="cinta" style="left:6mm;background:#3490b0"></div><div class="cinta" style="left:16mm;background:#b6bc00"></div><div class="cinta" style="left:25mm;background:#ee712a"></div><div class="cinta" style="left:35mm;background:#ffc000"></div></div><b>3 · Colgado de un travesaño</b>Tipo estandarte procesional, con cintas de colores abajo.</div>
   </div>
   <h2>Ideas para que destaque</h2>
   <ul><li><b>Cintas de colores</b> (azul, verde, naranja y amarillo, los del curso) colgando por debajo, una por cada grupo de la clase.</li>
