@@ -38,7 +38,7 @@ def md(texto, etapa=None, enlaces=True):
     if enlaces:
         h = enlazar_html(h, etapa)
     h = semanas_color(h)
-    h = h.replace("<table>", '<div class="tabla"><table>').replace("</table>", "</table></div>")
+    h = re.sub(r"<table(\s[^>]*)?>", lambda m: '<div class="tabla">' + m.group(0), h).replace("</table>", "</table></div>")
     h = h.replace("<li>[ ] ", '<li class="tarea">')
     return h
 
