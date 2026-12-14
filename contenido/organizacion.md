@@ -26,6 +26,7 @@
 - [ ] Si se pone la línea del tiempo en el recibidor o basta con los carteles.
 - [ ] Comprobar el lema del Aguinaldo 2027 del Rector Mayor por si conviene enlazarlo.
 - [ ] Confirmar con cada ciclo (Informática, Administrativo, Auxiliar de enfermería, Farmacia y parafarmacia) su aportación.
-- [x] Bachillerato entero (1º y 2º) participa como voluntario.
-- [ ] Reparto definitivo de clases madrinas, hora de la visita del 22 y jurado del concurso.
+- [x] Bachillerato entero (1º y 2º) participa como voluntario: bajan a Infantil en el recreo del viernes 22.
+- [x] Jurado del concurso: solo el equipo de Pastoral.
+- [ ] Reparto definitivo de clases madrinas, hora de la visita del 22.
 - [ ] Hablar con la comisión de fiestas por si quiere usar la canción ganadora en el pasacalles del 29.

@@ -21,7 +21,7 @@ ESO y CCFF preparan en la hora de tutoría del **viernes 15** (en Bachillerato, 
 
 | Mayores | Bajan a |
 | --- | --- |
-| CCFF y voluntarios de Bachillerato | Infantil |
+| CCFF (y voluntarios de Bachillerato en el recreo) | Infantil |
 | 1º-2º ESO | 1º-3º Primaria |
 | 3º-4º ESO | 4º-6º Primaria |
 

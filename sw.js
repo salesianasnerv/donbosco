@@ -1,5 +1,5 @@
 // Generado por fuentes/generar_sw.py: no editar a mano.
-const VERSION = "donbosco-v4";
+const VERSION = "donbosco-v5";
 const ARCHIVOS = [
   "./",
   "./index.html",

@@ -90,7 +90,7 @@ Textos breves con más fondo, una pregunta personal y un momento de silencio. Un
 
 ## Viernes 22 · Testimonio breve · Laura Vicuña
 
-*Hoy es breve: hoy CCFF y los voluntarios de Bachillerato bajáis a Infantil.*
+*Hoy es breve: hoy CCFF baja a Infantil, y los voluntarios de Bachillerato, en el recreo.*
 
 **Testimonio.** Laura Vicuña nació en Chile en 1891. Su madre, viuda y sin recursos, acabó viviendo en Argentina con un hombre que la maltrataba. Laura estudiaba en el colegio de las Hijas de María Auxiliadora de Junín de los Andes. Con 12 años ofreció su vida a Dios para que su madre saliera de esa situación. Murió el 22 de enero de 1904, y su madre cambió de vida. Es beata desde 1988.
 
