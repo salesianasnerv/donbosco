@@ -3,16 +3,21 @@
 Campaña de Don Bosco 2027 de Pastoral · Salesianas Nervión (Sevilla).
 Del 11 al 28 de enero de 2027. Lema del curso: «Aquí y ahora». «El Reino de Dios está en medio de nosotros» (Lc 17, 21).
 
-- `planteamiento/planteamiento.md`: planteamiento por etapas (borrador de trabajo).
-- `img/cartel.jpg`: cartel general de la campaña (original en `fuentes/cartel_original.png`).
+Web: https://donbosco-nervion.vercel.app (borrador)
 
-Web prevista: donbosco-nervion.vercel.app
+## Dónde está cada cosa
+
+- `contenido/`: todos los textos de la web, en Markdown (se pueden editar).
+  - `hilo.md` y `organizacion.md`: pestaña «Hilo conductor».
+  - `buenos-dias/`: Parte 1. `intro.md` y un archivo por etapa (`#` = semana, `##` = día: `Día · Tipo · Título`).
+  - `escuela/`: Parte 2. `intro.md` y un archivo por etapa.
+  - `abracadabra/`: Parte 3. `intro.md` y un archivo por etapa.
+- `img/`: cartel y logo del colegio. Cartel original en `fuentes/cartel_original.png`.
+- `planteamiento/planteamiento.md`: primer planteamiento (instantánea del 14/12/2026).
 
 ## Cómo se actualiza la web
-
-La web (`index.html`) se genera a partir de `planteamiento/planteamiento.md`:
 
     pip install markdown
     python3 fuentes/build.py
 
-Fuentes editables en `fuentes/` (plantilla HTML, script y cartel original en PNG).
+Genera `index.html` a partir de `contenido/`, `fuentes/plantilla.html`, `css/estilo.css` y `js/pestanas.js`.
