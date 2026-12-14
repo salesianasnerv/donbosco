@@ -82,7 +82,7 @@ Historias con algo más de detalle, una noticia, un vídeo a la semana y dinámi
 
 ## Jueves 21 · Vídeo · Luis Comollo y el seminario
 
-**Vídeo.** Un vídeo corto sobre la juventud de Don Bosco (pendiente de elegir o de hacer con la voz de Alma).
+**Vídeo.** Un vídeo corto sobre la juventud de Don Bosco (en preparación).
 
 **Historia.** En Chieri, Juan conoció a Luis Comollo, un chico pacífico y muy creyente. Cuando unos compañeros le pegaron, Luis los perdonó. Juan aprendió de él que la fuerza de verdad está en el perdón. En 1835 Juan entró en el seminario para hacerse sacerdote.
 

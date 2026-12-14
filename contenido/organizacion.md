@@ -12,7 +12,7 @@ Todo se imprime en el cole, sin herramientas de pago. Pulsa en cada material par
 | [Ficha de la tutoría del viernes 15](recursos/estandarte.html#tutoria) | ESO, Bachillerato y CCFF | Dibujo del estandarte e ideas opcionales para el día 22 |
 | [Carteles de pasillo 100 × 40 cm](recursos/carteles.html) | Espacios comunes | El lema y uno por semana; PDF para imprenta y en hojas A3 |
 | [Línea del tiempo de Don Bosco](recursos/linea-tiempo.html) | Recibidor | Hojas A4 que se completan cada lunes |
-| Vídeos | Buenos días | En preparación: presentación y tutoriales de trucos con voz de Alma (ElevenLabs). Sin grabar a alumnos ni profesores |
+| Vídeos | Buenos días | En preparación |
 
 <!-- corte -->
 

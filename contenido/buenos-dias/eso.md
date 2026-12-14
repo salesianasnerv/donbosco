@@ -34,7 +34,7 @@ Textos breves de la vida de Don Bosco (muchos de sus Memorias del Oratorio), una
 
 ## Jueves 14 · Vídeo · Atraer para educar
 
-**Vídeo.** Un vídeo corto sobre Juanito el saltimbanqui (pendiente de elegir o de hacer con la voz de Alma).
+**Vídeo.** Un vídeo corto sobre Juanito el saltimbanqui (en preparación).
 
 **Texto.** Juanito aprendió de los saltimbanquis de las ferias juegos de manos, malabares y a andar por la cuerda. Los domingos montaba un espectáculo para los chicos del pueblo, pero antes rezaban el rosario y les repetía la homilía. Su truco era ese: ganarse a los demás con lo que sabía hacer para llevarlos a algo mejor.
 
