@@ -1,0 +1,40 @@
+:root{
+  --asfalto:#2d2926; --tiza:#f6f1e7; --rosa:#e04f8c; --amarillo:#f5c518;
+  --azul:#2fa6d9; --verde:#9bd52a; --texto:#2a2a2a; --fondo:#faf7f1;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Fira Sans",system-ui,sans-serif;color:var(--texto);background:var(--fondo);line-height:1.55}
+.barra{display:flex;align-items:center;justify-content:space-between;padding:10px 20px;background:#fff;border-bottom:4px solid var(--amarillo)}
+.logo{height:46px}
+.borrador{background:var(--rosa);color:#fff;font-weight:600;font-size:.85rem;padding:4px 12px;border-radius:99px}
+.portada{display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:center;padding:40px 6vw;
+  background:var(--asfalto) radial-gradient(circle at 20% 20%,#3a3430 0,transparent 60%);color:var(--tiza)}
+.portada h1{font-family:Kalam,cursive;font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.05;margin:.2em 0}
+.curso{text-transform:uppercase;letter-spacing:.08em;font-size:.8rem;opacity:.8;margin:0}
+.lema{font-family:Kalam,cursive;color:var(--verde);font-size:clamp(1.5rem,3.5vw,2.3rem);margin:0}
+.fechas{font-weight:600;font-size:1.1rem}
+.cartel{width:100%;max-width:420px;justify-self:center;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.5);transform:rotate(1.5deg)}
+.grados{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.grados span{border:2px dashed;border-radius:12px;padding:8px 14px;font-family:Kalam,cursive;font-size:1.15rem}
+.grados small{display:block;font-family:"Fira Sans",sans-serif;font-size:.75rem;opacity:.85}
+.g1{color:var(--amarillo)}.g2{color:var(--azul)}.g3{color:var(--rosa)}
+.indice{position:sticky;top:0;z-index:5;display:flex;gap:6px;overflow-x:auto;padding:10px 16px;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.indice a{white-space:nowrap;text-decoration:none;color:var(--asfalto);font-weight:600;font-size:.9rem;padding:6px 12px;border-radius:99px;background:#f1ece2}
+.indice a:hover{background:var(--amarillo)}
+main{max-width:980px;margin:0 auto;padding:24px 16px 40px}
+.tarjeta{background:#fff;border-radius:16px;padding:8px 28px 20px;margin:24px 0;box-shadow:0 2px 10px rgba(0,0,0,.06);border-top:6px solid var(--azul);scroll-margin-top:60px}
+.tarjeta:nth-of-type(4n+2){border-top-color:var(--rosa)}
+.tarjeta:nth-of-type(4n+3){border-top-color:var(--amarillo)}
+.tarjeta:nth-of-type(4n+4){border-top-color:var(--verde)}
+h2{font-family:Kalam,cursive;font-size:1.9rem;color:var(--asfalto);margin:.6em 0 .3em}
+.tabla{overflow-x:auto;margin:12px 0}
+table{border-collapse:collapse;width:100%;font-size:.93rem}
+th{background:var(--asfalto);color:var(--tiza);text-align:left;padding:8px 10px}
+td{border-bottom:1px solid #e6e0d4;padding:8px 10px;vertical-align:top}
+tr:nth-child(even) td{background:#faf7f1}
+li{margin:.3em 0}
+li.tarea{list-style:none;position:relative}
+li.tarea::before{content:"☐";position:absolute;left:-1.3em}
+footer{text-align:center;padding:24px;background:#fff;border-top:4px solid var(--amarillo);font-size:.85rem}
+footer img{height:40px}
+@media (max-width:760px){.portada{grid-template-columns:1fr}.cartel{max-width:300px}.tarjeta{padding:4px 16px 14px}}
