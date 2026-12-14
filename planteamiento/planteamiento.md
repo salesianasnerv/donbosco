@@ -4,10 +4,11 @@ Dec 14, 2026 · @Marián
 
 ## La campaña
 
-La campaña tiene dos partes que van en paralelo del 11 al 28 de enero de 2027 y se cierran el jueves 28 en cada clase. La fiesta del viernes 29 (Eucaristía y pasacalles) la organiza la comisión de fiestas y no forma parte de la campaña.
+La campaña tiene tres partes que van en paralelo del 11 al 28 de enero de 2027 y se cierran el jueves 28 en cada clase. La fiesta del viernes 29 (Eucaristía y pasacalles) la organiza la comisión de fiestas y no forma parte de la campaña.
 
 1. **Los Buenos días**, sobre la vida de Don Bosco: 1ª semana, infancia; 2ª semana, adolescencia y juventud; 3ª semana, sacerdote y fundador. Los lunes se mantiene la Palabra de Dios, siempre con un guiño a Don Bosco.
-2. **La Escuela de magia**: los pequeños consiguen su carnet de mago y los mayores aprenden trucos, malabares o marionetas para enseñárselos. Los mayores crean en la tutoría del viernes 15 (canción, cartel, magia o categoría libre, con concurso) y el viernes 22 se lo presentan a Infantil y Primaria.
+2. **La Escuela de magia**: los pequeños consiguen su carnet de mago y los mayores aprenden trucos, malabares o marionetas para enseñárselos. Los mayores preparan algo en la tutoría del viernes 15 y el viernes 22 se lo presentan a Infantil y Primaria.
+3. **El concurso**: para todo el colegio, con una modalidad por etapa. Infantil colorea una lámina o hace una manualidad, Primaria dibuja, ESO participa en todas las categorías y en Bachillerato y CCFF es opcional.
 
 **Por qué la magia.** Juanito Bosco aprendió de los saltimbanquis de las ferias trucos de magia, juegos de manos y equilibrios en la cuerda. Los usaba para reunir a los chicos de I Becchi, y la «entrada» al espectáculo era rezar con él y escuchar lo que había oído en la homilía. La magia era su manera de atraer para educar.
 
@@ -55,18 +56,16 @@ Cada Buenos días empieza con la señal de la cruz y termina con el Ave María, 
 
 Va aparte de los Buenos días y se concentra en tres momentos: la tutoría del viernes 15, en la que los mayores crean; el viernes 22, cuando bajan a Infantil y Primaria a presentarlo; y el cierre del jueves 28 en cada clase.
 
-## Los mayores: concurso de la Escuela de magia
+## Los mayores bajan a los pequeños
 
-ESO, Bachillerato y CCFF preparan en la hora de tutoría del **viernes 15** algo para los pequeños, en grupos y eligiendo categoría. El **viernes 22** bajan a su clase madrina de Infantil o Primaria y se lo hacen. Todo lo creado se envía a Pastoral para un concurso.
+ESO, Bachillerato y CCFF preparan en la hora de tutoría del **viernes 15** algo para los pequeños, en grupos. El **viernes 22** bajan a su clase madrina de Infantil o Primaria y se lo hacen.
 
-| Categoría | Qué hacen | Qué presentan el día 22 |
-| --- | --- | --- |
-| Canción | Una canción sobre Don Bosco o la Escuela de magia. Pueden usar IA para la música o la letra | La cantan y la enseñan con gestos |
-| Dibujo o cartel | Un cartel o ilustración de Don Bosco mago o de un episodio de su vida | Lo regalan a la clase y lo explican |
-| Magia o malabares | Un número corto de trucos, malabares o marionetas | Lo representan y enseñan un truco sencillo |
-| Libre | Vídeo hecho con IA, manualidad, cuento, juego... | Lo proyectan, lo hacen con ellos o lo regalan |
-
-**El concurso.** Pastoral recoge los trabajos después del día 22. Un jurado (por ejemplo, Pastoral y alumnos de Bachillerato) elige un ganador por categoría, y se anuncian en el Buenos días del jueves 28. El cartel ganador puede imprimirse para los pasillos, y la canción ganadora se le puede ofrecer a la comisión de fiestas por si quiere usarla en el pasacalles.
+| Qué pueden preparar | Cómo lo presentan el día 22 |
+| --- | --- |
+| Una canción sobre Don Bosco o la Escuela de magia (pueden usar IA para la música o la letra) | La cantan y la enseñan con gestos |
+| Un dibujo o cartel de Don Bosco mago o de un episodio de su vida | Lo regalan a la clase y lo explican |
+| Un número corto de magia, malabares o marionetas | Lo representan y enseñan un truco sencillo |
+| Algo libre: vídeo hecho con IA, manualidad, cuento, juego... | Lo proyectan, lo hacen con ellos o lo regalan |
 
 **Cuidado con la IA.** Muchas herramientas de IA exigen 14 años o más, o el permiso de las familias. Conviene usar solo herramientas gratuitas, desde la cuenta del profesor o en grupo, y no subir fotos ni voces de alumnos.
 
@@ -78,7 +77,20 @@ ESO, Bachillerato y CCFF preparan en la hora de tutoría del **viernes 15** algo
 | 1º-2º ESO | 1º-3º Primaria |
 | 3º-4º ESO | 4º-6º Primaria |
 
-Como la tutoría del 15 es solo una hora, conviene que el profesorado tenga antes una ficha con las categorías, ideas y herramientas gratuitas, y que los grupos puedan terminar en casa o en ratos libres durante la semana del 18.
+Como la tutoría del 15 es solo una hora, conviene que el profesorado tenga antes una ficha con ideas y herramientas gratuitas, y que los grupos puedan terminar durante la semana del 18.
+
+## Parte 3 · Concurso de la Escuela de magia
+
+Un concurso para todo el colegio, con una propuesta distinta en cada etapa. Los trabajos se entregan a Pastoral hasta el martes 26 y los ganadores se anuncian en el Buenos días del jueves 28.
+
+| Etapa | Modalidad | Participación |
+| --- | --- | --- |
+| Infantil | Lámina para colorear de Don Bosco mago o una manualidad sencilla (por ejemplo, una varita o un sombrero de mago) | Toda la clase |
+| Primaria | Dibujo sobre Don Bosco y la Escuela de magia | Toda la clase |
+| ESO | De todo: canción (pueden usar IA), dibujo o cartel, número de magia o malabares, o categoría libre (vídeo con IA, manualidad...) | En grupos; puede presentarse lo que crearon para el día 22 |
+| Bachillerato y CCFF | Las mismas categorías que ESO | Opcional |
+
+**Premios y uso.** Un ganador por etapa o categoría, elegido por un jurado de Pastoral con algunos alumnos de Bachillerato. Los trabajos ganadores pueden exponerse en los pasillos o en la web, y la canción ganadora se puede ofrecer a la comisión de fiestas por si quiere usarla en el pasacalles del 29.
 
 ## Infantil · Aprendices de mago
 
@@ -112,7 +124,7 @@ Toda Primaria consigue el carnet de mago. Los de 4º-6º, además, pueden enseñ
 
 ## ESO · Maestros de magos
 
-ESO participa en el concurso de la Escuela de magia: crean en la tutoría del viernes 15 y el 22 bajan a Primaria a presentarlo.
+ESO prepara en la tutoría del viernes 15 algo para los pequeños y el 22 baja a Primaria a presentarlo. En el concurso participa en todas las categorías.
 
 - **1º-2º ESO** bajan a 1º-3º de Primaria. Les van bien el dibujo o cartel, la magia de cerca y las marionetas.
 - **3º-4º ESO** bajan a 4º-6º. Pueden con canciones, vídeos y malabares.
@@ -122,7 +134,7 @@ ESO participa en el concurso de la Escuela de magia: crean en la tutoría del vi
 
 ## Bachillerato · Creadores y jurado
 
-Bachillerato tiene menos tiempo (sobre todo 2º). Participan en el concurso como el resto de mayores (crean el 15 y bajan a Infantil el 22) y algunos forman parte del jurado.
+Bachillerato tiene menos tiempo (sobre todo 2º). Como el resto de mayores, preparan algo el 15 y bajan a Infantil el 22. El concurso es opcional para ellos, y algunos forman parte del jurado.
 
 - **Jurado del concurso:** un grupo de 1º valora con Pastoral los trabajos de todas las categorías.
 - **2º Bachillerato, participación voluntaria:** pueden bajar a Infantil el día 22 como monitores.
@@ -136,7 +148,7 @@ Para los ciclos, la «magia» es su propia profesión: Don Bosco enseñó oficio
 
 - **Idea central:** «Lo que estoy aprendiendo puede cambiarle el día a alguien». Don Bosco fue también sastre, zapatero, carpintero y encuadernador para enseñar a sus chicos.
 - **Aportación según el ciclo: además** de bajar a Infantil el día 22, cada ciclo aporta algo de su oficio. Informática: un juego sencillo de trucos para los pequeños o el vídeo con IA de la categoría libre, y si quieren, ayudan con la galería del concurso en la web. Administrativo: gestionan el concurso (recogida de trabajos, fichas del jurado y recuento) y preparan carnets y diplomas. Auxiliar de enfermería: «magia que cuida», un taller de lavado de manos con el truco de la pimienta que huye del jabón; enlaza con Don Bosco y sus chicos cuidando a los enfermos del cólera en Turín (1854). Farmacia y parafarmacia: «la poción mágica», el agua que cambia de color con col lombarda, un experimento seguro que parece magia y explica la ciencia que hay detrás.
-- **Concurso de la Escuela de magia** como el resto de mayores: crean el 15 y bajan a Infantil el 22.
+- **Tutoría del 15 y visita del 22** como el resto de mayores: preparan algo el 15 y bajan a Infantil el 22. El concurso es opcional.
 - **Buenos días:** Don Bosco y los contratos de aprendices (fue de los primeros en firmarlos para proteger a sus chicos), el trabajo bien hecho y la dignidad del oficio.
 - **Reto:** hacer bien una tarea pequeña aunque nadie la vea.
 
