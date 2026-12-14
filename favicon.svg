@@ -1,8 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="3 5 58 52">
-  <!-- Chistera negra clásica, fondo transparente -->
-  <path d="M17 9h30l-2.2 35H19.2z" fill="#111111"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="2 4 60 54">
+  <!-- Chistera negra clásica, fondo transparente. El contorno blanco fino la hace visible en pestañas oscuras. -->
+  <g stroke="#ffffff" stroke-width="2.2" stroke-linejoin="round" paint-order="stroke">
+    <path d="M17 9h30l-2.2 35H19.2z" fill="#111111"/>
+    <path d="M4 47.5c0-3.4 12.5-5.5 28-5.5s28 2.1 28 5.5c0 3.8-12.5 7.5-28 7.5S4 51.3 4 47.5z" fill="#111111"/>
+  </g>
   <path d="M18.6 33.5h26.8l-.6 7H19.2z" fill="#3a3a3a"/>
   <ellipse cx="32" cy="9" rx="15" ry="3.6" fill="#4a4a4a"/>
-  <path d="M4 47.5c0-3.4 12.5-5.5 28-5.5s28 2.1 28 5.5c0 3.8-12.5 7.5-28 7.5S4 51.3 4 47.5z" fill="#111111"/>
   <path d="M8 47c3 2.2 12 3.6 24 3.6S53 49.2 56 47" stroke="#4a4a4a" stroke-width="1.4" fill="none" stroke-linecap="round"/>
 </svg>

@@ -4,33 +4,51 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Diploma de maestro de magos · Escuela de Magia de Don Bosco</title>
-<link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="icon" href="../img/iconos/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="../favicon.ico?v=3" sizes="any">
+<link rel="icon" href="../favicon.svg?v=3" type="image/svg+xml">
+<link rel="icon" href="../img/iconos/favicon-32.png?v=3" sizes="32x32" type="image/png">
 <link rel="manifest" href="../manifest.webmanifest">
 <meta name="theme-color" content="#22708c">
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fira+Sans+Condensed:wght@600;700;800&family=Fira+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="recursos.css">
 <style>
 @page{size:A4 landscape;margin:0}
-.diploma{padding:12mm;background:var(--asfalto)}
-.marco{height:100%;background:var(--tiza);border-radius:6mm;position:relative;padding:12mm 20mm 10mm;display:flex;flex-direction:column;align-items:center;text-align:center;
-  background-image:radial-gradient(circle at 6% 90%,rgba(245,197,24,.28) 0 16mm,transparent 16.5mm),radial-gradient(circle at 94% 88%,rgba(47,166,217,.2) 0 18mm,transparent 18.5mm)}
-.marco::after{content:"";position:absolute;inset:4mm;border:.6mm dashed #b9ae9b;border-radius:4mm;pointer-events:none}
-.d-logo{position:absolute;top:9mm;right:12mm;height:15mm}
-.d-db{position:absolute;right:10mm;top:56mm;width:62mm;transform:rotate(4deg);filter:drop-shadow(0 1mm 2mm rgba(0,0,0,.2))}
-.marco{padding-right:78mm!important;padding-left:26mm!important}
-.d-escuela{margin-top:4mm;font-size:11pt;letter-spacing:.18em;text-transform:uppercase;color:#6b6258;font-weight:600}
-.d-titulo{white-space:nowrap;font-family:var(--f-display);font-weight:800;font-size:36pt;line-height:1;margin:3mm 0 1mm;color:var(--asfalto)}
-.d-titulo span{color:var(--rosa)}
-.d-otorga{font-size:14pt;margin:10mm 0 3mm}
-.d-nombre{font-family:var(--f-display);font-weight:800;font-size:34pt;min-width:150mm;border-bottom:.5mm solid var(--asfalto);line-height:1.25;color:#22708c;min-height:20mm}
-.d-curso{font-size:12pt;margin-top:2mm;color:#4a433c;min-height:6mm}
-.d-texto{font-size:14pt;line-height:1.5;max-width:100%;margin:10mm 0 0}
+.diploma{background:#fff;color:var(--asfalto)}
+.d-fondo{position:absolute;inset:0;background:
+  radial-gradient(circle at 50% 42%,rgba(255,192,0,.10),transparent 60%),
+  linear-gradient(#fffdf6,#fff)}
+.d-marco{position:absolute;inset:7mm;border:2.4mm solid var(--asfalto);border-radius:2mm}
+.d-marco::before{content:"";position:absolute;inset:1.6mm;border:.45mm solid #d6a300;border-radius:1mm}
+.d-marco::after{content:"";position:absolute;inset:3.2mm;border:.2mm solid #d6a300;border-radius:.6mm}
+.d-esq{position:absolute;width:15mm;height:15mm}
+.d-esq.tl{top:12mm;left:12mm}.d-esq.tr{top:12mm;right:12mm;transform:scaleX(-1)}
+.d-esq.bl{bottom:12mm;left:12mm;transform:scaleY(-1)}.d-esq.br{bottom:12mm;right:12mm;transform:scale(-1,-1)}
+.d-estrellas{position:absolute;inset:0;pointer-events:none}
+.d-cont{position:absolute;inset:16mm 24mm 14mm;display:flex;flex-direction:column;align-items:center;text-align:center}
+.d-cab{width:100%;display:flex;justify-content:space-between;align-items:flex-start;font-size:8.5pt;color:#55636a;letter-spacing:.06em}
+.d-cab img{height:13mm}
+.d-cab .curso{text-align:right;line-height:1.4;padding-top:1mm}
+.d-cab .curso b{font-family:var(--f-hand);font-size:15pt;color:var(--azul);letter-spacing:0;font-weight:700}
+.d-escuela{margin-top:-4mm;font-size:10.5pt;letter-spacing:.32em;text-transform:uppercase;font-weight:700;color:#22708c;display:flex;align-items:center;gap:4mm}
+.d-escuela::before,.d-escuela::after{content:"";width:22mm;height:.35mm;background:linear-gradient(90deg,transparent,#d6a300)}
+.d-escuela::after{transform:scaleX(-1)}
+.d-titulo{font-family:var(--f-display);font-weight:800;font-size:58pt;letter-spacing:.14em;line-height:.95;margin:2.5mm 0 0;padding-left:.14em;color:var(--asfalto)}
+.d-sub{font-family:var(--f-hand);font-weight:700;font-size:38pt;line-height:1;color:var(--rosa);margin-top:-1mm}
+.d-otorga{font-size:12.5pt;margin:5mm 0 1mm;color:#3d4b52}
+.d-nombre{font-family:var(--f-display);font-weight:700;font-size:30pt;width:170mm;border-bottom:.4mm solid var(--asfalto);line-height:1.2;color:#22708c;min-height:15mm;display:flex;align-items:flex-end;justify-content:center;padding-bottom:1mm}
+.d-curso{font-size:11pt;margin-top:1.5mm;color:#55636a;min-height:5mm}
+.d-texto{font-size:12.5pt;line-height:1.5;max-width:200mm;margin:3mm 0 0;color:#2b393f}
 .d-texto b{color:var(--rosa)}
-.d-lema{font-family:var(--f-hand);font-size:26pt;color:#737800;margin-top:6mm}
-.d-firmas{margin-top:auto;width:100%;display:flex;justify-content:space-between;gap:20mm;font-size:10pt;color:#4a433c}
-.d-firmas div{flex:1;border-top:.3mm solid #8d8478;padding-top:1.5mm}
-.d-pie{font-size:8.5pt;color:#7d7468;margin-top:3mm}
+.d-texto i{color:#22708c;font-style:normal;font-weight:600}
+.d-pie{margin-top:auto;width:100%;display:grid;grid-template-columns:1fr 52mm 1fr;align-items:end;gap:10mm}
+.d-firma{font-size:9.5pt;color:#3d4b52;line-height:1.35;position:relative;padding-bottom:1mm}
+.d-firma .linea{border-top:.3mm solid #6d7a80;padding-top:1.5mm}
+.d-firma small{display:block;font-size:8.5pt;color:#6d7a80}
+.d-firma .fecha{font-family:var(--f-hand);font-size:17pt;color:var(--asfalto);font-weight:700;margin-bottom:2mm}
+.d-firma img{display:block;margin:0 auto -1.5mm;height:13mm;transform:rotate(-3deg)}
+.d-sello{position:relative;width:52mm;height:58mm;margin-bottom:-4mm}
+.d-sello svg{position:absolute;inset:0;width:100%;height:100%}
+.d-sello img{position:absolute;left:50%;top:10.6mm;width:26mm;height:26mm;transform:translateX(-50%);border-radius:50%;object-fit:cover}
 </style>
 </head>
 <body>
@@ -48,20 +66,38 @@
 <div class="envoltorio" id="hojas"></div>
 <script>
 const LOGO='../img/logo-nervion.png';
+const ESQ=`<svg class="d-esq ESQCL" viewBox="0 0 30 30"><path d="M2 28V8a6 6 0 0 1 6-6h20" fill="none" stroke="#d6a300" stroke-width="1.2"/><path d="M6 28V12a6 6 0 0 1 6-6h16" fill="none" stroke="#d6a300" stroke-width=".5"/><path d="M8 0l1.6 4.2L14 5l-3.4 2.9 1 4.4L8 10l-3.6 2.3 1-4.4L2 5l4.4-.8z" fill="#ffc000" transform="translate(-1.5 -1.5) scale(.9)"/></svg>`;
+function estrella(x,y,r,c,o){const p=[];for(let i=0;i<10;i++){const a=Math.PI/5*i-Math.PI/2,rr=i%2?r*.45:r;p.push((x+rr*Math.cos(a)).toFixed(2)+','+(y+rr*Math.sin(a)).toFixed(2));}return `<polygon points="${p.join(' ')}" fill="${c}" opacity="${o}"/>`;}
+const ESTRELLAS=`<svg class="d-estrellas" viewBox="0 0 297 210">${[[40,52,2.4,'#ffc000',.55],[257,52,2.4,'#ffc000',.55],[30,120,1.6,'#3490b0',.35],[267,118,1.6,'#3490b0',.35],[62,78,1.2,'#ee712a',.4],[236,80,1.2,'#ee712a',.4],[48,160,1.4,'#b6bc00',.45],[250,158,1.4,'#b6bc00',.45],[84,40,1,'#3490b0',.3],[214,40,1,'#3490b0',.3]].map(a=>estrella(...a)).join('')}</svg>`;
+const SELLO=`<svg viewBox="0 0 104 116">
+  <path d="M34 78 L22 114 L32 107 L38 116 L48 82Z" fill="#ee712a"/><path d="M70 78 L82 114 L72 107 L66 116 L56 82Z" fill="#3490b0"/>
+  <path d="M34 78 L22 114 L32 107Z" fill="#c4531a"/><path d="M70 78 L82 114 L72 107Z" fill="#22708c"/>
+  <g transform="translate(52 48)">
+    <path d="${(()=>{let d='';const n=28;for(let i=0;i<=n*2;i++){const a=Math.PI*i/n,r=i%2?44:47;d+=(i?'L':'M')+(r*Math.cos(a)).toFixed(2)+' '+(r*Math.sin(a)).toFixed(2);}return d+'Z';})()}" fill="#ffc000"/>
+    <circle r="41.5" fill="#d6a300"/><circle r="40" fill="#ffc000"/>
+    <circle r="27.5" fill="#fff" stroke="#d6a300" stroke-width="1.2"/>
+    <defs><path id="arco" d="M-33.5 0a33.5 33.5 0 1 1 67 0a33.5 33.5 0 1 1 -67 0"/></defs>
+    <text font-family="Fira Sans Condensed" font-weight="800" font-size="7.2" letter-spacing="1.1" fill="#1d2c33"><textPath href="#arco" startOffset="0">ESCUELA DE MAGIA DE DON BOSCO ★ 2027 ★</textPath></text>
+  </g></svg>`;
 function diploma(nombre,curso,plural){
-  const quien = plural ? 'han compartido' : 'ha compartido';
-  return `<div class="hoja a4h diploma"><div class="marco">
-    <img class="d-logo" src="${LOGO}" alt="Salesianas Nervión"><img class="d-db" src="../img/donbosco-mago.png" alt="Don Bosco mago">
-    <div class="d-escuela">Escuela de Magia de Don Bosco</div>
-    <div class="d-titulo">Diploma de <span>maestro de magos</span></div>
-    <div class="d-otorga">La Escuela de Magia de Don Bosco otorga este título a</div>
-    <div class="d-nombre">${nombre||'&nbsp;'}</div><div class="d-curso">${curso||''}</div>
-    <p class="d-texto">porque ${quien} su talento con los más pequeños del cole, como hacía Don Bosco con sus juegos y sus trucos:
-      para acercarlos a la alegría y a Dios. <b>Aquí y ahora</b>, «el Reino de Dios está en medio de nosotros» (Lc 17, 21).</p>
-    <div class="d-lema">La alegría tiene truco</div>
-    <div class="d-firmas"><div>Equipo de Pastoral</div><div>Sevilla, 22 de enero de 2027</div><div>Firma de Don Bosco</div></div>
-    <div class="d-pie">Salesianas Nervión · Campaña de Don Bosco · Curso 2026-2027</div>
-  </div></div>`;
+  const quien = plural ? 'han compartido su talento' : 'ha compartido su talento';
+  return `<div class="hoja a4h diploma"><div class="d-fondo"></div>${ESTRELLAS}<div class="d-marco"></div>
+    ${['tl','tr','bl','br'].map(c=>ESQ.replace('ESQCL',c)).join('')}
+    <div class="d-cont">
+      <div class="d-cab"><img src="${LOGO}" alt="Salesianas Nervión"><div class="curso">CURSO 2026-2027<br><b>Aquí y ahora</b></div></div>
+      <div class="d-escuela">Escuela de Magia de Don Bosco</div>
+      <div class="d-titulo">DIPLOMA</div>
+      <div class="d-sub">de maestro de magos</div>
+      <div class="d-otorga">Don Bosco y su Escuela de Magia otorgan este diploma a</div>
+      <div class="d-nombre">${nombre||'&nbsp;'}</div><div class="d-curso">${curso||''}</div>
+      <p class="d-texto">porque ${quien} con los más pequeños del cole, como hacía Juanito Bosco con sus juegos y sus trucos:
+        para acercarlos a la alegría y a Dios. <b>La alegría tiene truco</b>, y el truco es que <i>el Reino de Dios está en medio de nosotros</i> (Lc 17, 21).</p>
+      <div class="d-pie">
+        <div class="d-firma"><div class="fecha">Sevilla, 22 de enero de 2027</div><div class="linea">Equipo de Pastoral<small>Salesianas Nervión</small></div></div>
+        <div class="d-sello">${SELLO}<img src="../img/donbosco-mago-400.png" alt="Don Bosco mago"></div>
+        <div class="d-firma"><img src="../img/firma-don-bosco.png" alt="Firma de Don Bosco"><div class="linea">San Juan Bosco<small>Director de la Escuela de Magia</small></div></div>
+      </div>
+    </div></div>`;
 }
 const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 function pintar(){

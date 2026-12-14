@@ -1,10 +1,11 @@
 // Generado por fuentes/generar_sw.py: no editar a mano.
-const VERSION = "donbosco-v2";
+const VERSION = "donbosco-v3";
 const ARCHIVOS = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
   "./favicon.svg",
+  "./favicon.ico",
   "./css/estilo.css",
   "./js/pestanas.js",
   "./js/pwa.js",
@@ -19,6 +20,8 @@ const ARCHIVOS = [
   "./recursos/trucos.js",
   "./img/donbosco-mago-400.png",
   "./img/donbosco-mago.png",
+  "./img/firma-don-bosco-blanca.png",
+  "./img/firma-don-bosco.png",
   "./img/logo-nervion.png",
   "./img/cartel.jpg",
   "./img/chistera.svg",
