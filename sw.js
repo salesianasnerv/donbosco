@@ -1,5 +1,5 @@
 // Generado por fuentes/generar_sw.py: no editar a mano.
-const VERSION = "donbosco-v9";
+const VERSION = "donbosco-v10";
 const ARCHIVOS = [
   "./",
   "./index.html",
@@ -43,6 +43,9 @@ const ARCHIVOS = [
   "./img/carteles/semana1.jpg",
   "./img/carteles/semana2.jpg",
   "./img/carteles/semana3.jpg",
+  "./img/estandartes/ccff.jpg",
+  "./img/estandartes/eso.jpg",
+  "./img/estandartes/primaria.jpg",
   "./pdf/carnets-aprendiz.pdf",
   "./pdf/carnets-mago.pdf",
   "./pdf/carteles-100x40.pdf",
