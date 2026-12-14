@@ -3,7 +3,7 @@ Todo se imprime en el cole, sin herramientas de pago. Pulsa en cada material par
 | Material | Para quién | Notas |
 | --- | --- | --- |
 | [Buenos días por etapa (Word y PDF)](#buenos-dias) | Tutores | 14 días lectivos: 5 + 5 + 4. Un documento por etapa, por semana y por día |
-| Láminas de la vida de Don Bosco | Infantil y Primaria | En preparación: una por episodio, para contar los Buenos días |
+| [Láminas de la vida de Don Bosco](recursos/laminas-vida.html) | Infantil y Primaria | 13 láminas a color en A3, una por episodio, para contar los Buenos días |
 | [Láminas para colorear](recursos/laminas.html) | Infantil y Primaria | Don Bosco mago, Juanito saltimbanqui y el aprendiz de mago |
 | [Carnet de aprendiz de mago](recursos/carnets.html?tipo=aprendiz) y [carnet de mago](recursos/carnets.html?tipo=mago) | Infantil y Primaria | Tamaño tarjeta, 8 por A4, con anverso y reverso |
 | [Diploma de maestro de magos](recursos/diploma.html) | ESO, Bachillerato y CCFF | A4 horizontal, en blanco o con nombres |

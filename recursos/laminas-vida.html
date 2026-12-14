@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Láminas de la vida de Don Bosco · Escuela de Magia de Don Bosco</title>
+<link rel="icon" href="../favicon.ico?v=3" sizes="any">
+<link rel="icon" href="../favicon.svg?v=3" type="image/svg+xml">
+<link rel="icon" href="../img/iconos/favicon-32.png?v=3" sizes="32x32" type="image/png">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta name="theme-color" content="#22708c">
+<meta property="og:title" content="Láminas de la vida de Don Bosco · Escuela de Magia de Don Bosco">
+<meta property="og:description" content="La alegría tiene truco · Del 11 al 28 de enero de 2027">
+<meta property="og:image" content="https://donbosco-nervion.vercel.app/img/og.jpg?v=1">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fira+Sans+Condensed:wght@600;700;800&family=Fira+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="recursos.css">
+<style>
+@page{size:A3 landscape;margin:0}
+.a3h{width:420mm;height:297mm}
+.lam{display:flex;flex-direction:column;background:#fff}
+.lam-img{position:absolute;left:12mm;top:12mm;right:12mm;bottom:40mm;border-radius:6mm;overflow:hidden;border:2.5mm solid var(--c)}
+.lam-img img{width:100%;height:100%;object-fit:cover;display:block}
+.lam-pie{position:absolute;left:12mm;right:12mm;bottom:8mm;height:28mm;display:flex;align-items:center;gap:8mm}
+.lam-sem{flex:none;background:var(--c);color:#fff;border-radius:99px;padding:2mm 7mm;font:800 13pt var(--f-display);letter-spacing:.06em;text-transform:uppercase}
+.lam-tit{font:800 30pt/1 var(--f-display);color:#1d2c33}
+.lam-txt{font:500 13pt/1.3 "Fira Sans";color:#3d4b52;margin-top:1.5mm}
+.lam-t{flex:1;min-width:0}
+.lam-logo{height:14mm}
+.lam-num{position:absolute;right:20mm;top:18mm;width:16mm;height:16mm;border-radius:50%;background:#fff;color:var(--c);font:800 16pt/16mm var(--f-display);text-align:center;box-shadow:0 1mm 3mm rgba(0,0,0,.3)}
+.filtros{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+</style>
+</head>
+<body>
+<div class="herramientas">
+  <a class="volver" href="../#recursos">← Volver</a>
+  <h1>Láminas de la vida de Don Bosco</h1>
+  <div class="grupo"><a class="boton pdf" id="pdf" href="../pdf/laminas-vida.pdf" download>Descargar PDF (A3)</a><button class="imprimir" onclick="print()">Imprimir</button></div>
+</div>
+<div class="ayuda"><b>Para contar los Buenos días.</b> Una lámina por episodio, en A3 horizontal (también se puede imprimir en A4 ajustando a la página). La tutora la enseña mientras cuenta la historia. Cada Buenos días enlaza a la suya.
+<div class="filtros no-imprimir" id="filtros"></div></div>
+<div class="envoltorio" id="hojas"></div>
+<script>
+const LAM=[{"id": "01-mama-margarita", "tit": "Mamá Margarita", "txt": "Juanito aprende a rezar, a trabajar y a querer junto a su madre.", "s": 1}, {"id": "02-sueno-nueve-anos", "tit": "El sueño de los nueve años", "txt": "Los lobos se convierten en corderos: «No con golpes, sino con bondad».", "s": 1}, {"id": "03-saltimbanqui", "tit": "Juanito saltimbanqui", "txt": "Aprende trucos y malabares para reunir a los chicos… y rezar con ellos.", "s": 1}, {"id": "04-mozo-de-granja", "tit": "Mozo de granja", "txt": "En la granja Moglia trabaja y estudia a escondidas, porque quiere aprender.", "s": 2}, {"id": "05-sociedad-alegria", "tit": "La Sociedad de la Alegría", "txt": "En Chieri, con sus amigos: estar alegres, cumplir los deberes y ser buenos.", "s": 2}, {"id": "06-estudiante-chieri", "tit": "Estudiante en Chieri", "txt": "Trabaja de sastre, panadero o camarero para pagarse los estudios.", "s": 2}, {"id": "07-luis-comollo", "tit": "Luis Comollo", "txt": "En el seminario, un amigo que le ayuda a ser mejor.", "s": 2}, {"id": "08-bartolome-garelli", "tit": "Bartolomé Garelli", "txt": "8 de diciembre de 1841: un chico solo en la sacristía. Así empieza el Oratorio.", "s": 3}, {"id": "10-sabes-silbar", "tit": "¿Sabes silbar?", "txt": "Don Bosco se gana a Bartolomé con una sonrisa y un silbido.", "s": 3}, {"id": "09-valdocco", "tit": "Valdocco", "txt": "La casa de los chicos: patio, escuela, iglesia y un hogar.", "s": 3}, {"id": "11-domingo-savio", "tit": "Domingo Savio", "txt": "«Yo soy la tela; usted sea el sastre». Un alumno que llegó a santo.", "s": 3}, {"id": "12-madre-mazzarello", "tit": "Madre Mazzarello", "txt": "En Mornese nacen las Hijas de María Auxiliadora, nuestras Salesianas.", "s": 3}, {"id": "13-laura-vicuna", "tit": "Laura Vicuña", "txt": "Una niña alumna de las Salesianas que ofreció su vida por su madre.", "s": 4}];
+const SEM={1: ["1ª semana · Infancia", "#3490b0"], 2: ["2ª semana · Juventud", "#9aa000"], 3: ["3ª semana · Sacerdote y fundador", "#ee712a"], 4: ["Viernes 22", "#22708c"]};
+function lamina(l,i){const [t,c]=SEM[l.s];return `<div class="hoja a3h lam" id="${l.id}" style="--c:${c}"><div class="lam-img"><img src="../img/vida/${l.id}.jpg" alt="${l.tit}"></div><div class="lam-num">${i+1}</div>
+<div class="lam-pie"><span class="lam-sem">${t}</span><div class="lam-t"><div class="lam-tit">${l.tit}</div><div class="lam-txt">${l.txt}</div></div><img class="lam-logo" src="../img/logo-nervion.png" alt="Salesianas Nervión"></div></div>`;}
+function pintar(id){const lista=id?LAM.filter(l=>l.id===id):LAM;document.getElementById('hojas').innerHTML=lista.map(l=>lamina(l,LAM.indexOf(l))).join('');
+ document.getElementById('pdf').href='../pdf/laminas-vida'+(id?'-'+id:'')+'.pdf';
+ document.querySelectorAll('#filtros button').forEach(b=>b.classList.toggle('activo',(b.dataset.id||'')===(id||'')));}
+document.getElementById('filtros').innerHTML='<button class="boton" data-id="">Todas</button>'+LAM.map((l,i)=>`<button class="boton" data-id="${l.id}">${i+1}. ${l.tit}</button>`).join('');
+document.getElementById('filtros').onclick=e=>{if(e.target.dataset.id===undefined)return;const id=e.target.dataset.id;history.replaceState(null,'',id?'?id='+id:location.pathname);pintar(id);};
+pintar(new URLSearchParams(location.search).get('id'));
+</script>
+<script src="ajustar.js"></script>
+<script src="../js/pwa.js"></script>
+</body>
+</html>

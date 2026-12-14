@@ -11,6 +11,8 @@ const TAREAS = [
   ...['plantilla', 'banderitas', 'ejemplos', 'guia', 'tutoria'].map(d => [`recursos/estandarte.html?v=${d}#${d}`, `estandarte-${d}`]),
   ['recursos/laminas.html', 'laminas-todas'],
   ...['aprendiz-mago', 'juanito-malabares', 'donbosco-chistera'].map(i => [`recursos/laminas.html?id=${i}`, `laminas-${i}`]),
+  ['recursos/laminas-vida.html', 'laminas-vida'],
+  ...['01-mama-margarita', '02-sueno-nueve-anos', '03-saltimbanqui', '04-mozo-de-granja', '05-sociedad-alegria', '06-estudiante-chieri', '07-luis-comollo', '08-bartolome-garelli', '10-sabes-silbar', '09-valdocco', '11-domingo-savio', '12-madre-mazzarello', '13-laura-vicuna'].map(i => [`recursos/laminas-vida.html?id=${i}`, `laminas-vida-${i}`]),
   ['recursos/carteles.html', 'carteles-100x40'],
   ['recursos/linea-tiempo.html', 'linea-tiempo'],
   ...['0', '1', '2', '3'].map(s => [`recursos/linea-tiempo.html?semana=${s}`, `linea-tiempo-${['cabecera', 'semana1', 'semana2', 'semana3'][s]}`]),
