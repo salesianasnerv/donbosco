@@ -49,6 +49,7 @@ const ARCHIVOS = [
   "./pdf/carteles-mosaico-a3.pdf",
   "./pdf/diploma.pdf",
   "./pdf/estandarte-banderitas.pdf",
+  "./pdf/estandarte-ejemplos.pdf",
   "./pdf/estandarte-guia.pdf",
   "./pdf/estandarte-plantilla.pdf",
   "./pdf/estandarte-tutoria.pdf",

@@ -47,6 +47,15 @@
 .pl-clase b{font:800 22pt var(--f-display);color:var(--asfalto)}
 .pl-clase .l{flex:1;border-bottom:.5mm solid var(--asfalto);height:20mm}
 .pl-estrella{position:absolute;width:6mm;height:6mm}
+/* Ejemplos */
+.ej-fila{display:flex;justify-content:space-between;gap:4mm;margin:3mm 0}
+.ej{width:56mm;text-align:center;font-size:8.5pt;color:#55636a}
+.ej .mini{width:56mm;height:79.2mm;position:relative;overflow:hidden;box-shadow:0 .6mm 2mm rgba(0,0,0,.25);border-radius:1mm;background:#fff}
+.ej .mini .hoja{position:absolute;left:0;top:0;transform:scale(.2667);transform-origin:0 0;margin:0!important;box-shadow:none}
+.ej .palo{width:2.2mm;height:16mm;background:#b98b55;margin:0 auto;border-radius:0 0 1mm 1mm}
+.pl-dibujo{position:absolute;left:15mm;right:15mm;top:51mm;bottom:57mm;border-radius:3mm;overflow:hidden}
+.pl-dibujo img{width:100%;height:100%;object-fit:cover}
+.pl-clase .escrito{font:700 34pt var(--f-hand);color:#c4531a;flex:1;text-align:center}
 /* Banderitas de Infantil */
 .banderitas{display:flex;flex-direction:column;justify-content:space-around;align-items:center;padding:8mm 0}
 .bandera{position:relative;width:186mm;height:126mm}
@@ -70,6 +79,7 @@
   <div class="grupo" id="docs">
     <button data-d="plantilla" class="activo">Plantilla para dibujar</button>
     <button data-d="banderitas">Banderitas de Infantil</button>
+    <button data-d="ejemplos">Propuestas</button>
     <button data-d="guia">Guía para tutores</button>
     <button data-d="tutoria">Ficha tutoría 15</button>
   </div>
@@ -105,6 +115,33 @@
     <svg class="b-estrellas" viewBox="0 0 186 126"><polygon points="25.0,10.0 26.1,12.5 28.8,12.8 26.7,14.6 27.4,17.2 25.0,15.8 22.6,17.2 23.3,14.6 21.2,12.8 23.9,12.5" fill="#fff" stroke="#1d2c33" stroke-width=".5"/><polygon points="92.0,88.0 93.1,90.5 95.8,90.8 93.7,92.6 94.4,95.2 92.0,93.8 89.6,95.2 90.3,92.6 88.2,90.8 90.9,90.5" fill="#fff" stroke="#1d2c33" stroke-width=".5"/><polygon points="145.0,94.5 145.9,96.7 148.3,96.9 146.5,98.5 147.1,100.8 145.0,99.6 142.9,100.8 143.5,98.5 141.7,96.9 144.1,96.7" fill="#fff" stroke="#1d2c33" stroke-width=".5"/><polygon points="23.0,93.0 23.8,94.9 25.9,95.1 24.3,96.4 24.8,98.4 23.0,97.3 21.2,98.4 21.7,96.4 20.1,95.1 22.2,94.9" fill="#fff" stroke="#1d2c33" stroke-width=".5"/></svg>
     <div class="b-clase">Me llamo:<div class="l"></div>Clase:<div class="l" style="flex:.7"></div></div>
   </div>
+</div>
+
+<div class="hoja a4 doc" data-d="ejemplos">
+  <div class="doc-cab"><img class="doc-db" src="../img/donbosco-mago-400.png" alt="Don Bosco mago"><div class="doc-tit"><div class="esc">Propuestas para el pasacalles</div><h1>Así puede quedar <span>el estandarte</span></h1></div><img src="../img/logo-nervion.png" alt="Salesianas Nervión"></div>
+  <p>El dibujo elegido, ampliado a A3 (29,7 × 42 cm), plastificado y pegado en cartón pluma. Tres maneras de llevarlo:</p>
+  <div class="ej-fila">
+    <div class="ej"><div class="mini"><div class="hoja a4 plantilla"><div class="pl-marco"></div>
+  <div class="pl-cab"><img class="db" src="../img/donbosco-mago-400.png" alt=""><div class="t"><div class="esc">Escuela de Magia de Don Bosco</div><div class="curso">Curso <span>2026/27</span></div></div><img class="logo" src="../img/logo-nervion.png" alt=""></div>
+  <div class="pl-dibujo"><img src="../img/carteles/semana1.jpg" style="object-position:50% 50%" alt=""></div>
+  <div class="pl-clase"><b>Clase:</b><div class="escrito">2º A Primaria</div></div></div></div><div class="palo"></div><b>Con un palo</b><br>Listón de 1 m pegado por detrás con cinta americana. Lo lleva un alumno.</div>
+    <div class="ej"><div class="mini"><div class="hoja a4 plantilla"><div class="pl-marco"></div>
+  <div class="pl-cab"><img class="db" src="../img/donbosco-mago-400.png" alt=""><div class="t"><div class="esc">Escuela de Magia de Don Bosco</div><div class="curso">Curso <span>2026/27</span></div></div><img class="logo" src="../img/logo-nervion.png" alt=""></div>
+  <div class="pl-dibujo"><img src="../img/carteles/semana2.jpg" style="object-position:45% 50%" alt=""></div>
+  <div class="pl-clase"><b>Clase:</b><div class="escrito">3º ESO B</div></div></div></div><div class="palo"></div><b>Con dos palos</b><br>Uno a cada lado: lo llevan dos alumnos y no gira con el viento.</div>
+    <div class="ej"><div class="mini"><div class="hoja a4 plantilla"><div class="pl-marco"></div>
+  <div class="pl-cab"><img class="db" src="../img/donbosco-mago-400.png" alt=""><div class="t"><div class="esc">Escuela de Magia de Don Bosco</div><div class="curso">Curso <span>2026/27</span></div></div><img class="logo" src="../img/logo-nervion.png" alt=""></div>
+  <div class="pl-dibujo"><img src="../img/carteles/semana3.jpg" style="object-position:40% 50%" alt=""></div>
+  <div class="pl-clase"><b>Clase:</b><div class="escrito">1º Farmacia</div></div></div></div><div class="palo"></div><b>Colgado de un travesaño</b><br>Tipo estandarte procesional, con cintas de colores abajo.</div>
+  </div>
+  <h2>Ideas para que destaque</h2>
+  <ul><li><b>Cintas de colores</b> (azul, verde, naranja y amarillo, los del curso) colgando por debajo, una por cada grupo de la clase.</li>
+    <li><b>Marco de cartulina</b> dorada o de papel de regalo alrededor del A3: da aspecto de estandarte de verdad.</li>
+    <li><b>Detrás</b>, la lista de nombres de la clase o la firma de todos.</li>
+    <li><b>Infantil</b> no lleva estandarte: cada niño lleva su banderita para colorear.</li>
+    <li>Después del pasacalles, se cuelgan en los pasillos como exposición de la Escuela de magia.</li></ul>
+  <div class="destacado">Las imágenes son solo de muestra: el estandarte de cada clase es el dibujo que hagan sus alumnos.</div>
+  <div class="doc-pie"><b>Escuela de Magia de Don Bosco · La alegría tiene truco</b><span>Salesianas Nervión · Pastoral</span></div>
 </div>
 
 <div class="hoja a4 doc" data-d="guia">
@@ -152,8 +189,8 @@
 
 </div>
 <script>
-const DOCS=['plantilla','banderitas','guia','tutoria'];
-function ver(d){document.querySelectorAll('.hoja').forEach(h=>h.classList.toggle('oculto',h.dataset.d!==d));
+const DOCS=['plantilla','banderitas','ejemplos','guia','tutoria'];
+function ver(d){document.querySelectorAll('.envoltorio > .hoja').forEach(h=>h.classList.toggle('oculto',h.dataset.d!==d));
   document.querySelectorAll('#docs button').forEach(b=>b.classList.toggle('activo',b.dataset.d===d));history.replaceState(null,'','#'+d);document.getElementById('pdf').href='../pdf/estandarte-'+d+'.pdf';}
 document.querySelectorAll('#docs button').forEach(b=>b.onclick=()=>ver(b.dataset.d));
 ver(DOCS.includes(location.hash.slice(1))?location.hash.slice(1):'plantilla');
