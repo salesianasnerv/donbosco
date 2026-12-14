@@ -22,21 +22,48 @@ def md(texto):
 def leer(p):
     return (C / p).read_text(encoding="utf-8")
 
-def buenos_dias(texto):
-    """# Semana → bloque; ## Día → tarjeta desplegable."""
+DIAS_SLUG = {"Lunes": "lunes", "Martes": "martes", "Miércoles": "miercoles", "Jueves": "jueves", "Viernes": "viernes"}
+FECHAS_SEMANA = {1: "11 – 15 ene", 2: "18 – 22 ene", 3: "25 – 28 ene"}
+INICIO = '<p class="rito"><strong>Inicio.</strong> En el nombre del Padre, del Hijo y del Espíritu Santo. Amén.</p>'
+FINAL = ('<p class="rito"><strong>Para terminar.</strong> Ave María (Dios te salve, María…).<br>'
+         'María Auxiliadora de los cristianos, ruega por nosotros.<br>En el nombre del Padre, del Hijo y del Espíritu Santo. Amén.</p>')
+
+def descargas(etapa, nombre, clase="dl"):
+    w = f"descargas/{etapa}/word/BBDD_DonBosco_{etapa}_{nombre}.docx"
+    p = f"descargas/{etapa}/pdf/BBDD_DonBosco_{etapa}_{nombre}.pdf"
+    return f'<span class="{clase}"><a href="{w}" download>Word</a><a href="{p}" download>PDF</a></span>'
+
+def buenos_dias(texto, etapa, nombre_etapa):
+    """# Semana → bloque con color; ## Día → tarjeta con inicio, contenido y final, y descargas."""
     partes = re.split(r"^# (.+)$", texto, flags=re.M)
-    salida = md(partes[0])
-    for i in range(1, len(partes), 2):
-        salida += f'<h3 class="semana">{html.escape(partes[i].strip())}</h3>'
+    salida = (f'<div class="dlbar"><div><strong>Buenos días de {html.escape(nombre_etapa)} en papel</strong>'
+              f'<small>Con el formato de los de Adviento. Cada día empieza en página nueva. También hay un documento por semana y otro por día.</small></div>'
+              f'{descargas(etapa, "completo", "dl big")}</div>')
+    salida += md(partes[0])
+    cal = '<p class="cal-t">Calendario</p><div class="cal"><div class="cal-h"><span>L</span><span>M</span><span>X</span><span>J</span><span>V</span></div>'
+    bloques = ""
+    for n, i in enumerate(range(1, len(partes), 2), 1):
+        titulo = partes[i].strip()
+        nombre_sem = titulo.split("·", 1)[-1].strip()
         dias = re.split(r"^## (.+)$", partes[i + 1], flags=re.M)
+        cal += f'<div class="cal-w w{n}"><span class="cal-n">{n}ª</span>'
+        tarjetas = ""
         for j in range(1, len(dias), 2):
-            titulo = dias[j].strip()
-            trozos = [t.strip() for t in titulo.split("·")]
+            trozos = [t.strip() for t in dias[j].split("·")]
             dia, tipo, nombre = (trozos + ["", ""])[:3]
-            salida += (f'<details class="dia"><summary><span class="fecha">{html.escape(dia)}</span>'
-                       f'<span class="tipo">{html.escape(tipo)}</span><span class="nombre">{html.escape(nombre)}</span></summary>'
-                       f'<div class="cuerpo">{md(dias[j + 1])}</div></details>')
-    return salida
+            nom_dia, num = dia.split()
+            ident = f"{etapa}-{num}"
+            cal += f'<a class="cal-d" href="#buenos-dias/{etapa}/{num}"><b>{num}</b><span>{html.escape(nombre)}</span></a>'
+            tarjetas += (f'<article class="day" id="{ident}"><header><span class="when">{html.escape(dia)} ene</span>'
+                         f'<span class="what">{html.escape(tipo)} · {html.escape(nombre)}</span>'
+                         f'{descargas(etapa, f"s{n}_{DIAS_SLUG[nom_dia]}-{num}-ene", "dl sm")}</header>'
+                         f'<div class="prose">{INICIO}{md(dias[j + 1])}{FINAL}</div></article>')
+        if n == 3:
+            cal += '<span class="cal-d fiesta"><b>29</b><span>Fiesta de Don Bosco</span></span>'
+        cal += '</div>'
+        bloques += (f'<section class="block w{n}"><div class="blockhead"><div><p class="eyebrow">{n}ª semana · {FECHAS_SEMANA[n]}</p>'
+                    f'<h3>{html.escape(nombre_sem)}</h3></div>{descargas(etapa, f"semana{n}")}</div><div class="days">{tarjetas}</div></section>')
+    return salida + cal + '</div>' + bloques
 
 PESTANAS = [
     ("hilo", "Hilo conductor", None, None),
@@ -82,7 +109,8 @@ def recursos():
         f'<span class="r-para">{html.escape(para)}</span><strong>{html.escape(t)}</strong>'
         f'<span class="r-desc">{html.escape(d)}</span><span class="r-boton">{html.escape(b)} →</span></a>'
         for c, i, t, para, d, u, b in RECURSOS)
-    return f'<section class="tarjeta">{md(leer("recursos.md"))}<div class="recursos">{tarjetas}</div></section>'
+    return (f'<section class="tarjeta mascota-recursos"><img src="img/donbosco-mago-400.png" alt="Don Bosco mago"><div>{md(leer("recursos.md"))}</div></section>'
+            f'<div class="recursos">{tarjetas}</div>')
 
 
 nav, paneles = [], []
@@ -99,10 +127,13 @@ for clave, nombre, carpeta, etapas in PESTANAS:
         for e, n in etapas:
             t = leer(f"{carpeta}/{e}.md")
             t = re.sub(r"^### .+\n", "", t, count=1)  # el título ya va en la subpestaña
-            cuerpo_e = buenos_dias(t) if carpeta == "buenos-dias" else md(t)
-            cont += f'<div class="subpanel" data-sub="{e}"><h2>{html.escape(n)}</h2>{cuerpo_e}</div>'
+            cuerpo_e = buenos_dias(t, e, n) if carpeta == "buenos-dias" else md(t)
+            if carpeta == "buenos-dias":
+                cont += f'<div class="subpanel" data-sub="{e}">{cuerpo_e}</div>'
+            else:
+                cont += f'<div class="subpanel" data-sub="{e}"><section class="tarjeta"><h2>{html.escape(n)}</h2>{cuerpo_e}</section></div>'
         cuerpo = (f'<details class="tarjeta intro"><summary>Cómo funciona esta parte</summary>{md(leer(carpeta + "/intro.md"))}</details>'
-                  f'<nav class="etapas">{sub}</nav><section class="tarjeta">{cont}</section>')
+                  f'<nav class="etapas">{sub}</nav>{cont}')
     paneles.append(f'<div class="panel" id="panel-{clave}"><h1 class="titulo-parte">{html.escape(nombre)}</h1>{cuerpo}</div>')
 
 plantilla = (R / "fuentes" / "plantilla.html").read_text(encoding="utf-8")

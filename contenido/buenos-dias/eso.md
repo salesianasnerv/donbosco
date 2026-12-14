@@ -1,4 +1,4 @@
-Textos breves de la vida de Don Bosco (muchos de sus Memorias del Oratorio), una pregunta para pensar y un minuto de oración. Unos 10 minutos. Cada día empieza con la señal de la cruz y termina con el Ave María, «María Auxiliadora de los cristianos, ruega por nosotros» y «San Juan Bosco, ruega por nosotros».
+Textos breves de la vida de Don Bosco (muchos de sus Memorias del Oratorio), una pregunta para pensar y un minuto de oración. Unos 10 minutos.
 
 # Semana 1 · Juanito Bosco (infancia)
 
@@ -104,7 +104,7 @@ Textos breves de la vida de Don Bosco (muchos de sus Memorias del Oratorio), una
 
 **Rezamos.** Señor, que en mi clase y en mi grupo nadie se quede fuera.
 
-**Para terminar.** Ayer, 24 de enero, fue San Francisco de Sales, el santo de la amabilidad: «Se cazan más moscas con una gota de miel que con un barril de vinagre». Don Bosco lo eligió como patrono y en 1854 dijo a sus primeros colaboradores: «Desde ahora nos llamaremos salesianos».
+**Recuerdo de San Francisco de Sales.** Ayer, 24 de enero, fue San Francisco de Sales, el santo de la amabilidad: «Se cazan más moscas con una gota de miel que con un barril de vinagre». Don Bosco lo eligió como patrono y en 1854 dijo a sus primeros colaboradores: «Desde ahora nos llamaremos salesianos».
 
 **Reto de la semana.** Alegrar el día a alguien que lo necesite.
 

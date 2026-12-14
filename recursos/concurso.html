@@ -5,19 +5,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Concurso Abracadabra y tutoría del 15 · Escuela de Magia de Don Bosco</title>
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../img/iconos/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="manifest" href="../manifest.webmanifest">
-<meta name="theme-color" content="#2d2926">
-<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@700&family=Fira+Sans:ital,wght@0,400;0,600;0,800;1,400&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#22708c">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fira+Sans+Condensed:wght@600;700;800&family=Fira+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="recursos.css">
 <style>
 @page{size:A4 portrait;margin:0}
 .doc{padding:14mm 16mm 12mm;display:flex;flex-direction:column;font-size:10.5pt;line-height:1.45}
 .doc-cab{display:flex;justify-content:space-between;align-items:center;border-bottom:1.2mm solid var(--amarillo);padding-bottom:3mm;margin-bottom:4mm}
-.doc-cab img{height:13mm}
+.doc-cab{gap:5mm}.doc-tit{flex:1}.doc-cab img{height:13mm}.doc-cab img.doc-db{width:24mm;height:24mm}
 .doc-cab .esc{font-size:8.5pt;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:#6b6258}
-.doc h1{font-family:Kalam,cursive;font-size:30pt;line-height:1;margin:1mm 0 0}
+.doc h1{font-family:var(--f-display);font-weight:800;font-size:30pt;line-height:1;margin:1mm 0 0}
 .doc h1 span{color:var(--rosa)}
-.doc h2{font-family:Kalam,cursive;font-size:15pt;margin:4mm 0 1mm;color:var(--asfalto)}
+.doc h2{font-family:var(--f-display);font-weight:800;font-size:15pt;margin:4mm 0 1mm;color:var(--asfalto)}
 .doc p{margin:1mm 0 2mm}
 .doc table{border-collapse:collapse;width:100%;font-size:9.5pt;margin:1mm 0 2mm}
 .doc th{background:var(--asfalto);color:var(--tiza);text-align:left;padding:1.6mm 2.4mm}
@@ -26,13 +27,13 @@
 .doc li{margin:.6mm 0}
 .destacado{background:var(--tiza);border-left:2mm solid var(--rosa);border-radius:2mm;padding:2.5mm 4mm;margin:2mm 0}
 .doc-pie{margin-top:auto;display:flex;justify-content:space-between;font-size:8pt;color:#8a8175;border-top:.3mm solid #e0d8c9;padding-top:2mm}
-.doc-pie b{font-family:Kalam,cursive;font-size:11pt;color:var(--asfalto)}
+.doc-pie b{font-family:var(--f-display);font-weight:800;font-size:11pt;color:var(--asfalto)}
 .tiempo{display:inline-block;background:var(--azul);color:#fff;border-radius:99px;padding:0 2.5mm;font-weight:600;font-size:9pt;margin-right:1.5mm}
 /* Etiquetas */
 .etiquetas{display:grid;grid-template-columns:repeat(2,95mm);grid-auto-rows:66mm;justify-content:center;align-content:center}
 .etiqueta{outline:.2mm dashed #b9b1a3;padding:5mm 6mm;display:flex;flex-direction:column;font-size:9pt;position:relative;overflow:hidden}
 .etiqueta::after{content:"";position:absolute;right:-6mm;top:-6mm;width:22mm;height:22mm;border-radius:50%;background:var(--amarillo);opacity:.35}
-.etiqueta h3{font-family:Kalam,cursive;font-size:17pt;margin:0;line-height:1}
+.etiqueta h3{font-family:var(--f-display);font-weight:800;font-size:17pt;margin:0;line-height:1}
 .etiqueta h3 span{color:var(--rosa)}
 .etiqueta .sub{font-size:7.5pt;letter-spacing:.08em;text-transform:uppercase;color:#6b6258;margin-bottom:2mm}
 .etiqueta .l{border-bottom:.25mm solid #a39a8c;height:6.4mm;display:flex;align-items:flex-end}
@@ -52,13 +53,13 @@
     <button data-d="jurado">Hoja del jurado</button>
     <button data-d="tutoria">Ficha tutoría 15</button>
   </div>
-  <div class="grupo"><button class="imprimir" onclick="print()">Imprimir</button></div>
+  <div class="grupo"><a class="boton pdf" id="pdf" href="../pdf/concurso-bases.pdf" download>Descargar PDF</a><button class="imprimir" onclick="print()">Imprimir</button></div>
 </div>
-<div class="ayuda">Elige el documento y pulsa Imprimir: se imprime solo el que se ve. Todo va en A4 vertical.</div>
+<div class="ayuda">Elige el documento y <b>descarga su PDF</b> para imprimirlo a tamaño real. Todo va en A4 vertical.</div>
 <div class="envoltorio">
 
 <div class="hoja a4 doc" data-d="bases">
-  <div class="doc-cab"><div><div class="esc">Escuela de Magia de Don Bosco · Parte 3</div><h1>Concurso <span>Abracadabra</span></h1></div><img src="../img/logo-nervion.png" alt="Salesianas Nervión"></div>
+  <div class="doc-cab"><img class="doc-db" src="../img/donbosco-mago-400.png" alt="Don Bosco mago"><div class="doc-tit"><div class="esc">Escuela de Magia de Don Bosco · Parte 3</div><h1>Concurso <span>Abracadabra</span></h1></div><img src="../img/logo-nervion.png" alt="Salesianas Nervión"></div>
   <p>Don Bosco aprendió de niño los trucos de los saltimbanquis para reunir a sus amigos, hacerles reír y llevarlos a Dios. Ahora os toca a vosotros: <b>¿qué magia sabes hacer tú?</b></p>
   <h2>Quién participa y con qué</h2>
   <table><tr><th>Etapa</th><th>Modalidad</th><th>Cómo</th></tr>
@@ -85,7 +86,7 @@
 <div class="hoja a4 etiquetas" data-d="etiquetas"></div>
 
 <div class="hoja a4 doc" data-d="jurado">
-  <div class="doc-cab"><div><div class="esc">Concurso Abracadabra</div><h1>Hoja del <span>jurado</span></h1></div><img src="../img/logo-nervion.png" alt="Salesianas Nervión"></div>
+  <div class="doc-cab"><img class="doc-db" src="../img/donbosco-mago-400.png" alt="Don Bosco mago"><div class="doc-tit"><div class="esc">Concurso Abracadabra</div><h1>Hoja del <span>jurado</span></h1></div><img src="../img/logo-nervion.png" alt="Salesianas Nervión"></div>
   <p>Etapa / categoría: ____________________________ &nbsp; Miembro del jurado: ____________________________</p>
   <p>Puntúa de 1 a 5 cada criterio.</p>
   <table class="jurado"><tr><th style="width:9%">Nº</th><th>Título y clase</th><th style="width:13%">Estilo Don Bosco</th><th style="width:13%">Creatividad</th><th style="width:13%">Trabajo en equipo</th><th style="width:9%">Total</th></tr>
@@ -94,7 +95,7 @@
 </div>
 
 <div class="hoja a4 doc" data-d="tutoria">
-  <div class="doc-cab"><div><div class="esc">Para el profesorado de ESO, Bachillerato y CCFF</div><h1>Tutoría del <span>viernes 15</span></h1></div><img src="../img/logo-nervion.png" alt="Salesianas Nervión"></div>
+  <div class="doc-cab"><img class="doc-db" src="../img/donbosco-mago-400.png" alt="Don Bosco mago"><div class="doc-tit"><div class="esc">Para el profesorado de ESO, Bachillerato y CCFF</div><h1>Tutoría del <span>viernes 15</span></h1></div><img src="../img/logo-nervion.png" alt="Salesianas Nervión"></div>
   <p><b>Objetivo:</b> en una hora, cada grupo prepara algo para regalar a su clase madrina de Infantil o Primaria el <b>viernes 22</b>. Lo que hagan puede presentarse también al concurso «Abracadabra».</p>
   <h2>La hora, paso a paso</h2>
   <ol><li><span class="tiempo">5 min</span>Contamos el reto: Don Bosco aprendió trucos de los saltimbanquis para alegrar a los chicos y llevarlos a Dios. Ahora los maestros de magos sois vosotros.</li>
@@ -123,10 +124,11 @@ const et=`<div class="etiqueta"><h3>Concurso <span>Abracadabra</span></h3><div c
 document.querySelector('.etiquetas').innerHTML=et.repeat(8);
 document.querySelector('.jurado').insertAdjacentHTML('beforeend',Array.from({length:16},(_,i)=>`<tr><td>${i+1}</td><td></td><td></td><td></td><td></td><td></td></tr>`).join(''));
 function ver(d){document.querySelectorAll('.hoja').forEach(h=>h.classList.toggle('oculto',h.dataset.d!==d));
-  document.querySelectorAll('#docs button').forEach(b=>b.classList.toggle('activo',b.dataset.d===d));history.replaceState(null,'','#'+d);}
+  document.querySelectorAll('#docs button').forEach(b=>b.classList.toggle('activo',b.dataset.d===d));history.replaceState(null,'','#'+d);document.getElementById('pdf').href='../pdf/concurso-'+d+'.pdf';}
 document.querySelectorAll('#docs button').forEach(b=>b.onclick=()=>ver(b.dataset.d));
 ver(['bases','etiquetas','jurado','tutoria'].includes(location.hash.slice(1))?location.hash.slice(1):'bases');
 </script>
+<script src="ajustar.js"></script>
 <script src="../js/pwa.js"></script>
 </body>
 </html>

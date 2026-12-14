@@ -1,1 +1,1 @@
-Materiales listos para imprimir, con la imagen del colegio. Cada uno se abre en su propia página: eliges lo que quieres y pulsas «Imprimir» (A4, escala 100 % y «Gráficos de fondo» activado).
+Materiales listos para imprimir, con la imagen del colegio y Don Bosco como mago de la escuela. Cada uno tiene su **PDF** para imprimir a tamaño real (100 %). Los Buenos días en papel (Word y PDF) están en la pestaña de cada etapa de la Parte 1.

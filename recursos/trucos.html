@@ -5,9 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fichas de trucos · Escuela de Magia de Don Bosco</title>
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../img/iconos/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="manifest" href="../manifest.webmanifest">
-<meta name="theme-color" content="#2d2926">
-<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@700&family=Fira+Sans:ital,wght@0,400;0,600;0,800;1,400&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#22708c">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fira+Sans+Condensed:wght@600;700;800&family=Fira+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="recursos.css">
 <style>
 @page{size:A4 portrait;margin:0}
@@ -18,22 +19,22 @@
 .ficha.amarillo{--c:var(--amarillo)}.ficha.verde{--c:var(--verde)}.ficha.rosa{--c:var(--rosa)}
 .f-cab{display:flex;justify-content:space-between;align-items:flex-start;gap:6mm}
 .f-quien{font-size:8.5pt;text-transform:uppercase;letter-spacing:.08em;font-weight:600;color:#6b6258}
-.f-titulo{font-family:Kalam,cursive;font-size:24pt;line-height:1.05;margin:1mm 0 2mm;color:var(--asfalto)}
-.f-cab img{height:11mm}
-.f-num{position:absolute;left:0;top:7mm;width:8mm;text-align:center;font-family:Kalam,cursive;font-size:14pt;color:#fff}
+.f-titulo{font-family:var(--f-display);font-weight:800;font-size:21pt;line-height:1.05;margin:1mm 0 2mm;color:var(--asfalto)}
+.f-cab{align-items:center}.f-tit{flex:1}.f-db{width:17mm;height:17mm;flex:none}.f-logo{height:10mm;flex:none}
+.f-num{position:absolute;left:0;top:7mm;width:8mm;text-align:center;font-family:var(--f-display);font-weight:800;font-size:14pt;color:#fff}
 .f-material{font-size:10.5pt;background:#f6f1e7;border-radius:3mm;padding:2mm 3.5mm;margin-bottom:2mm}
 .f-cuerpo{display:grid;grid-template-columns:1fr 64mm;gap:6mm;flex:1;min-height:0}
 .f-pasos{margin:1mm 0 0;padding-left:6mm;font-size:11.5pt;line-height:1.42}
 .f-pasos li{margin:0 0 2mm;padding-left:1mm}
-.f-pasos li::marker{font-family:Kalam,cursive;font-weight:700;color:var(--asfalto)}
+.f-pasos li::marker{font-family:var(--f-display);font-weight:800;font-weight:700;color:var(--asfalto)}
 .f-lateral{display:flex;flex-direction:column;gap:3mm}
 .f-caja{border-radius:3mm;padding:3mm 4mm;font-size:10pt;line-height:1.35}
-.f-caja b{display:block;font-family:Kalam,cursive;font-size:12pt;margin-bottom:.5mm}
+.f-caja b{display:block;font-family:var(--f-display);font-weight:800;font-size:12pt;margin-bottom:.5mm}
 .f-secreto{background:var(--asfalto);color:var(--tiza)}
 .f-secreto b{color:var(--amarillo)}
 .f-mensaje{border:.5mm solid var(--c);background:#fff}
 .f-pie{display:flex;justify-content:space-between;font-size:7.5pt;color:#8a8175;margin-top:2mm}
-.f-pie .lema{font-family:Kalam,cursive;font-size:10pt;color:var(--asfalto)}
+.f-pie .lema{font-family:var(--f-hand);font-size:10pt;color:var(--asfalto)}
 </style>
 </head>
 <body>
@@ -47,10 +48,10 @@
     <button data-f="eso">ESO, Bach.</button>
     <button data-f="ccff">CCFF</button>
   </div>
-  <div class="grupo"><button class="imprimir" onclick="print()">Imprimir</button></div>
+  <div class="grupo"><a class="boton pdf" id="pdf" href="../pdf/trucos-todas.pdf" download>Descargar PDF</a><button class="imprimir" onclick="print()">Imprimir</button></div>
 </div>
 <div class="ayuda">
-  <b>Dos fichas por A4</b> (se pueden cortar en A5). Cada ficha trae el material, los pasos, el secreto y el mensaje para conectarlo con Don Bosco. Filtra por etapa e imprime solo esas. Los textos se cambian en <code>recursos/trucos.js</code>.
+  <b>Dos fichas por A4</b> (se pueden cortar en A5). Para imprimir, mejor <b>descargar el PDF</b> y sacarlo a tamaño real. Cada ficha trae el material, los pasos, el secreto y el mensaje para conectarlo con Don Bosco. Filtra por etapa e imprime solo esas. Los textos se cambian en <code>recursos/trucos.js</code>.
 </div>
 <div class="envoltorio" id="hojas"></div>
 <script src="trucos.js"></script>
@@ -58,7 +59,7 @@
 const LOGO='../img/logo-nervion.png';
 function ficha(t,n){
   return `<article class="ficha ${t.color}"><span class="f-num">${n}</span>
-    <div class="f-cab"><div><div class="f-quien">${t.quien}</div><h2 class="f-titulo">${t.titulo}</h2></div><img src="${LOGO}" alt="Salesianas Nervión"></div>
+    <div class="f-cab"><img class="f-db" src="../img/donbosco-mago-400.png" alt="Don Bosco mago"><div class="f-tit"><div class="f-quien">${t.quien}</div><h2 class="f-titulo">${t.titulo}</h2></div><img class="f-logo" src="${LOGO}" alt="Salesianas Nervión"></div>
     <div class="f-material"><b>Material:</b> ${t.material}</div>
     <div class="f-cuerpo"><ol class="f-pasos">${t.pasos.map(p=>`<li>${p}</li>`).join('')}</ol>
       <div class="f-lateral"><div class="f-caja f-secreto"><b>El secreto</b>${t.secreto}</div>
@@ -71,10 +72,12 @@ function pintar(f){
   for(let i=0;i<lista.length;i+=2) html+=`<div class="hoja a4">${ficha(lista[i],i+1)}${lista[i+1]?ficha(lista[i+1],i+2):''}</div>`;
   document.getElementById('hojas').innerHTML=html;
   document.querySelectorAll('#filtros button').forEach(b=>b.classList.toggle('activo',b.dataset.f===f));
+  document.getElementById('pdf').href='../pdf/trucos-'+f+'.pdf';
 }
 document.querySelectorAll('#filtros button').forEach(b=>b.onclick=()=>pintar(b.dataset.f));
 pintar(new URLSearchParams(location.search).get('etapa')||'todas');
 </script>
+<script src="ajustar.js"></script>
 <script src="../js/pwa.js"></script>
 </body>
 </html>

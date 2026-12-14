@@ -1,23 +1,18 @@
-# Escuela de Magia de Don Bosco · «La alegría tiene truco»
+# Escuela de Magia de Don Bosco · Salesianas Nervión
 
-Campaña de Don Bosco 2027 de Pastoral · Salesianas Nervión (Sevilla).
-Del 11 al 28 de enero de 2027. Lema del curso: «Aquí y ahora». «El Reino de Dios está en medio de nosotros» (Lc 17, 21).
+Web de la campaña de Don Bosco 2027 (https://donbosco-nervion.vercel.app/), con el mismo sistema visual que la web de Adviento «Presente».
 
-Web: https://donbosco-nervion.vercel.app (borrador)
+## Cómo se regenera
+```
+pip install markdown python-docx
+python3 fuentes/build.py                 # index.html + sw.js (subir VERSION en fuentes/generar_sw.py en cada cambio)
+python3 fuentes/generar_bbdd.py          # Buenos días en Word y PDF (descargas/<etapa>/word|pdf), necesita LibreOffice y Fira Sans
+python3 -m http.server 8765 & node fuentes/generar_pdfs.js   # PDF de los recursos (pdf/), con comprobación de que nada se sale de la hoja
+python3 fuentes/generar_iconos.py        # iconos de la app (Don Bosco mago)
+```
 
 ## Dónde está cada cosa
-
-- `contenido/`: todos los textos de la web, en Markdown (se pueden editar).
-  - `hilo.md` y `organizacion.md`: pestaña «Hilo conductor».
-  - `buenos-dias/`: Parte 1. `intro.md` y un archivo por etapa (`#` = semana, `##` = día: `Día · Tipo · Título`).
-  - `escuela/`: Parte 2. `intro.md` y un archivo por etapa.
-  - `abracadabra/`: Parte 3. `intro.md` y un archivo por etapa.
-- `img/`: cartel y logo del colegio. Cartel original en `fuentes/cartel_original.png`.
-- `planteamiento/planteamiento.md`: primer planteamiento (instantánea del 14/12/2026).
-
-## Cómo se actualiza la web
-
-    pip install markdown
-    python3 fuentes/build.py
-
-Genera `index.html` a partir de `contenido/`, `fuentes/plantilla.html`, `css/estilo.css` y `js/pestanas.js`.
+- `contenido/`: todos los textos en Markdown (hilo, Buenos días por etapa, escuela, concurso, recursos).
+- `recursos/`: páginas imprimibles (carnets, diploma, fichas de trucos en `trucos.js`, concurso, láminas en `laminas.js`).
+- `fuentes/chatgpt/`: originales de las imágenes hechas con ChatGPT (láminas y Don Bosco mago).
+- `fuentes/base-bbdd-adviento.docx`: Word de Adviento usado como base de estilos para los Buenos días.

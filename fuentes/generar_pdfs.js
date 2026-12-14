@@ -1,0 +1,48 @@
+// Genera los PDF de recursos/ en pdf/ (A4 exacto) y comprueba que nada se sale de su hoja.
+// Uso (desde la raíz, con un servidor local en el puerto 8765):  python3 -m http.server 8765 & node fuentes/generar_pdfs.js
+const {chromium} = require('playwright');
+const path = require('path'), fs = require('fs');
+const R = path.resolve(__dirname, '..'), BASE = 'http://localhost:8765/';
+const TAREAS = [
+  ['recursos/carnets.html?tipo=aprendiz', 'carnets-aprendiz'],
+  ['recursos/carnets.html?tipo=mago', 'carnets-mago'],
+  ['recursos/diploma.html', 'diploma'],
+  ...['todas', 'infantil', 'primaria', 'eso', 'ccff'].map(e => [`recursos/trucos.html?etapa=${e}`, `trucos-${e}`]),
+  ...['bases', 'etiquetas', 'jurado', 'tutoria'].map(d => [`recursos/concurso.html?v=${d}#${d}`, `concurso-${d}`]),
+  ['recursos/laminas.html', 'laminas-todas'],
+  ...['aprendiz-mago', 'juanito-malabares', 'donbosco-chistera'].map(i => [`recursos/laminas.html?id=${i}`, `laminas-${i}`]),
+];
+(async () => {
+  fs.mkdirSync(path.join(R, 'pdf'), {recursive: true});
+  const b = await chromium.launch(); const p = await b.newPage({viewport: {width: 1400, height: 1000}});
+  let problemas = 0;
+  for (const [url, nombre] of TAREAS) {
+    await p.goto(BASE + url, {waitUntil: 'networkidle'});
+    await p.evaluate(() => document.fonts.ready);
+    await p.emulateMedia({media: 'print'});
+    const fuera = await p.evaluate(() => {
+      const malos = [];
+      document.querySelectorAll('.hoja:not(.oculto)').forEach((h, i) => {
+        const hb = h.getBoundingClientRect();
+        h.querySelectorAll('*').forEach(e => {
+          const r = e.getBoundingClientRect();
+          if (!r.width || !r.height || getComputedStyle(e).position === 'absolute' && e.closest('.marcas')) return;
+          if (r.bottom > hb.bottom + 1 || r.right > hb.right + 1) malos.push(`hoja ${i + 1}: ${e.className || e.tagName}`);
+        });
+        h.querySelectorAll('.ficha').forEach((f, j) => {
+          const fb = f.getBoundingClientRect();
+          f.querySelectorAll('li, .f-caja, .f-pie, .f-material').forEach(e => {
+            if (e.getBoundingClientRect().bottom > fb.bottom + 1) malos.push(`hoja ${i + 1} ficha ${j + 1}: se sale ${e.className || e.tagName}`);
+          });
+        });
+      });
+      return [...new Set(malos)].slice(0, 8);
+    });
+    if (fuera.length) { problemas++; console.log('⚠', nombre, fuera); }
+    await p.pdf({path: path.join(R, 'pdf', nombre + '.pdf'), preferCSSPageSize: true, printBackground: true});
+    await p.emulateMedia({media: 'screen'});
+    console.log('✓', nombre);
+  }
+  await b.close();
+  if (problemas) { console.log(problemas, 'documentos con contenido fuera de la hoja'); process.exitCode = 1; }
+})();

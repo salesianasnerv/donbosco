@@ -5,27 +5,29 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Diploma de maestro de magos · Escuela de Magia de Don Bosco</title>
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../img/iconos/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="manifest" href="../manifest.webmanifest">
-<meta name="theme-color" content="#2d2926">
-<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@700&family=Fira+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#22708c">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fira+Sans+Condensed:wght@600;700;800&family=Fira+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="recursos.css">
 <style>
 @page{size:A4 landscape;margin:0}
 .diploma{padding:12mm;background:var(--asfalto)}
 .marco{height:100%;background:var(--tiza);border-radius:6mm;position:relative;padding:12mm 20mm 10mm;display:flex;flex-direction:column;align-items:center;text-align:center;
-  background-image:radial-gradient(circle at 6% 90%,rgba(245,197,24,.28) 0 16mm,transparent 16.5mm),radial-gradient(circle at 94% 88%,rgba(47,166,217,.2) 0 18mm,transparent 18.5mm),radial-gradient(circle at 92% 10%,rgba(224,79,140,.15) 0 9mm,transparent 9.5mm)}
+  background-image:radial-gradient(circle at 6% 90%,rgba(245,197,24,.28) 0 16mm,transparent 16.5mm),radial-gradient(circle at 94% 88%,rgba(47,166,217,.2) 0 18mm,transparent 18.5mm)}
 .marco::after{content:"";position:absolute;inset:4mm;border:.6mm dashed #b9ae9b;border-radius:4mm;pointer-events:none}
-.d-logo{position:absolute;top:9mm;left:12mm;height:15mm}
-.d-chistera{position:absolute;top:8mm;right:12mm;width:22mm;border-radius:4mm;transform:rotate(8deg)}
+.d-logo{position:absolute;top:9mm;right:12mm;height:15mm}
+.d-db{position:absolute;right:10mm;top:56mm;width:62mm;transform:rotate(4deg);filter:drop-shadow(0 1mm 2mm rgba(0,0,0,.2))}
+.marco{padding-right:78mm!important;padding-left:26mm!important}
 .d-escuela{margin-top:4mm;font-size:11pt;letter-spacing:.18em;text-transform:uppercase;color:#6b6258;font-weight:600}
-.d-titulo{font-family:Kalam,cursive;font-size:44pt;line-height:1;margin:3mm 0 1mm;color:var(--asfalto)}
+.d-titulo{white-space:nowrap;font-family:var(--f-display);font-weight:800;font-size:36pt;line-height:1;margin:3mm 0 1mm;color:var(--asfalto)}
 .d-titulo span{color:var(--rosa)}
-.d-otorga{font-size:13pt;margin:4mm 0 2mm}
-.d-nombre{font-family:Kalam,cursive;font-size:34pt;min-width:150mm;border-bottom:.5mm solid var(--asfalto);line-height:1.25;color:#1d84b0;min-height:16mm}
+.d-otorga{font-size:14pt;margin:10mm 0 3mm}
+.d-nombre{font-family:var(--f-display);font-weight:800;font-size:34pt;min-width:150mm;border-bottom:.5mm solid var(--asfalto);line-height:1.25;color:#22708c;min-height:20mm}
 .d-curso{font-size:12pt;margin-top:2mm;color:#4a433c;min-height:6mm}
-.d-texto{font-size:13pt;line-height:1.45;max-width:205mm;margin:5mm 0 0}
+.d-texto{font-size:14pt;line-height:1.5;max-width:100%;margin:10mm 0 0}
 .d-texto b{color:var(--rosa)}
-.d-lema{font-family:Kalam,cursive;font-size:22pt;color:#7aa81e;margin-top:2mm}
+.d-lema{font-family:var(--f-hand);font-size:26pt;color:#737800;margin-top:6mm}
 .d-firmas{margin-top:auto;width:100%;display:flex;justify-content:space-between;gap:20mm;font-size:10pt;color:#4a433c}
 .d-firmas div{flex:1;border-top:.3mm solid #8d8478;padding-top:1.5mm}
 .d-pie{font-size:8.5pt;color:#7d7468;margin-top:3mm}
@@ -35,10 +37,10 @@
 <div class="herramientas">
   <a class="volver" href="../#recursos">← Volver</a>
   <h1>Diploma de maestro de magos</h1>
-  <div class="grupo"><button class="imprimir" onclick="print()">Imprimir</button></div>
+  <div class="grupo"><a class="boton pdf" href="../pdf/diploma.pdf" download>Descargar PDF en blanco</a><button class="imprimir" onclick="print()">Imprimir con nombres</button></div>
 </div>
 <div class="ayuda">
-  <b>Para ESO, Bachillerato y CCFF.</b> Se entrega el viernes 22, después de bajar a su clase madrina. Un diploma por A4 horizontal.
+  <b>Para ESO, Bachillerato y CCFF.</b> Para imprimirlo en blanco, descarga el PDF. Para que salgan con nombre, escríbelos abajo y pulsa «Imprimir con nombres» (A4 horizontal, sin márgenes, escala 100 %, con gráficos de fondo). Se entrega el viernes 22, después de bajar a su clase madrina. Un diploma por A4 horizontal.
   Si quieres que salgan con nombre, escribe uno por línea con el formato <i>Nombre Apellido ; Curso</i> (el curso es opcional). Si lo dejas vacío, sale un diploma en blanco para rellenar a mano.
   <textarea id="nombres" placeholder="Lucía Pérez ; 2º ESO B&#10;Equipo «Los Saltimbanquis» ; 1º Bachillerato A"></textarea>
   <label><input type="checkbox" id="grupo"> Es para un grupo o una clase entera (cambia el texto a plural)</label>
@@ -49,7 +51,7 @@ const LOGO='../img/logo-nervion.png';
 function diploma(nombre,curso,plural){
   const quien = plural ? 'han compartido' : 'ha compartido';
   return `<div class="hoja a4h diploma"><div class="marco">
-    <img class="d-logo" src="${LOGO}" alt="Salesianas Nervión"><img class="d-chistera" src="../img/chistera.svg" alt="">
+    <img class="d-logo" src="${LOGO}" alt="Salesianas Nervión"><img class="d-db" src="../img/donbosco-mago.png" alt="Don Bosco mago">
     <div class="d-escuela">Escuela de Magia de Don Bosco</div>
     <div class="d-titulo">Diploma de <span>maestro de magos</span></div>
     <div class="d-otorga">La Escuela de Magia de Don Bosco otorga este título a</div>
@@ -70,6 +72,7 @@ function pintar(){
 }
 document.getElementById('nombres').oninput=pintar;document.getElementById('grupo').onchange=pintar;pintar();
 </script>
+<script src="ajustar.js"></script>
 <script src="../js/pwa.js"></script>
 </body>
 </html>

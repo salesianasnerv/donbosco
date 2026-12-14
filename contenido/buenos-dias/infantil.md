@@ -1,4 +1,4 @@
-Cuentos cortos, con lámina o con gestos, y una pregunta sencilla. Unos 5 minutos. Cada día empieza con la señal de la cruz y termina con el Ave María, «María Auxiliadora de los cristianos, ruega por nosotros» y «San Juan Bosco, ruega por nosotros».
+Cuentos cortos, con lámina o con gestos, y una pregunta sencilla. Unos 5 minutos.
 
 # Semana 1 · Juanito, un niño como tú (infancia)
 
@@ -112,7 +112,7 @@ Cuentos cortos, con lámina o con gestos, y una pregunta sencilla. Unos 5 minuto
 
 **Rezamos.** Jesús, gracias porque me quieres y me abrazas.
 
-**Para terminar.** Ayer, domingo, fue la fiesta de San Francisco de Sales, un santo muy amable y cariñoso. A Don Bosco le gustaba tanto que un día dijo a sus chicos: «Desde ahora nos llamaremos salesianos». Por eso nuestro colegio es salesiano.
+**Recuerdo de San Francisco de Sales.** Ayer, domingo, fue la fiesta de San Francisco de Sales, un santo muy amable y cariñoso. A Don Bosco le gustaba tanto que un día dijo a sus chicos: «Desde ahora nos llamaremos salesianos». Por eso nuestro colegio es salesiano.
 
 **Palabra mágica de la semana:** «¡Sonríe!».
 

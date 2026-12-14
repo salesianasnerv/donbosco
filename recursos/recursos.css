@@ -1,15 +1,16 @@
 /* Estilo común de los recursos imprimibles · Escuela de Magia de Don Bosco */
-:root{--asfalto:#2d2926;--tiza:#f6f1e7;--rosa:#e04f8c;--amarillo:#f5c518;--azul:#2fa6d9;--verde:#9bd52a;--texto:#2a2a2a;--fondo:#ece6da}
+:root{--asfalto:#1d2c33;--tiza:#f5f8f9;--rosa:#ee712a;--amarillo:#ffc000;--azul:#3490b0;--verde:#b6bc00;--texto:#1d2c33;--fondo:#e6edf0;--f-display:"Fira Sans Condensed","Fira Sans",sans-serif;--f-hand:Caveat,cursive}
 *{box-sizing:border-box}
 body{margin:0;font-family:"Fira Sans",system-ui,sans-serif;color:var(--texto);background:var(--fondo);-webkit-print-color-adjust:exact;print-color-adjust:exact}
-.kalam{font-family:Kalam,cursive}
+
 /* Barra de herramientas (solo pantalla) */
 .herramientas{position:sticky;top:0;z-index:10;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding:10px 16px;background:var(--asfalto);color:var(--tiza)}
 .herramientas a.volver{color:var(--tiza);text-decoration:none;font-weight:600;white-space:nowrap}
-.herramientas h1{font-family:Kalam,cursive;font-size:1.35rem;margin:0;flex:1 1 220px;line-height:1.2}
+.herramientas h1{font-family:var(--f-display);font-weight:800;font-size:1.35rem;margin:0;flex:1 1 220px;line-height:1.2}
 .herramientas .grupo{display:flex;flex-wrap:wrap;gap:6px}
 .herramientas button,.boton{font:600 .9rem "Fira Sans",sans-serif;border:0;border-radius:99px;padding:8px 14px;cursor:pointer;background:#f1ece2;color:var(--asfalto);text-decoration:none;display:inline-block}
 .herramientas button.activo{background:var(--amarillo)}
+.herramientas button,.boton{font-family:var(--f-display)!important}
 .herramientas button.imprimir{background:var(--rosa);color:#fff}
 .ayuda{max-width:900px;margin:16px auto;padding:12px 18px;background:#fff;border-radius:12px;border-left:6px solid var(--azul);font-size:.92rem;line-height:1.5}
 .ayuda textarea{width:100%;min-height:110px;font:inherit;padding:8px;border-radius:8px;border:1px solid #ccc}
@@ -17,17 +18,16 @@ body{margin:0;font-family:"Fira Sans",system-ui,sans-serif;color:var(--texto);ba
 .hoja{background:#fff;margin:18px auto;box-shadow:0 4px 18px rgba(0,0,0,.15);overflow:hidden;position:relative}
 .a4{width:210mm;height:297mm}
 .a4h{width:297mm;height:210mm}
-.envoltorio{overflow-x:auto;padding:0 8px}
-@media (max-width:820px){
-  .envoltorio{overflow:visible}
-  .hoja{zoom:.46}
-  .herramientas h1{font-size:1.1rem}
-}
+.envoltorio{padding:0 12px}
+@media (max-width:820px){.herramientas h1{font-size:1.1rem;flex-basis:100%}.herramientas button{padding:7px 11px;font-size:.85rem}}
+.envoltorio{overflow:hidden}
+.boton.pdf{background:var(--amarillo)}
 @media print{
   body{background:#fff}
   .herramientas,.ayuda,.no-imprimir{display:none!important}
   .envoltorio{padding:0;overflow:visible}
-  .hoja{margin:0;box-shadow:none;zoom:1;break-after:page;page-break-after:always}
+  html,body{margin:0;padding:0}
+  .hoja{margin:0!important;box-shadow:none;zoom:1!important;break-after:page;page-break-after:always;break-inside:avoid}
   .hoja:last-child{break-after:auto;page-break-after:auto}
 }
 .logo-cole{display:block;object-fit:contain}

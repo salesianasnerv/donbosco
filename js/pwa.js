@@ -5,10 +5,12 @@
     window.addEventListener('load', () => navigator.serviceWorker.register(base + 'sw.js', {scope: base}).catch(() => {}));
   }
   // El aviso solo sale en la portada, una vez, y si el navegador lo permite.
-  if (!document.querySelector('.portada') || localStorage.getItem('dbInstalarVisto')) return;
+  if (!document.querySelector('.hero')) return;
   let evento = null;
   window.addEventListener('beforeinstallprompt', e => {
     e.preventDefault(); evento = e;
+    const boton = document.getElementById('instalar');
+    if (boton) { boton.hidden = false; boton.onclick = () => { evento.prompt(); evento.userChoice.finally(() => boton.hidden = true); }; return; }
     const aviso = document.createElement('div');
     aviso.className = 'instalar';
     aviso.innerHTML = '<span>🎩 Instala la Escuela de Magia en tu móvil u ordenador</span><button>Instalar</button><button class="cerrar" aria-label="Cerrar">✕</button>';

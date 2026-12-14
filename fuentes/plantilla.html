@@ -12,48 +12,46 @@
 <link rel="icon" href="img/iconos/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="img/iconos/apple-touch-icon.png">
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#2d2926">
+<meta name="theme-color" content="#22708c">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Escuela de Magia">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@700&family=Fira+Sans:ital,wght@0,400;0,600;0,800;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Fira+Sans+Condensed:wght@600;800&family=Fira+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/estilo.css">
 </head>
 <body>
-<header class="barra">
-  <img src="img/logo-nervion.png" alt="Salesianas Nervión · Sevilla" class="logo">
-  <span class="borrador">Borrador para revisar</span>
+<header class="hero wrap">
+  <div class="hero-texto">
+    <img src="img/logo-nervion.png" alt="Salesianas Nervión · Sevilla" class="logo">
+    <p class="eyebrow">Pastoral · Curso 26-27 · Aquí y ahora <span class="borrador">Borrador</span></p>
+    <h1>Escuela de Magia <small>de Don Bosco</small><span></span></h1>
+    <p class="lema">«La alegría tiene truco»</p>
+    <p class="lead">Campaña de Don Bosco para todo el colegio, del 11 al 28 de enero de 2027. Tres semanas para conocer su vida y una escuela en la que los pequeños son <b>aprendices de mago</b>, Primaria son <b>magos</b> y los mayores, <b>maestros de magos</b>. «El Reino de Dios está en medio de nosotros» (Lc 17, 21).</p>
+    <ul class="weeks">
+      <li class="w1"><b>Infancia</b><small>11 – 15 ene</small></li>
+      <li class="w2"><b>Juventud</b><small>18 – 22 ene</small></li>
+      <li class="w3"><b>Sacerdote</b><small>25 – 28 ene</small></li>
+      <li class="wn"><b>Fiesta</b><small>Viernes 29</small></li>
+    </ul>
+    <button class="instalar-app" id="instalar" hidden>Instalar como app</button>
+  </div>
+  <figure class="poster"><img src="img/cartel.jpg" alt="Cartel de la campaña Escuela de Magia de Don Bosco"></figure>
 </header>
 
-<section class="portada">
-  <div class="portada-texto">
-    <p class="curso">Pastoral · Curso 26-27 · Aquí y ahora</p>
-    <p class="cita">«El Reino de Dios está en medio de nosotros» (Lc 17, 21)</p>
-    <h1>Escuela de Magia<br>de Don Bosco</h1>
-    <p class="lema">La alegría tiene truco</p>
-    <p class="fechas">Del 11 al 28 de enero de 2027</p>
-    <div class="grados">
-      <span class="g1">Aprendices de mago<small>Infantil</small></span>
-      <span class="g2">Magos<small>Primaria</small></span>
-      <span class="g3">Maestros de magos<small>ESO · Bachillerato · CCFF</small></span>
-    </div>
-  </div>
-  <img src="img/cartel.jpg" alt="Cartel de la campaña Escuela de Magia de Don Bosco" class="cartel">
-</section>
-
-<nav class="indice">
+<nav class="tabs"><div class="wrap indice">
 {{NAV}}
-</nav>
+</div></nav>
 
-<main>
+<main class="wrap">
 {{PANELES}}
 </main>
 
-<footer>
-  <img src="img/logo-nervion.png" alt="Salesianas Nervión · Sevilla">
-  <p>Pastoral · Salesianas Nervión · Curso 2026-2027</p>
+<footer class="pie wrap">
+  <img src="img/donbosco-mago-400.png" alt="Don Bosco mago" class="pie-db">
+  <p><b>Escuela de Magia de Don Bosco</b> · La alegría tiene truco<br>Pastoral · Salesianas Nervión · Curso 2026-2027</p>
 </footer>
+<a class="totop" href="#" id="arriba">↑ Arriba</a>
 <script src="js/pestanas.js"></script>
 <script src="js/pwa.js"></script>
 </body>

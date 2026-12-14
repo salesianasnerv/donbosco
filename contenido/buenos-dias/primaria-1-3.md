@@ -1,4 +1,4 @@
-Historias cortas, una dinámica o una canción y una pregunta para hablar. Unos 7-8 minutos. Cada día empieza con la señal de la cruz y termina con el Ave María, «María Auxiliadora de los cristianos, ruega por nosotros» y «San Juan Bosco, ruega por nosotros».
+Historias cortas, una dinámica o una canción y una pregunta para hablar. Unos 7-8 minutos.
 
 # Semana 1 · Juanito Bosco (infancia)
 
@@ -106,7 +106,7 @@ Historias cortas, una dinámica o una canción y una pregunta para hablar. Unos 
 
 **Rezamos.** Jesús, gracias porque me quieres tal como soy.
 
-**Para terminar.** Ayer, 24 de enero, fue San Francisco de Sales, un obispo famoso por su amabilidad. Don Bosco lo admiraba tanto que lo eligió como patrono y dijo a sus primeros chicos: «Desde ahora nos llamaremos salesianos».
+**Recuerdo de San Francisco de Sales.** Ayer, 24 de enero, fue San Francisco de Sales, un obispo famoso por su amabilidad. Don Bosco lo admiraba tanto que lo eligió como patrono y dijo a sus primeros chicos: «Desde ahora nos llamaremos salesianos».
 
 **Reto de la semana.** Alegrar el día a alguien que lo necesite.
 

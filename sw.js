@@ -1,5 +1,5 @@
 // Generado por fuentes/generar_sw.py: no editar a mano.
-const VERSION = "donbosco-v1";
+const VERSION = "donbosco-v2";
 const ARCHIVOS = [
   "./",
   "./index.html",
@@ -14,16 +14,42 @@ const ARCHIVOS = [
   "./recursos/laminas.html",
   "./recursos/trucos.html",
   "./recursos/recursos.css",
+  "./recursos/ajustar.js",
   "./recursos/laminas.js",
   "./recursos/trucos.js",
+  "./img/donbosco-mago-400.png",
+  "./img/donbosco-mago.png",
   "./img/logo-nervion.png",
   "./img/cartel.jpg",
   "./img/chistera.svg",
   "./img/iconos/apple-touch-icon.png",
+  "./img/iconos/favicon-16.png",
+  "./img/iconos/favicon-180.png",
   "./img/iconos/favicon-32.png",
+  "./img/iconos/favicon-48.png",
+  "./img/iconos/favicon-64.png",
   "./img/iconos/icono-192.png",
   "./img/iconos/icono-512.png",
-  "./img/iconos/icono-maskable-512.png"
+  "./img/iconos/icono-maskable-512.png",
+  "./img/laminas/aprendiz-mago.png",
+  "./img/laminas/donbosco-chistera.png",
+  "./img/laminas/juanito-malabares.png",
+  "./pdf/carnets-aprendiz.pdf",
+  "./pdf/carnets-mago.pdf",
+  "./pdf/concurso-bases.pdf",
+  "./pdf/concurso-etiquetas.pdf",
+  "./pdf/concurso-jurado.pdf",
+  "./pdf/concurso-tutoria.pdf",
+  "./pdf/diploma.pdf",
+  "./pdf/laminas-aprendiz-mago.pdf",
+  "./pdf/laminas-donbosco-chistera.pdf",
+  "./pdf/laminas-juanito-malabares.pdf",
+  "./pdf/laminas-todas.pdf",
+  "./pdf/trucos-ccff.pdf",
+  "./pdf/trucos-eso.pdf",
+  "./pdf/trucos-infantil.pdf",
+  "./pdf/trucos-primaria.pdf",
+  "./pdf/trucos-todas.pdf"
 ];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(ARCHIVOS)).then(() => self.skipWaiting()));
