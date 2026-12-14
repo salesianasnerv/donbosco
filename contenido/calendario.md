@@ -1,22 +1,19 @@
 <!-- Calendario de organización (pestaña Hilo conductor).
-     Cada «# » es un día (número de enero) o un bloque previo (antes, vuelta).
+     Cada «# » es un día (número de enero) o el bloque previo (antes).
      Cada línea: - tipo | texto. Tipos: equipo, bbdd, magia, estandarte, deco -->
-# antes · Antes de Navidad
+# antes · Antes de Navidad (todo listo: volvemos el lunes 11, primer día de la campaña)
 - equipo | Visto bueno del equipo de Pastoral y presentación al claustro
 - magia | Fichas de trucos y ficha de la tutoría del 15 al profesorado de ESO, Bachillerato y CCFF
 - estandarte | Plantilla del estandarte a todos los tutores
 - equipo | Hablar con la comisión de fiestas: estandartes en el pasacalles
 - magia | Bachillerato: abrir la lista de voluntarios
 - deco | Encargar o imprimir los carteles de pasillo y la línea del tiempo
-
-# vuelta · A la vuelta (7 y 8 ene)
-- magia | Imprimir carnets (Infantil y Primaria) y diplomas
-- deco | Colgar el cartel del lema en la entrada y la cabecera de la línea del tiempo
+- magia | Imprimir carnets (Infantil y Primaria) y diplomas, y repartirlos a los tutores
 - equipo | Aviso a las familias: qué es la Escuela de magia (ilusionismo, nada esotérico)
 
 # 11
-- bbdd | Empiezan los Buenos días: infancia (Palabra de Dios)
-- deco | Cartel de la 1ª semana e hitos 1815-1826 en el recibidor
+- bbdd | Volvemos de Navidad. Empiezan los Buenos días: infancia (Palabra de Dios)
+- deco | A primera hora: cartel del lema en la entrada, cartel de la 1ª semana y cabecera e hitos 1815-1826 en el recibidor
 - magia | Entrega del carnet en blanco en Infantil y Primaria
 
 # 12

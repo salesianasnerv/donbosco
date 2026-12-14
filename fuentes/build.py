@@ -143,7 +143,7 @@ def calendario():
     out = '<h2>Calendario para organizarnos</h2><div class="org-leyenda">' + "".join(
         f'<span class="oc-{k}">{v}</span>' for k, v in TIPOS.items() if k != "fiesta") + '</div>'
     out += '<div class="org-previo">'
-    for k in ("antes", "vuelta"):
+    for k in ("antes",):
         if k in dias:
             out += f'<div class="org-bloque"><h3>{html.escape(dias[k][0])}</h3><ul>{chips(dias[k][1])}</ul></div>'
     out += '</div><div class="org-cal"><div class="org-h"><span></span><span>Lunes</span><span>Martes</span><span>Miércoles</span><span>Jueves</span><span>Viernes</span></div>'

@@ -158,7 +158,7 @@ a.cal-d:hover{transform:translateY(-2px);box-shadow:0 6px 16px -8px rgba(0,0,0,.
 .oc-equipo{--t:#1d2c33!important}.oc-bbdd{--t:#3490b0!important}.oc-magia{--t:#ee712a!important}.oc-estandarte{--t:#b6bc00!important}.oc-deco{--t:#ffc000!important}.oc-fiesta{--t:#22708c!important}
 .org ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px}
 .org li{font-size:.76rem;line-height:1.25;padding:4px 7px;border-radius:7px;background:color-mix(in srgb,var(--t) 13%,#fff);border-left:3px solid var(--t)}
-.org-previo{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
+.org-previo{display:grid;grid-template-columns:1fr;gap:10px;margin-bottom:12px}
 .org-bloque{border:1px dashed var(--line);border-radius:12px;padding:10px 12px}
 .org-bloque h3{font:700 .95rem var(--f-display);margin:0 0 8px}
 .org-cal{display:flex;flex-direction:column;gap:6px}
