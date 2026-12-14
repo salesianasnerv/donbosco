@@ -2,7 +2,7 @@
 (function () {
   function ajustar() {
     const ancho = document.documentElement.clientWidth - 24;
-    document.querySelectorAll('.hoja').forEach(h => {
+    document.querySelectorAll('.envoltorio > .hoja').forEach(h => {
       h.style.zoom = '';
       const w = h.offsetWidth;
       if (w > ancho) h.style.zoom = (ancho / w).toFixed(3);
