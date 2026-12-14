@@ -15,10 +15,29 @@ from enlaces import enlazar_html
 R = pathlib.Path(__file__).resolve().parent.parent
 C = R / "contenido"
 
+def semanas_color(h):
+    """Tablas cuya primera columna es «Semana»: cada fila con el color de su semana y la semana en un renglón."""
+    def tabla(m):
+        t = m.group(0)
+        if not re.search(r"<th[^>]*>\s*Semana\s*</th>", t):
+            return t
+        n = [0]
+        def fila(f):
+            n[0] += 1
+            return f'<tr class="w{n[0]}">'
+        cuerpo = t.split("<tbody>", 1)
+        if len(cuerpo) == 2:
+            cuerpo[1] = re.sub(r"<tr>", fila, cuerpo[1])
+            cuerpo[1] = re.sub(r'(<tr class="w\d">\s*<td>)(.*?)(</td>)', r'\1<span class="sem">\2</span>\3', cuerpo[1])
+            t = "<tbody>".join(cuerpo)
+        return t.replace("<table>", '<table class="t-semanas">', 1)
+    return re.sub(r"<table>.*?</table>", tabla, h, flags=re.S)
+
 def md(texto, etapa=None, enlaces=True):
     h = markdown.markdown(texto, extensions=["tables", "sane_lists"])
     if enlaces:
         h = enlazar_html(h, etapa)
+    h = semanas_color(h)
     h = h.replace("<table>", '<div class="tabla"><table>').replace("</table>", "</table></div>")
     h = h.replace("<li>[ ] ", '<li class="tarea">')
     return h
