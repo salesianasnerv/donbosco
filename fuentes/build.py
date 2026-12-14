@@ -172,7 +172,7 @@ for clave, nombre, carpeta, etapas in PESTANAS:
                     f'<div class="plegable-c">{cuerpo_html}</div></details>')
         cuerpo = "".join(plegable(sec.split("\n", 1)[0].strip(), md(sec.split("\n", 1)[1]), i == 0) for i, sec in enumerate(secciones))
         cuerpo += plegable("Calendario para organizarnos", calendario().replace("<h2>Calendario para organizarnos</h2>", ""), extra=" org")
-        cuerpo += plegable("Organización y materiales", md(org))
+        cuerpo += plegable("Materiales", md(org))
         cuerpo += plegable("Decisiones pendientes", md(pend))
     else:
         sub = "".join(f'<a href="#{clave}/{e}" data-sub="{e}">{html.escape(n)}</a>' for e, n in etapas)

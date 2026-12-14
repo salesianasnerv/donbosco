@@ -1,24 +1,18 @@
-
-**Materiales que habría que preparar** (todo imprimible en el cole, sin herramientas de pago):
+Todo se imprime en el cole, sin herramientas de pago. Pulsa en cada material para abrirlo.
 
 | Material | Para quién | Notas |
 | --- | --- | --- |
-| Guía de la campaña (PDF) | Profesorado | Mismo formato que la de «Presente» |
-| Buenos días por etapa (Word y PDF) | Tutores | 14 días lectivos: 5 + 5 + 4 |
-| Láminas de la vida de Don Bosco | Todas las clases | Una por episodio, para los cuentos de Infantil y Primaria |
-| Carnets de aprendiz de mago y de mago | Infantil y Primaria | Tamaño tarjeta, 8 por A4 |
-| Diploma de maestro de magos | ESO, Bachillerato y CCFF | A4 o A5 |
-| Fichas de trucos ilustradas, paso a paso | Todas las etapas | Imprescindibles porque las aulas no tienen pizarra digital |
-| Fichas de malabares y marionetas | ESO, CCFF, Primaria | Incluye cómo hacer las pelotas de globo y arroz |
-| Carteles de pasillo 100 × 40 cm | Espacios comunes | Uno por semana (infancia, juventud, sacerdote y fundador), más el lema |
-| Línea del tiempo de Don Bosco en el recibidor | Espacios comunes | Opcional: se completa cada lunes con la etapa de su vida |
-| Plantilla del estandarte y ficha de la tutoría del 15 | Todos los tutores | Plantilla A4 para dibujar; se amplía a A3 |
-
-**Vídeos.** Un vídeo de presentación y tutoriales animados de 4 a 6 trucos, con manos ilustradas y voz de Alma (castellano) en ElevenLabs. Sin grabar a alumnos ni profesores. Máximo uno por semana en los Buenos días.
-
-**Web.** Esta misma web (donbosco-nervion.vercel.app) recoge todo el material y se irá completando con las fichas, láminas y vídeos.
-
-**Jueves 28 · Cierre de la campaña en clase.** Último Buenos días con la presentación del estandarte de la clase. Graduación en clase: Infantil recibe el carnet de aprendiz de mago y Primaria el de mago, firmados.
+| [Buenos días por etapa (Word y PDF)](#buenos-dias) | Tutores | 14 días lectivos: 5 + 5 + 4. Un documento por etapa, por semana y por día |
+| Láminas de la vida de Don Bosco | Infantil y Primaria | En preparación: una por episodio, para contar los Buenos días |
+| [Láminas para colorear](recursos/laminas.html) | Infantil y Primaria | Don Bosco mago, Juanito saltimbanqui y el aprendiz de mago |
+| [Carnet de aprendiz de mago](recursos/carnets.html?tipo=aprendiz) y [carnet de mago](recursos/carnets.html?tipo=mago) | Infantil y Primaria | Tamaño tarjeta, 8 por A4, con anverso y reverso |
+| [Diploma de maestro de magos](recursos/diploma.html) | ESO, Bachillerato y CCFF | A4 horizontal, en blanco o con nombres |
+| [Fichas de trucos, malabares y marionetas](recursos/trucos.html) | Todas las etapas | Paso a paso, con el secreto y el mensaje; incluye cómo hacer las pelotas de globo y arroz |
+| [Plantilla del estandarte](recursos/estandarte.html#plantilla), [banderitas de Infantil](recursos/estandarte.html#banderitas) y [guía para tutores](recursos/estandarte.html#guia) | Todos los tutores | Plantilla A4 para dibujar; el dibujo elegido se amplía a A3 |
+| [Ficha de la tutoría del viernes 15](recursos/estandarte.html#tutoria) | ESO, Bachillerato y CCFF | Dibujo del estandarte e ideas opcionales para el día 22 |
+| [Carteles de pasillo 100 × 40 cm](recursos/carteles.html) | Espacios comunes | El lema y uno por semana; PDF para imprenta y en hojas A3 |
+| [Línea del tiempo de Don Bosco](recursos/linea-tiempo.html) | Recibidor | Hojas A4 que se completan cada lunes |
+| Vídeos | Buenos días | En preparación: presentación y tutoriales de trucos con voz de Alma (ElevenLabs). Sin grabar a alumnos ni profesores |
 
 <!-- corte -->
 
