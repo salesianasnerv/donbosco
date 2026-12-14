@@ -4,6 +4,8 @@ Textos breves con más fondo, una pregunta personal y un momento de silencio. Un
 
 ## Lunes 11 · Palabra de Dios · Vocación
 
+**Bienvenida.** Volvemos de Navidad, con un año nuevo y la recta final del curso por delante. Hoy empieza la campaña de Don Bosco: «La alegría tiene truco».
+
 **Palabra de Dios** (1 Sam 3, 1-10). Samuel oye una voz en la noche y no sabe reconocerla. Necesita que alguien con experiencia, Elí, le ayude a entender que es Dios quien llama. Entonces responde: «Habla, Señor, que tu siervo escucha».
 
 **Guiño a Don Bosco.** La vocación de Juan Bosco empezó en un sueño a los nueve años, pero tardó muchos años en entenderlo. Estas tres semanas recorremos su vida, y vosotros sois los maestros de magos: los que enseñan.

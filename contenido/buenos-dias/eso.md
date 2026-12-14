@@ -4,6 +4,8 @@ Textos breves de la vida de Don Bosco (muchos de sus Memorias del Oratorio), una
 
 ## Lunes 11 · Palabra de Dios · ¿Escucho?
 
+**Bienvenida.** Volvemos de Navidad y estrenamos 2027. Antes de empezar, un momento para pensar: ¿qué quiero que sea distinto este año? Hoy arranca la Escuela de Magia de Don Bosco.
+
 **Palabra de Dios** (1 Sam 3, 1-10). Samuel, un adolescente que sirve en el templo, oye tres veces que alguien le llama de noche. Cree que es el sacerdote Elí, pero es Dios. Elí le enseña a responder: «Habla, Señor, que tu siervo escucha».
 
 **Guiño a Don Bosco.** A los nueve años, Juan Bosco tuvo un sueño que le acompañó toda la vida. Estas tres semanas recorremos su historia: niño, joven y sacerdote. Y vosotros sois los maestros de magos de su Escuela: los que enseñan a los pequeños.

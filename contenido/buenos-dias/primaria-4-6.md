@@ -4,6 +4,8 @@ Historias con algo más de detalle, una noticia, un vídeo a la semana y dinámi
 
 ## Lunes 11 · Palabra de Dios · La llamada
 
+**¡Bienvenidos!** Empieza 2027 y volvemos a clase después de Navidad. Antes de la Palabra, pensamos en silencio un deseo para este año nuevo: hoy empieza la Escuela de Magia de Don Bosco.
+
 **Palabra de Dios** (1 Sam 3, 1-10). Samuel, un muchacho que servía en el templo, oye por la noche una voz que le llama. Tres veces corre hacia el sacerdote Elí, hasta que Elí comprende que es el Señor y le enseña a responder: «Habla, Señor, que tu siervo escucha».
 
 **Guiño a Don Bosco.** A Juanito Bosco, con nueve años, Dios le habló en un sueño que marcó toda su vida. Estas semanas recorremos su vida en tres etapas: niño, joven y sacerdote. Y vosotros sois los magos de su Escuela de magia.

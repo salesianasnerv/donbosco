@@ -4,6 +4,8 @@ Historias cortas, una dinámica o una canción y una pregunta para hablar. Unos 
 
 ## Lunes 11 · Palabra de Dios · Habla, Señor
 
+**¡Bienvenidos!** Volvemos de las vacaciones de Navidad con un año nuevo por estrenar. Contamos en un minuto qué ha sido lo mejor de estos días… y empezamos la Escuela de Magia de Don Bosco.
+
 **Palabra de Dios** (1 Sam 3, 1-10). El niño Samuel dormía en el templo. Por la noche oyó que le llamaban: «¡Samuel, Samuel!». Corrió hacia el sacerdote Elí: «Aquí estoy, porque me has llamado». «Yo no te he llamado, vuelve a acostarte». Pasó tres veces, hasta que Elí comprendió que era Dios y le dijo: «Si te llama, responde: Habla, Señor, que tu siervo escucha». Y Samuel respondió así.
 
 **Guiño a Don Bosco.** Dios también llamó a un niño de nueve años, Juanito Bosco, a través de un sueño. Estas tres semanas conoceremos su vida: de niño, de joven y de sacerdote. Y nosotros seremos magos en su Escuela de magia.

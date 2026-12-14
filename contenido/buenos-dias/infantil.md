@@ -4,6 +4,8 @@ Cuentos cortos, con lámina o con gestos, y una pregunta sencilla. Unos 5 minuto
 
 ## Lunes 11 · Palabra de Dios · «¡Aquí estoy!»
 
+**¡Bienvenidos!** Qué alegría volver a vernos después de Navidad. ¿Qué os trajeron los Reyes? Hoy empieza algo muy especial: ¡la Escuela de Magia de Don Bosco!
+
 **Nos preparamos.** Apagamos la luz un momento y hacemos silencio, como si fuera de noche.
 
 **Palabra de Dios** (contada a partir de 1 Sam 3, 1-10). Samuel era un niño que vivía en el templo. Una noche oyó una voz: «¡Samuel!». Corrió a donde estaba el sacerdote Elí: «¡Aquí estoy!». Pero no era Elí. Pasó tres veces. Entonces Elí entendió que era Dios quien llamaba, y le dijo: «Si te llama otra vez, di: Habla, Señor, que tu siervo escucha». Y así lo hizo Samuel.
