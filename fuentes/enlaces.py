@@ -57,13 +57,21 @@ def destino(m, etapa):
          "eso" if etapa == "eso" else "ccff" if etapa in ("ccff", "bach-ccff", "bachillerato") else "todas"
     return d.replace("{etapa_trucos}", et)
 
-def trozos(texto, etapa=None):
-    """Divide un texto plano en [(texto, url|None)]. Cada recurso se enlaza una vez por texto."""
-    out, pos, usados = [], 0, set()
+def clave(url):
+    """Identifica el recurso de una URL (los dos carnets cuentan como uno)."""
+    url = url.replace("https://donbosco-nervion.vercel.app/", "")
+    return url.split("?")[0].split("#")[0] + ("#" + url.split("#")[1] if "#" in url else "") + (url.split("truco=")[1] if "truco=" in url else "") + (url.split("id=")[1] if "id=" in url else "") + (url.split("tipo=")[1] if "tipo=" in url else "")
+
+def trozos(texto, etapa=None, usados=None):
+    """Divide un texto plano en [(texto, url|None)]. Cada recurso se enlaza una sola vez
+    por texto (o por bloque, si se pasa el mismo conjunto «usados»)."""
+    out, pos = [], 0
+    usados = set() if usados is None else usados
     for m in PATRON.finditer(texto):
         url = destino(m, etapa)
-        base = url.split("?")[0].split("#")[0] + ("#" + url.split("#")[1] if "#" in url else "") + (url.split("truco=")[1] if "truco=" in url else "")
-        if base in usados:
+        base = clave(url)
+        generico = REGLAS[int(m.lastgroup[1:])][1] == "{carnet}"
+        if base in usados or (generico and any(k.startswith("recursos/carnets.html") for k in usados)):
             continue
         usados.add(base)
         out.append((texto[pos:m.start()], None)); out.append((m.group(0), url)); pos = m.end()
@@ -73,6 +81,8 @@ def trozos(texto, etapa=None):
 def enlazar_html(h, etapa=None, prefijo=""):
     """Añade <a class="recurso-link"> en el texto de un HTML (fuera de enlaces, títulos y resúmenes)."""
     partes = re.split(r"(<[^>]+>)", h)
+    # Un recurso se enlaza una sola vez en todo el bloque, contando los enlaces ya escritos a mano.
+    usados = {clave(u) for u in re.findall(r'href="([^"#][^"]*|#[^"]*)"', h) if not u.startswith("#")}
     dentro = 0
     res = []
     for p in partes:
@@ -85,6 +95,6 @@ def enlazar_html(h, etapa=None, prefijo=""):
             res.append(p)
         else:
             import html as _h
-            for t, u in trozos(p, etapa):
+            for t, u in trozos(p, etapa, usados):
                 res.append(f'<a class="recurso-link" href="{prefijo}{_h.escape(u)}">{t}</a>' if u else t)
     return "".join(res)
