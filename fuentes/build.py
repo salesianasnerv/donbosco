@@ -48,12 +48,49 @@ PESTANAS = [
         ("bachillerato", "Bachillerato"), ("ccff", "CCFF")]),
     ("abracadabra", "Parte 3 · Abracadabra", "abracadabra", [
         ("infantil", "Infantil"), ("primaria", "Primaria"), ("eso", "ESO"), ("bach-ccff", "Bachillerato y CCFF")]),
+    ("recursos", "Recursos", None, None),
 ]
+
+# Tarjetas de la pestaña Recursos: (color, icono, título, para quién, descripción, enlace, texto del botón)
+RECURSOS = [
+    ("amarillo", "🪪", "Carnet de aprendiz de mago", "Infantil",
+     "Tamaño tarjeta, 8 por A4, con anverso y reverso: se dibujan a sí mismos, su nombre de mago y tres sellos, uno por semana.",
+     "recursos/carnets.html?tipo=aprendiz", "Abrir carnets"),
+    ("azul", "🎩", "Carnet de mago", "Primaria",
+     "El mismo formato, con los retos de los magos en el reverso. Lo firma «Don Bosco» el jueves 28.",
+     "recursos/carnets.html?tipo=mago", "Abrir carnets"),
+    ("rosa", "📜", "Diploma de maestro de magos", "ESO, Bachillerato y CCFF",
+     "A4 horizontal. Se puede imprimir en blanco o escribir la lista de nombres y sale uno por alumno o grupo.",
+     "recursos/diploma.html", "Abrir diploma"),
+    ("verde", "🪄", "Fichas de trucos", "Todas las etapas",
+     "Doce fichas con material, pasos, el secreto y el mensaje de cada truco: magia, malabares, marionetas y los talleres de los ciclos.",
+     "recursos/trucos.html", "Abrir fichas"),
+    ("amarillo", "🏆", "Concurso «Abracadabra»", "Todo el colegio",
+     "Bases para los tutores, etiquetas para pegar detrás de cada trabajo y hoja del jurado.",
+     "recursos/concurso.html#bases", "Abrir concurso"),
+    ("azul", "🧑‍🏫", "Ficha de la tutoría del viernes 15", "Profesorado de ESO, Bachillerato y CCFF",
+     "La hora paso a paso, categorías, ideas y herramientas gratuitas para preparar lo del día 22.",
+     "recursos/concurso.html#tutoria", "Abrir ficha"),
+    ("rosa", "🖍️", "Láminas para colorear", "Infantil y Primaria",
+     "Don Bosco mago y Juanito saltimbanqui, para colorear en clase o presentar al concurso.",
+     "recursos/laminas.html", "Abrir láminas"),
+]
+
+def recursos():
+    tarjetas = "".join(
+        f'<a class="recurso {c}" href="{u}"><span class="r-icono" aria-hidden="true">{i}</span>'
+        f'<span class="r-para">{html.escape(para)}</span><strong>{html.escape(t)}</strong>'
+        f'<span class="r-desc">{html.escape(d)}</span><span class="r-boton">{html.escape(b)} →</span></a>'
+        for c, i, t, para, d, u, b in RECURSOS)
+    return f'<section class="tarjeta">{md(leer("recursos.md"))}<div class="recursos">{tarjetas}</div></section>'
+
 
 nav, paneles = [], []
 for clave, nombre, carpeta, etapas in PESTANAS:
     nav.append(f'<a href="#{clave}" data-tab="{clave}">{html.escape(nombre)}</a>')
-    if carpeta is None:
+    if clave == "recursos":
+        cuerpo = recursos()
+    elif carpeta is None:
         cuerpo = (f'<section class="tarjeta">{md(leer("hilo.md"))}</section>'
                   f'<section class="tarjeta"><h2>Organización y materiales</h2>{md(leer("organizacion.md"))}</section>')
     else:
@@ -72,3 +109,6 @@ plantilla = (R / "fuentes" / "plantilla.html").read_text(encoding="utf-8")
 out = plantilla.replace("{{NAV}}", "\n".join(nav)).replace("{{PANELES}}", "\n".join(paneles))
 (R / "index.html").write_text(out, encoding="utf-8")
 print("index.html generado")
+
+import runpy
+runpy.run_path(str(R / "fuentes" / "generar_sw.py"))

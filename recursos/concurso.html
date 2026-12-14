@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Concurso Abracadabra y tutoría del 15 · Escuela de Magia de Don Bosco</title>
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta name="theme-color" content="#2d2926">
+<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@700&family=Fira+Sans:ital,wght@0,400;0,600;0,800;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="recursos.css">
+<style>
+@page{size:A4 portrait;margin:0}
+.doc{padding:14mm 16mm 12mm;display:flex;flex-direction:column;font-size:10.5pt;line-height:1.45}
+.doc-cab{display:flex;justify-content:space-between;align-items:center;border-bottom:1.2mm solid var(--amarillo);padding-bottom:3mm;margin-bottom:4mm}
+.doc-cab img{height:13mm}
+.doc-cab .esc{font-size:8.5pt;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:#6b6258}
+.doc h1{font-family:Kalam,cursive;font-size:30pt;line-height:1;margin:1mm 0 0}
+.doc h1 span{color:var(--rosa)}
+.doc h2{font-family:Kalam,cursive;font-size:15pt;margin:4mm 0 1mm;color:var(--asfalto)}
+.doc p{margin:1mm 0 2mm}
+.doc table{border-collapse:collapse;width:100%;font-size:9.5pt;margin:1mm 0 2mm}
+.doc th{background:var(--asfalto);color:var(--tiza);text-align:left;padding:1.6mm 2.4mm}
+.doc td{border-bottom:.3mm solid #e0d8c9;padding:1.6mm 2.4mm;vertical-align:top}
+.doc ul,.doc ol{margin:1mm 0 2mm;padding-left:6mm}
+.doc li{margin:.6mm 0}
+.destacado{background:var(--tiza);border-left:2mm solid var(--rosa);border-radius:2mm;padding:2.5mm 4mm;margin:2mm 0}
+.doc-pie{margin-top:auto;display:flex;justify-content:space-between;font-size:8pt;color:#8a8175;border-top:.3mm solid #e0d8c9;padding-top:2mm}
+.doc-pie b{font-family:Kalam,cursive;font-size:11pt;color:var(--asfalto)}
+.tiempo{display:inline-block;background:var(--azul);color:#fff;border-radius:99px;padding:0 2.5mm;font-weight:600;font-size:9pt;margin-right:1.5mm}
+/* Etiquetas */
+.etiquetas{display:grid;grid-template-columns:repeat(2,95mm);grid-auto-rows:66mm;justify-content:center;align-content:center}
+.etiqueta{outline:.2mm dashed #b9b1a3;padding:5mm 6mm;display:flex;flex-direction:column;font-size:9pt;position:relative;overflow:hidden}
+.etiqueta::after{content:"";position:absolute;right:-6mm;top:-6mm;width:22mm;height:22mm;border-radius:50%;background:var(--amarillo);opacity:.35}
+.etiqueta h3{font-family:Kalam,cursive;font-size:17pt;margin:0;line-height:1}
+.etiqueta h3 span{color:var(--rosa)}
+.etiqueta .sub{font-size:7.5pt;letter-spacing:.08em;text-transform:uppercase;color:#6b6258;margin-bottom:2mm}
+.etiqueta .l{border-bottom:.25mm solid #a39a8c;height:6.4mm;display:flex;align-items:flex-end}
+.etiqueta .cats{display:flex;flex-wrap:wrap;gap:1.4mm 3mm;margin-top:2mm;font-size:8pt}
+.etiqueta .cats span::before{content:"☐ "}
+.etiqueta img{height:7mm;align-self:flex-end;margin-top:auto}
+.jurado td{height:9mm}
+</style>
+</head>
+<body>
+<div class="herramientas">
+  <a class="volver" href="../#recursos">← Volver</a>
+  <h1>Abracadabra y tutoría del 15</h1>
+  <div class="grupo" id="docs">
+    <button data-d="bases" class="activo">Bases</button>
+    <button data-d="etiquetas">Etiquetas</button>
+    <button data-d="jurado">Hoja del jurado</button>
+    <button data-d="tutoria">Ficha tutoría 15</button>
+  </div>
+  <div class="grupo"><button class="imprimir" onclick="print()">Imprimir</button></div>
+</div>
+<div class="ayuda">Elige el documento y pulsa Imprimir: se imprime solo el que se ve. Todo va en A4 vertical.</div>
+<div class="envoltorio">
+
+<div class="hoja a4 doc" data-d="bases">
+  <div class="doc-cab"><div><div class="esc">Escuela de Magia de Don Bosco · Parte 3</div><h1>Concurso <span>Abracadabra</span></h1></div><img src="../img/logo-nervion.png" alt="Salesianas Nervión"></div>
+  <p>Don Bosco aprendió de niño los trucos de los saltimbanquis para reunir a sus amigos, hacerles reír y llevarlos a Dios. Ahora os toca a vosotros: <b>¿qué magia sabes hacer tú?</b></p>
+  <h2>Quién participa y con qué</h2>
+  <table><tr><th>Etapa</th><th>Modalidad</th><th>Cómo</th></tr>
+    <tr><td><b>Infantil</b></td><td>Lámina para colorear de Don Bosco mago o una manualidad sencilla (varita, sombrero de mago...)</td><td>Toda la clase</td></tr>
+    <tr><td><b>Primaria</b></td><td>Dibujo sobre Don Bosco y la Escuela de magia</td><td>Toda la clase</td></tr>
+    <tr><td><b>ESO</b></td><td>Canción (se puede usar IA) · Dibujo o cartel · Magia, malabares o marionetas · Libre (vídeo con IA, manualidad, cuento...)</td><td>En grupos. Vale lo que prepararon para el día 22</td></tr>
+    <tr><td><b>Bachillerato y CCFF</b></td><td>Las mismas categorías que ESO</td><td>Opcional</td></tr>
+  </table>
+  <h2>Fechas</h2>
+  <ul><li><b>Viernes 15 de enero:</b> los mayores crean en la hora de tutoría.</li>
+    <li><b>Martes 26 de enero:</b> último día para entregar los trabajos a Pastoral, con la etiqueta pegada detrás.</li>
+    <li><b>Jueves 28 de enero:</b> se anuncian los ganadores en el Buenos días.</li></ul>
+  <h2>Normas</h2>
+  <ul><li>Cada trabajo lleva su etiqueta con el título, la clase y los autores.</li>
+    <li>Canciones y vídeos se entregan por enlace o en un archivo, desde la cuenta del profesor o la profesora.</li>
+    <li>No se graban ni se suben caras, fotos ni voces reales de alumnos. Para las voces, mejor usar voces generadas o solo música.</li>
+    <li>Si se usa IA, se dice en la etiqueta qué herramienta se ha usado.</li></ul>
+  <h2>Jurado y premios</h2>
+  <p>Un jurado del equipo de Pastoral con alumnos de Bachillerato elige un ganador por etapa y, en ESO, por categoría. Se valora que se note el <b>estilo de Don Bosco</b> (alegría, cercanía, fe), la <b>creatividad</b> y el <b>trabajo en equipo</b>. Los ganadores se exponen en los pasillos y en la web, y la canción ganadora se ofrece a la comisión de fiestas.</p>
+  <div class="destacado"><b>La alegría tiene truco.</b> Aquí y ahora: «El Reino de Dios está en medio de nosotros» (Lc 17, 21).</div>
+  <div class="doc-pie"><b>Escuela de Magia de Don Bosco</b><span>Salesianas Nervión · Pastoral · Enero 2027</span></div>
+</div>
+
+<div class="hoja a4 etiquetas" data-d="etiquetas"></div>
+
+<div class="hoja a4 doc" data-d="jurado">
+  <div class="doc-cab"><div><div class="esc">Concurso Abracadabra</div><h1>Hoja del <span>jurado</span></h1></div><img src="../img/logo-nervion.png" alt="Salesianas Nervión"></div>
+  <p>Etapa / categoría: ____________________________ &nbsp; Miembro del jurado: ____________________________</p>
+  <p>Puntúa de 1 a 5 cada criterio.</p>
+  <table class="jurado"><tr><th style="width:9%">Nº</th><th>Título y clase</th><th style="width:13%">Estilo Don Bosco</th><th style="width:13%">Creatividad</th><th style="width:13%">Trabajo en equipo</th><th style="width:9%">Total</th></tr>
+  </table>
+  <div class="doc-pie"><b>Escuela de Magia de Don Bosco</b><span>Recuento: Administrativo (CCFF) · Entrega a Pastoral antes del jueves 28</span></div>
+</div>
+
+<div class="hoja a4 doc" data-d="tutoria">
+  <div class="doc-cab"><div><div class="esc">Para el profesorado de ESO, Bachillerato y CCFF</div><h1>Tutoría del <span>viernes 15</span></h1></div><img src="../img/logo-nervion.png" alt="Salesianas Nervión"></div>
+  <p><b>Objetivo:</b> en una hora, cada grupo prepara algo para regalar a su clase madrina de Infantil o Primaria el <b>viernes 22</b>. Lo que hagan puede presentarse también al concurso «Abracadabra».</p>
+  <h2>La hora, paso a paso</h2>
+  <ol><li><span class="tiempo">5 min</span>Contamos el reto: Don Bosco aprendió trucos de los saltimbanquis para alegrar a los chicos y llevarlos a Dios. Ahora los maestros de magos sois vosotros.</li>
+    <li><span class="tiempo">5 min</span>Hacemos grupos de 4 o 5 y cada grupo elige categoría (abajo).</li>
+    <li><span class="tiempo">40 min</span>Creamos. El profesor pasa por los grupos y se asegura de que lo que preparan es adecuado para la edad de los pequeños.</li>
+    <li><span class="tiempo">10 min</span>Cada grupo cuenta en un minuto qué va a hacer el día 22 y qué le falta. Se puede terminar durante la semana del 18.</li></ol>
+  <h2>Categorías e ideas</h2>
+  <table><tr><th>Categoría</th><th>Ideas</th><th>Herramientas gratuitas</th></tr>
+    <tr><td><b>Canción</b></td><td>Letra sobre Don Bosco o «la alegría tiene truco» con un estribillo fácil y gestos para los pequeños</td><td>Gemini o ChatGPT para la letra, Suno para la música, desde la cuenta del profesor</td></tr>
+    <tr><td><b>Dibujo o cartel</b></td><td>Don Bosco mago, Juanito en la cuerda, un episodio de su vida en viñetas</td><td>Papel y rotuladores, o Canva para Educación</td></tr>
+    <tr><td><b>Magia, malabares o marionetas</b></td><td>Un número de 3 minutos y un truco sencillo para enseñarles</td><td>Las fichas de trucos de esta web</td></tr>
+    <tr><td><b>Libre</b></td><td>Vídeo corto, cuento, juego, manualidad para regalar</td><td>Canva o CapCut para el vídeo, sin caras ni voces de alumnos</td></tr></table>
+  <div class="destacado"><b>Cuidado con la IA.</b> Muchas herramientas exigen 14 años o más, o permiso de las familias. Úsalas desde la cuenta del profesor o en grupo, y no subas fotos ni voces de alumnos.</div>
+  <h2>El viernes 22</h2>
+  <p>Bachillerato y CCFF bajan a Infantil; 1º-2º ESO a 1º-3º de Primaria; 3º-4º ESO a 4º-6º. Llevan lo preparado, ponen el 2º sello en los carnets y reciben su diploma de maestro de magos.</p>
+  <div class="doc-pie"><b>Escuela de Magia de Don Bosco · La alegría tiene truco</b><span>Salesianas Nervión · Pastoral</span></div>
+</div>
+
+</div>
+<script>
+const et=`<div class="etiqueta"><h3>Concurso <span>Abracadabra</span></h3><div class="sub">Escuela de Magia de Don Bosco</div>
+  <div class="l">Título:</div><div class="l">Clase:</div><div class="l">Autores:</div>
+  <div class="cats"><span>Lámina o manualidad</span><span>Dibujo</span><span>Canción</span><span>Cartel</span><span>Magia</span><span>Libre</span></div>
+  <div class="l" style="height:5.5mm;font-size:7.5pt">IA usada (si hay):</div>
+  <img src="../img/logo-nervion.png" alt="Salesianas Nervión"></div>`;
+document.querySelector('.etiquetas').innerHTML=et.repeat(8);
+document.querySelector('.jurado').insertAdjacentHTML('beforeend',Array.from({length:16},(_,i)=>`<tr><td>${i+1}</td><td></td><td></td><td></td><td></td><td></td></tr>`).join(''));
+function ver(d){document.querySelectorAll('.hoja').forEach(h=>h.classList.toggle('oculto',h.dataset.d!==d));
+  document.querySelectorAll('#docs button').forEach(b=>b.classList.toggle('activo',b.dataset.d===d));history.replaceState(null,'','#'+d);}
+document.querySelectorAll('#docs button').forEach(b=>b.onclick=()=>ver(b.dataset.d));
+ver(['bases','etiquetas','jurado','tutoria'].includes(location.hash.slice(1))?location.hash.slice(1):'bases');
+</script>
+<script src="../js/pwa.js"></script>
+</body>
+</html>

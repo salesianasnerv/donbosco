@@ -46,7 +46,7 @@ td:first-child{font-weight:600;min-width:6.5em}
 .titulo-parte{font-family:Kalam,cursive;font-size:2.2rem;margin:.4em 0 0;color:var(--asfalto)}
 details.intro{padding:14px 28px}
 details.intro>summary{cursor:pointer;font-weight:800;font-size:1.05rem;color:var(--asfalto)}
-.etapas{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0}
+.etapas{position:relative;display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0}
 .etapas a{text-decoration:none;font-weight:700;padding:8px 16px;border-radius:12px 12px 0 0;background:#ece6da;color:var(--asfalto)}
 .etapas a.activa{background:#fff;box-shadow:0 -2px 6px rgba(0,0,0,.05);color:var(--rosa)}
 .etapas+.tarjeta{margin-top:0;border-top-left-radius:0}
@@ -62,3 +62,36 @@ details.dia[open]>summary::before{content:"▾"}
 details.dia .cuerpo{padding:0 20px 12px 38px;border-top:1px dashed #e6e0d4}
 .panel[hidden],.subpanel[hidden]{display:none}
 @media print{.barra,.portada,.indice,.etapas,footer,details.intro{display:none}details.dia{break-inside:avoid}}
+/* Recursos */
+.recursos{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;margin:16px 0 8px}
+.recurso{--c:var(--azul);display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--texto);background:var(--fondo);
+  border-radius:14px;padding:16px 18px;border-left:7px solid var(--c);transition:transform .15s,box-shadow .15s}
+.recurso:hover{transform:translateY(-3px) rotate(-.4deg);box-shadow:0 8px 20px rgba(0,0,0,.1)}
+.recurso.amarillo{--c:var(--amarillo)}.recurso.rosa{--c:var(--rosa)}.recurso.verde{--c:var(--verde)}
+.r-icono{font-size:2rem;line-height:1}
+.r-para{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;font-weight:600;color:#6b6258}
+.recurso strong{font-family:Kalam,cursive;font-size:1.35rem;line-height:1.15;color:var(--asfalto)}
+.r-desc{font-size:.92rem;line-height:1.45;flex:1}
+.r-boton{align-self:flex-start;background:var(--asfalto);color:var(--tiza);font-weight:600;font-size:.85rem;padding:6px 14px;border-radius:99px}
+/* Responsive */
+img{max-width:100%}
+@media (max-width:760px){
+  .barra{padding:8px 14px}.logo{height:36px}.borrador{font-size:.75rem}
+  .portada{padding:28px 18px;gap:20px;text-align:left}
+  .grados span{font-size:1rem;padding:6px 10px}
+  .indice{padding:8px 10px;scroll-snap-type:x proximity}
+  .indice a{scroll-snap-align:start;font-size:.85rem}
+  main{padding:12px 10px 30px}
+  .tarjeta{border-radius:12px;margin:16px 0}
+  h2{font-size:1.6rem}
+  .etapas{gap:6px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+  .etapas a{white-space:nowrap;padding:7px 12px;font-size:.88rem}
+  table{font-size:.86rem}
+  td,th{padding:6px 7px}
+}
+/* Aviso de instalación de la app */
+.instalar{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:20;display:flex;gap:10px;align-items:center;
+  background:var(--asfalto);color:var(--tiza);padding:10px 12px 10px 16px;border-radius:99px;box-shadow:0 8px 24px rgba(0,0,0,.3);font-size:.9rem;max-width:calc(100% - 24px)}
+.instalar button{border:0;border-radius:99px;padding:7px 14px;font-weight:600;cursor:pointer;background:var(--amarillo);color:var(--asfalto)}
+.instalar button.cerrar{background:transparent;color:var(--tiza);padding:4px 8px}
+@media print{.instalar,.recursos .r-boton{display:none}}

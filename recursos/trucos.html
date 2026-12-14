@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fichas de trucos · Escuela de Magia de Don Bosco</title>
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta name="theme-color" content="#2d2926">
+<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@700&family=Fira+Sans:ital,wght@0,400;0,600;0,800;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="recursos.css">
+<style>
+@page{size:A4 portrait;margin:0}
+.hoja.a4{display:grid;grid-template-rows:1fr 1fr}
+.ficha{--c:var(--azul);position:relative;padding:9mm 13mm 7mm 17mm;display:flex;flex-direction:column;border-bottom:.3mm dashed #c9c0b0;overflow:hidden}
+.ficha:last-child{border-bottom:0}
+.ficha::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8mm;background:var(--c)}
+.ficha.amarillo{--c:var(--amarillo)}.ficha.verde{--c:var(--verde)}.ficha.rosa{--c:var(--rosa)}
+.f-cab{display:flex;justify-content:space-between;align-items:flex-start;gap:6mm}
+.f-quien{font-size:8.5pt;text-transform:uppercase;letter-spacing:.08em;font-weight:600;color:#6b6258}
+.f-titulo{font-family:Kalam,cursive;font-size:24pt;line-height:1.05;margin:1mm 0 2mm;color:var(--asfalto)}
+.f-cab img{height:11mm}
+.f-num{position:absolute;left:0;top:7mm;width:8mm;text-align:center;font-family:Kalam,cursive;font-size:14pt;color:#fff}
+.f-material{font-size:10.5pt;background:#f6f1e7;border-radius:3mm;padding:2mm 3.5mm;margin-bottom:2mm}
+.f-cuerpo{display:grid;grid-template-columns:1fr 64mm;gap:6mm;flex:1;min-height:0}
+.f-pasos{margin:1mm 0 0;padding-left:6mm;font-size:11.5pt;line-height:1.42}
+.f-pasos li{margin:0 0 2mm;padding-left:1mm}
+.f-pasos li::marker{font-family:Kalam,cursive;font-weight:700;color:var(--asfalto)}
+.f-lateral{display:flex;flex-direction:column;gap:3mm}
+.f-caja{border-radius:3mm;padding:3mm 4mm;font-size:10pt;line-height:1.35}
+.f-caja b{display:block;font-family:Kalam,cursive;font-size:12pt;margin-bottom:.5mm}
+.f-secreto{background:var(--asfalto);color:var(--tiza)}
+.f-secreto b{color:var(--amarillo)}
+.f-mensaje{border:.5mm solid var(--c);background:#fff}
+.f-pie{display:flex;justify-content:space-between;font-size:7.5pt;color:#8a8175;margin-top:2mm}
+.f-pie .lema{font-family:Kalam,cursive;font-size:10pt;color:var(--asfalto)}
+</style>
+</head>
+<body>
+<div class="herramientas">
+  <a class="volver" href="../#recursos">← Volver</a>
+  <h1>Fichas de trucos</h1>
+  <div class="grupo" id="filtros">
+    <button data-f="todas" class="activo">Todas</button>
+    <button data-f="infantil">Infantil</button>
+    <button data-f="primaria">Primaria</button>
+    <button data-f="eso">ESO, Bach.</button>
+    <button data-f="ccff">CCFF</button>
+  </div>
+  <div class="grupo"><button class="imprimir" onclick="print()">Imprimir</button></div>
+</div>
+<div class="ayuda">
+  <b>Dos fichas por A4</b> (se pueden cortar en A5). Cada ficha trae el material, los pasos, el secreto y el mensaje para conectarlo con Don Bosco. Filtra por etapa e imprime solo esas. Los textos se cambian en <code>recursos/trucos.js</code>.
+</div>
+<div class="envoltorio" id="hojas"></div>
+<script src="trucos.js"></script>
+<script>
+const LOGO='../img/logo-nervion.png';
+function ficha(t,n){
+  return `<article class="ficha ${t.color}"><span class="f-num">${n}</span>
+    <div class="f-cab"><div><div class="f-quien">${t.quien}</div><h2 class="f-titulo">${t.titulo}</h2></div><img src="${LOGO}" alt="Salesianas Nervión"></div>
+    <div class="f-material"><b>Material:</b> ${t.material}</div>
+    <div class="f-cuerpo"><ol class="f-pasos">${t.pasos.map(p=>`<li>${p}</li>`).join('')}</ol>
+      <div class="f-lateral"><div class="f-caja f-secreto"><b>El secreto</b>${t.secreto}</div>
+      <div class="f-caja f-mensaje"><b>El mensaje</b>${t.mensaje}</div></div></div>
+    <div class="f-pie"><span class="lema">Escuela de Magia de Don Bosco · La alegría tiene truco</span><span>Aquí y ahora · Curso 26-27</span></div></article>`;
+}
+function pintar(f){
+  const lista=TRUCOS.filter(t=>f==='todas'||t.etapa.includes(f));
+  let html='';
+  for(let i=0;i<lista.length;i+=2) html+=`<div class="hoja a4">${ficha(lista[i],i+1)}${lista[i+1]?ficha(lista[i+1],i+2):''}</div>`;
+  document.getElementById('hojas').innerHTML=html;
+  document.querySelectorAll('#filtros button').forEach(b=>b.classList.toggle('activo',b.dataset.f===f));
+}
+document.querySelectorAll('#filtros button').forEach(b=>b.onclick=()=>pintar(b.dataset.f));
+pintar(new URLSearchParams(location.search).get('etapa')||'todas');
+</script>
+<script src="../js/pwa.js"></script>
+</body>
+</html>

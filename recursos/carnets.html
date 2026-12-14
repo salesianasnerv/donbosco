@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carnets de mago · Escuela de Magia de Don Bosco</title>
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta name="theme-color" content="#2d2926">
+<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@700&family=Fira+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="recursos.css">
+<style>
+@page{size:A4 portrait;margin:0}
+.hoja.a4{display:grid;grid-template-columns:repeat(2,85mm);grid-auto-rows:55mm;justify-content:center;align-content:center;gap:0}
+.carnet{position:relative;width:85mm;height:55mm;outline:.2mm dashed #b9b1a3;overflow:hidden;background:#fff;
+  display:grid;grid-template-columns:24mm 1fr;grid-template-rows:auto 1fr auto;column-gap:3mm;padding:3mm 3.5mm 2.6mm 3.5mm}
+.carnet::before{content:"";position:absolute;inset:0 auto 0 0;width:2.2mm;background:var(--c)}
+.carnet .cab{grid-column:1/3;display:flex;justify-content:space-between;align-items:flex-start;gap:2mm}
+.cab .escuela{font-size:5.6pt;letter-spacing:.06em;text-transform:uppercase;color:#6b6258;font-weight:600;line-height:1.2}
+.cab .titulo{font-family:Kalam,cursive;font-size:13pt;line-height:1;color:var(--asfalto);margin-top:.6mm}
+.cab .titulo b{color:var(--c2)}
+.cab img{height:8.5mm;width:auto}
+.foto{grid-row:2/4;margin-top:1.8mm;border:.5mm dashed var(--c2);border-radius:2.5mm;display:flex;align-items:flex-end;justify-content:center;
+  font-size:5.5pt;color:#8a8175;padding-bottom:1.2mm;text-align:center;background:radial-gradient(circle at 50% 38%,#faf6ee 0 40%,transparent 41%)}
+.datos{margin-top:1.6mm;font-size:6.6pt;color:#4a433c}
+.datos .linea{border-bottom:.25mm solid #a39a8c;height:4.6mm;margin-bottom:1mm;display:flex;align-items:flex-end;gap:1mm}
+.datos .linea span{white-space:nowrap}
+.sellos{display:flex;gap:2.2mm;margin-top:1.2mm}
+.sello{width:11mm;height:11mm;border-radius:50%;border:.35mm dashed var(--c2);display:flex;flex-direction:column;align-items:center;justify-content:center;
+  font-size:5pt;line-height:1.1;color:#8a8175;text-align:center}
+.sello b{font-family:Kalam,cursive;font-size:8pt;color:var(--c2)}
+.pie{grid-column:2;display:flex;justify-content:space-between;align-items:flex-end;font-size:5.6pt;color:#6b6258;margin-top:1mm}
+.pie .lema{font-family:Kalam,cursive;font-size:8.5pt;color:var(--c2)}
+.estrella{position:absolute;color:var(--c);font-size:9pt;line-height:1}
+/* Reverso */
+.reverso{display:flex;flex-direction:column;padding:3.5mm 5mm;background:var(--asfalto);color:var(--tiza);grid-template-columns:none}
+.reverso::before{display:none}
+.reverso h3{font-family:Kalam,cursive;font-size:12pt;margin:0 0 1mm;color:var(--c)}
+.reverso ol{margin:0;padding-left:4.5mm;font-size:7pt;line-height:1.35}
+.reverso li{margin:.4mm 0}
+.reverso li b{color:var(--c)}
+.reverso .firma{margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end;font-size:6pt;gap:3mm}
+.reverso .firma div{flex:1;border-top:.25mm solid #8d8478;padding-top:.6mm}
+.reverso .cita{font-size:6pt;opacity:.85;margin-top:1.2mm;font-style:italic}
+.aprendiz{--c:var(--amarillo);--c2:#c79a00}
+.mago{--c:var(--azul);--c2:#1d84b0}
+</style>
+</head>
+<body>
+<div class="herramientas">
+  <a class="volver" href="../#recursos">← Volver</a>
+  <h1>Carnets de la Escuela de Magia</h1>
+  <div class="grupo" id="tipos">
+    <button data-tipo="aprendiz" class="activo">Aprendiz de mago · Infantil</button>
+    <button data-tipo="mago">Mago · Primaria</button>
+  </div>
+  <div class="grupo">
+    <button class="imprimir" onclick="print()">Imprimir</button>
+  </div>
+</div>
+<div class="ayuda">
+  <b>Cómo imprimirlo.</b> Ocho carnets por A4, en cartulina si se puede. La primera hoja es el anverso y la segunda el reverso: imprime a doble cara, <b>volteando por el borde largo</b>, y recorta por la línea de puntos. En la ventana de impresión elige «Tamaño real» o «Escala 100 %» y activa «Gráficos de fondo». El niño se dibuja en el recuadro (no van fotos reales) y escribe su nombre de mago. Cada viernes se pone un sello (o una pegatina o un dibujo) en su círculo.
+</div>
+<div class="envoltorio" id="hojas"></div>
+<script>
+const TIPOS = {
+  aprendiz: {
+    titulo: 'Carnet de <b>aprendiz de mago</b>',
+    retos: ['Semana 1: decir algo <b>bonito</b> a un compañero.',
+            'Semana 2: <b>ayudar</b> en clase con mi magia: recoger, repartir, consolar.',
+            'Semana 3: hacer <b>reír</b> a alguien.'],
+    reverso: 'Mis retos de aprendiz'
+  },
+  mago: {
+    titulo: 'Carnet de <b>mago</b>',
+    retos: ['Semana 1: aprender un <b>truco</b> y contar su mensaje.',
+            'Semana 2: <b>ayudar</b> a alguien sin que me lo pida.',
+            'Semana 3: hacer <b>reír</b> y alegrar a quien está solo.'],
+    reverso: 'Mis retos de mago'
+  }
+};
+const LOGO = '../img/logo-nervion.png';
+function anverso(t){
+  return `<div class="carnet ${t}">
+    <div class="cab"><div><div class="escuela">Escuela de Magia de Don Bosco</div>
+      <div class="titulo">${TIPOS[t].titulo}</div></div><img src="${LOGO}" alt="Salesianas Nervión"></div>
+    <div class="foto">Me dibujo aquí</div>
+    <div class="datos"><div class="linea"><span>Me llamo Mago/a</span></div><div class="linea"><span>Clase</span></div>
+      <div class="sellos"><div class="sello"><b>1</b>sello</div><div class="sello"><b>2</b>sello</div><div class="sello"><b>3</b>sello</div></div></div>
+    <div class="pie"><span class="lema">La alegría tiene truco</span><span>Enero 2027</span></div>
+    <img src="../img/chistera.svg" alt="" style="position:absolute;right:3.5mm;bottom:9mm;width:9mm;opacity:.9;border-radius:2mm"></div>`;
+}
+function reverso(t){
+  return `<div class="carnet reverso ${t}"><h3>${TIPOS[t].reverso}</h3>
+    <ol>${TIPOS[t].retos.map(r=>`<li>${r}</li>`).join('')}</ol>
+    <div class="cita">«Basta que seáis jóvenes para que os ame» · Don Bosco<br>Aquí y ahora · «El Reino de Dios está en medio de nosotros» (Lc 17, 21)</div>
+    <div class="firma"><div>Firma de Don Bosco</div><div>Jueves 28 de enero de 2027</div></div></div>`;
+}
+function pintar(t){
+  const a = Array(8).fill(anverso(t)).join('');
+  const r = Array(8).fill(reverso(t)).join(''); // el reverso es igual en todos, así que no hace falta reordenar columnas
+  document.getElementById('hojas').innerHTML = `<div class="hoja a4">${a}</div><div class="hoja a4">${r}</div>`;
+  document.querySelectorAll('#tipos button').forEach(b=>b.classList.toggle('activo', b.dataset.tipo===t));
+}
+document.querySelectorAll('#tipos button').forEach(b=>b.onclick=()=>pintar(b.dataset.tipo));
+pintar(new URLSearchParams(location.search).get('tipo')==='mago'?'mago':'aprendiz');
+</script>
+<script src="../js/pwa.js"></script>
+</body>
+</html>

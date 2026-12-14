@@ -1,0 +1,17 @@
+{
+  "name": "Escuela de Magia de Don Bosco",
+  "short_name": "Escuela de Magia",
+  "description": "Campaña de Don Bosco 2027 · Salesianas Nervión · La alegría tiene truco",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#faf7f1",
+  "theme_color": "#2d2926",
+  "icons": [
+    {"src": "img/iconos/icono-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "img/iconos/icono-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "img/iconos/icono-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"},
+    {"src": "favicon.svg", "sizes": "any", "type": "image/svg+xml"}
+  ]
+}
