@@ -29,7 +29,7 @@
 .c-titulo{font-family:var(--f-display);font-weight:800;font-size:54mm;line-height:.95;margin:2mm 0 5mm}
 .c-mano{font-family:var(--f-hand);font-weight:700;font-size:30mm;line-height:1.05;color:var(--acento)}
 .c-pie{position:absolute;left:0;right:0;bottom:0;height:46mm;background:rgba(0,0,0,.22);display:flex;align-items:center;gap:14mm;padding:0 40mm 0 30mm}
-.c-pie .logo{height:30mm;background:#fff;border-radius:6mm;padding:3mm 6mm;margin-left:auto}
+.c-pie .logo{height:24mm;margin-left:auto}
 .c-pie .lema{font-family:var(--f-display);font-weight:700;font-size:13.5mm;letter-spacing:.04em}
 .c-pie .lema b{font-family:var(--f-hand);font-size:20mm;font-weight:700;color:var(--acento);margin-right:4mm;letter-spacing:0}
 .c-db{position:absolute;width:120mm;right:40mm;top:22mm;transform:rotate(6deg);filter:drop-shadow(0 3mm 0 rgba(0,0,0,.18))}
@@ -64,7 +64,7 @@
 </div>
 <div class="envoltorio" id="hojas"></div>
 <script>
-const LOGO='../img/logo-nervion.png';
+const LOGO='../img/logo-nervion-blanco.png';
 function estrella(x,y,r,c,o){const p=[];for(let i=0;i<10;i++){const a=Math.PI/5*i-Math.PI/2,rr=i%2?r*.45:r;p.push((x+rr*Math.cos(a)).toFixed(1)+','+(y+rr*Math.sin(a)).toFixed(1));}return `<polygon points="${p.join(' ')}" fill="${c}" opacity="${o}"/>`;}
 const EST=`<svg class="c-estrellas" viewBox="0 0 1000 400">${[[500,40,9,'#fff',.35],[960,120,12,'#fff',.3],[505,300,7,'#fff',.25],[985,280,8,'#fff',.25],[15,20,8,'#fff',.3],[12,360,10,'#fff',.25],[740,24,6,'#fff',.3],[880,330,6,'#fff',.2]].map(a=>estrella(...a)).join('')}</svg>`;
 const CARTELES=[
