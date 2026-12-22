@@ -110,7 +110,7 @@ Historias con algo más de detalle, una noticia, un vídeo a la semana y dinámi
 
 **Escuela de magia.** Hoy viene nuestra clase madrina de ESO. Segundo sello del carnet.
 
-# Semana 3 · Don Bosco, padre y fundador (sacerdote y fundador)
+# Semana 3 · Don Bosco, padre y maestro (sacerdote y fundador)
 
 ## Lunes 25 · Palabra de Dios · Para los niños y los jóvenes
 
