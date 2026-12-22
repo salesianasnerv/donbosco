@@ -12,6 +12,8 @@ Cuentos cortos, con lámina o con gestos, y una pregunta sencilla. Unos 5 minuto
 
 **Guiño a Don Bosco.** Os presento a un niño que se llamaba Juanito Bosco. A él también le habló Dios cuando era pequeño, en un sueño. Estas semanas vamos a conocer su historia. ¡Y vamos a ser aprendices de mago, como él!
 
+**Lo que vamos a hacer.** Estas tres semanas somos aprendices de mago. Cada día escuchamos un cuento de la vida de Juanito Bosco. Hoy recibimos el carnet de aprendiz, y ganaremos tres sellos: el viernes 15, si superamos el reto del lápiz bigote; el viernes 22, cuando vengan los mayores de Ciclos (y de Bachillerato en el recreo) a enseñarnos magia, canciones o cuentos; y el jueves 28, el día de nuestra graduación. Además, coloreamos una banderita de Don Bosco para salir con ella en el pasacalles del viernes 29.
+
 **Hablamos.** ¿Cómo nos habla Dios a nosotros? (Por los papás, las seños, los amigos…)
 
 **Rezamos.** Jesús, aquí estoy. Quiero escucharte.
@@ -76,6 +78,8 @@ Cuentos cortos, con lámina o con gestos, y una pregunta sencilla. Unos 5 minuto
 
 **Palabra mágica de la semana:** «¡Te ayudo!».
 
+**Banderita.** Esta semana coloreamos nuestra banderita de Don Bosco para el pasacalles.
+
 ## Martes 19 · Cuento ilustrado · Juan aprende y comparte
 
 **Cuento ilustrado:** «Juan aprende y comparte». En casa de Juan había poco dinero, pero se compartía: si alguien llamaba con hambre, mamá Margarita le daba sopa y pan. A Juan le encantaba aprender y leía bajo un árbol mientras cuidaba las vacas. Su hermano Antonio se enfadaba al verlo con libros, así que con doce años mamá Margarita le preparó ropa, dos libros y un pan, y lo acogió la familia Moglia, en cuya granja trabajaba y por la noche seguía leyendo.
@@ -127,6 +131,8 @@ Cuentos cortos, con lámina o con gestos, y una pregunta sencilla. Unos 5 minuto
 **Recuerdo de San Francisco de Sales.** Ayer, domingo, fue la fiesta de San Francisco de Sales, un santo muy amable y cariñoso. A Don Bosco le gustaba tanto que un día dijo a sus chicos: «Desde ahora nos llamaremos salesianos». Por eso nuestro colegio es salesiano.
 
 **Palabra mágica de la semana:** «¡Sonríe!».
+
+**Banderita.** Esta semana terminamos la banderita y la pegamos a su palo: ¡el viernes 29 salimos con ella en el pasacalles!
 
 ## Martes 26 · Cuento ilustrado · El oratorio de Don Bosco
 

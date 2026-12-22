@@ -10,6 +10,8 @@ Historias con algo más de detalle, una noticia, un vídeo a la semana y dinámi
 
 **Guiño a Don Bosco.** A Juanito Bosco, con nueve años, Dios le habló en un sueño que marcó toda su vida. Estas semanas recorremos su vida en tres etapas: niño, joven y sacerdote. Y vosotros sois los magos de su Escuela de magia.
 
+**Lo que vamos a hacer.** Estas tres semanas sois magos de la Escuela de Don Bosco. Hoy recibís el carnet de mago: os dibujáis en el recuadro y escribís vuestro nombre de mago. Tendrá tres sellos: el viernes 15, el viernes 22 (cuando vengan a clase los maestros de magos de 3º y 4º de ESO) y el jueves 28, el día de la graduación. Cada semana aprendéis un truco con mensaje. La semana que viene dibujáis el estandarte de la clase, el lunes 25 lo votamos y el viernes 29 sale en el pasacalles.
+
 **Para pensar.** Samuel necesitó a Elí para entender la llamada. ¿Quién me ayuda a mí a descubrir lo que Dios quiere?
 
 **Rezamos.** Señor, quiero escucharte. Ayúdame a descubrir lo que esperas de mí.
@@ -62,6 +64,8 @@ Historias con algo más de detalle, una noticia, un vídeo a la semana y dinámi
 
 **Reto de la semana.** Poner lo que se me da bien al servicio de alguien.
 
+**Estandarte.** Esta semana cada uno dibuja su propuesta de estandarte (en Plástica o en tutoría). El lunes 25 la clase elige uno.
+
 ## Martes 19 · Noticia · Trabajar y estudiar
 
 **Historia.** Con 12 años, Juan tuvo que irse de casa a trabajar como mozo en la granja de los Moglia. Trabajaba de sol a sol y, en los ratos libres, estudiaba. Después, don Calosso, el anciano capellán de Morialdo, le dio clases de latín. Cuando don Calosso murió, Juan siguió adelante: a los 16 años fue a estudiar a Chieri, pagándose los estudios con mil trabajos: sastre, herrero, camarero, ayudante de pastelero…
@@ -113,6 +117,8 @@ Historias con algo más de detalle, una noticia, un vídeo a la semana y dinámi
 **Recuerdo de San Francisco de Sales.** Ayer fue San Francisco de Sales, el obispo de la amabilidad. Don Bosco lo eligió como patrono, y en enero de 1854 dijo a sus primeros colaboradores: «Desde ahora nos llamaremos salesianos».
 
 **Reto de la semana.** Alegrar el día a alguien que lo necesite.
+
+**Estandarte.** Hoy votamos entre todos el dibujo que será el estandarte de la clase.
 
 ## Martes 26 · Historia · Bartolomé Garelli
 

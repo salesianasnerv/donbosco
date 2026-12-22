@@ -10,6 +10,8 @@ Textos breves de la vida de Don Bosco (muchos de sus Memorias del Oratorio), una
 
 **Guiño a Don Bosco.** A los nueve años, Juan Bosco tuvo un sueño que le acompañó toda la vida. Estas tres semanas recorremos su historia: niño, joven y sacerdote. Y vosotros sois los maestros de magos de su Escuela: los que enseñan a los pequeños.
 
+**Lo que vamos a hacer.** Estas tres semanas sois los maestros de magos. El viernes 15, en la tutoría, cada uno dibuja su estandarte y elegís qué vais a preparar para los pequeños: una canción, trucos, malabares, un vídeo, un cuento o un juego. El viernes 22 bajáis a Primaria (1º y 2º de ESO a 1º-3º; 3º y 4º de ESO a 4º-6º) y recibís el diploma de maestro de magos. El lunes 25 votamos el estandarte de la clase y el viernes 29 sale en el pasacalles.
+
 **Para pensar.** Vivimos rodeados de ruido (móvil, notificaciones, música). ¿Cuándo fue la última vez que hice silencio de verdad para escuchar?
 
 **Rezamos.** Habla, Señor, que te escucho. Que sepa distinguir tu voz entre tanto ruido.
@@ -49,6 +51,8 @@ Textos breves de la vida de Don Bosco (muchos de sus Memorias del Oratorio), una
 **Para pensar.** Juanito aprendió mirando a otros. El viernes que viene, los pequeños aprenderán mirándoos a vosotros.
 
 **Rezamos.** Señor, que lo que preparemos hoy haga felices a los pequeños.
+
+**Tutoría.** Hoy dibujamos el estandarte y empezamos a preparar lo que llevaremos a Primaria el viernes 22.
 
 # Semana 2 · Juan, el líder alegre (adolescencia y juventud)
 
@@ -96,6 +100,8 @@ Textos breves de la vida de Don Bosco (muchos de sus Memorias del Oratorio), una
 
 **Rezamos.** Beata Laura Vicuña, intercede por las familias que sufren violencia.
 
+**Maestros de magos.** Hoy bajamos a Primaria a enseñar lo que hemos preparado y recibimos el diploma de maestro de magos.
+
 # Semana 3 · Don Bosco, sacerdote y fundador
 
 ## Lunes 25 · Palabra de Dios · Los preferidos
@@ -109,6 +115,8 @@ Textos breves de la vida de Don Bosco (muchos de sus Memorias del Oratorio), una
 **Recuerdo de San Francisco de Sales.** Ayer, 24 de enero, fue San Francisco de Sales, el santo de la amabilidad: «Se cazan más moscas con una gota de miel que con un barril de vinagre». Don Bosco lo eligió como patrono y en 1854 dijo a sus primeros colaboradores: «Desde ahora nos llamaremos salesianos».
 
 **Reto de la semana.** Alegrar el día a alguien que lo necesite.
+
+**Estandarte.** Hoy votamos entre todos el dibujo que será el estandarte de la clase.
 
 ## Martes 26 · Historia · Todo empezó con uno
 

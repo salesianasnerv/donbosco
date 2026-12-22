@@ -10,6 +10,7 @@ const ARCHIVOS = [
   "./js/pestanas.js",
   "./js/pwa.js",
   "./recursos/carnets.html",
+  "./recursos/carteles-mago.html",
   "./recursos/carteles.html",
   "./recursos/diploma.html",
   "./recursos/estandarte.html",

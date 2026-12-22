@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carteles de Don Bosco mago · Escuela de Magia de Don Bosco</title>
+<link rel="icon" href="../favicon.ico?v=3" sizes="any">
+<link rel="icon" href="../favicon.svg?v=3" type="image/svg+xml">
+<link rel="icon" href="../img/iconos/favicon-32.png?v=3" sizes="32x32" type="image/png">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta name="theme-color" content="#22708c">
+<meta property="og:title" content="Carteles de Don Bosco mago · Escuela de Magia de Don Bosco">
+<meta property="og:description" content="La alegría tiene truco · Del 11 al 28 de enero de 2027">
+<meta property="og:image" content="https://donbosco-nervion.vercel.app/img/og.jpg?v=1">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fredoka:wght@500;600;700&family=Fira+Sans+Condensed:wght@600;700;800&family=Fira+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="recursos.css">
+<style>
+@page{size:A3 portrait;margin:0}
+.a3v{width:297mm;height:420mm}
+.cm{position:relative;overflow:hidden;background:var(--fondo-c,#fffdf7)}
+.cm .marco{position:absolute;inset:9mm;border:2.2mm solid var(--c,#3490b0);border-radius:12mm}
+.cm .db{position:absolute;left:50%;transform:translateX(-50%)}
+.cm .acc{position:absolute}
+.cm .tit-img{position:absolute;left:50%;transform:translateX(-50%);width:245mm}
+.cm .pie{position:absolute;left:22mm;right:22mm;bottom:20mm;display:flex;justify-content:space-between;align-items:flex-end;gap:10mm}
+.cm .pie .esc{font-family:Fredoka,sans-serif;font-weight:700;font-size:21pt;color:var(--ci,#22708c);line-height:1.1}
+.cm .pie .esc small{display:block;font-family:"Fira Sans",sans-serif;font-weight:600;font-size:12.5pt;color:#5c544b;letter-spacing:.04em;margin-top:1.5mm}
+.cm .pie img{height:17mm}
+.letras{font-family:Fredoka,sans-serif;font-weight:700;text-align:center;line-height:.98;-webkit-text-stroke:2.2mm #fff;paint-order:stroke fill;filter:drop-shadow(0 0 .5mm #b9b1a6)}
+.letras span:nth-child(4n+1){color:#1fa2b3}.letras span:nth-child(4n+2){color:#f0b400}.letras span:nth-child(4n+3){color:#7cb82f}.letras span:nth-child(4n){color:#ee6a1f}
+.cita{position:absolute;left:24mm;right:24mm;text-align:center;font-family:Fredoka,sans-serif;font-weight:600;color:var(--ci)}
+.cita small{display:block;font-family:Caveat,cursive;font-weight:700;font-size:30pt;color:#5c544b;margin-top:4mm}
+.confeti i{position:absolute;border-radius:50%;opacity:.55}
+.contorno{font-family:Fredoka,sans-serif;font-weight:700;text-align:center;line-height:1;color:#fff;-webkit-text-stroke:1.1mm #1d1d1d}
+.nombre-linea{position:absolute;left:30mm;right:30mm;bottom:28mm;border-bottom:.6mm solid #444;font:600 15pt "Fira Sans",sans-serif;color:#444;padding-bottom:2mm}
+</style>
+</head>
+<body>
+<div class="herramientas">
+  <a class="volver" href="../#decoracion">← Volver</a>
+  <h1>Carteles A3 de Don Bosco mago</h1>
+  <div class="grupo"><a class="boton pdf" id="pdf" href="../pdf/carteles-mago-todos.pdf" download>Descargar PDF</a><button class="imprimir" onclick="print()">Imprimir</button></div>
+  <div class="filtros" id="filtros" style="flex-basis:100%;display:flex;flex-wrap:wrap;gap:6px"></div>
+</div>
+<div class="ayuda">Carteles en <b>A3 vertical</b> con la estética del pórtico. Cada profesor elige el que quiera para su clase o su pasillo. Descarga el PDF e imprímelo a tamaño real (100 %) en A3; si solo hay A4, la impresora lo reduce sin cortar nada. El último es para colorear.</div>
+<div class="envoltorio" id="hojas"></div>
+<script>
+const DB='../img/donbosco-mago-cuerpo.png', LOGO='../img/logo-nervion.png', ACC=n=>`../img/accesorios/${n}.png`;
+const col=t=>t.split('').map(ch=>ch===' '?' ':`<span>${ch}</span>`).join('');
+const pie=(c='')=>`<div class="pie"><div class="esc">Escuela de Magia de Don Bosco<small>Del 11 al 28 de enero de 2027 · Aquí y ahora</small></div><img src="${LOGO}" alt="Salesianas Nervión"></div>`;
+function confeti(semilla){let s=semilla,h='';const r=()=>(s=(s*9301+49297)%233280)/233280;const C=['#1fa2b3','#f0b400','#7cb82f','#ee6a1f'];
+  for(let i=0;i<26;i++){const d=3+r()*5;h+=`<i style="left:${12+r()*265}mm;top:${12+r()*390}mm;width:${d}mm;height:${d}mm;background:${C[i%4]}"></i>`}return `<div class="confeti">${h}</div>`;}
+const CARTELES=[
+ {id:'lema',tit:'La alegría tiene truco',html:()=>`<div class="hoja a3v cm" style="--c:#3490b0;--ci:#22708c">${confeti(7)}<div class="marco"></div>
+   <img class="tit-img" style="top:24mm" src="../img/titulo-alegria-truco.png" alt="La alegría tiene truco">
+   <img class="db" style="top:98mm;height:238mm" src="${DB}" alt="Don Bosco mago">
+   <img class="acc" style="left:22mm;top:128mm;width:56mm;transform:rotate(-12deg)" src="${ACC('varita-destellos')}" alt="">
+   <img class="acc" style="right:20mm;top:150mm;width:58mm" src="${ACC('estrellas')}" alt="">
+   <img class="acc" style="left:24mm;top:262mm;width:52mm;transform:rotate(-8deg)" src="${ACC('cartas')}" alt="">
+   <img class="acc" style="right:24mm;top:268mm;width:50mm" src="${ACC('monedas')}" alt="">${pie()}</div>`},
+ {id:'escuela',tit:'Escuela de Magia',html:()=>`<div class="hoja a3v cm" style="--c:#7cb82f;--ci:#5d8a1c;--fondo-c:#f7f9ea"><div class="marco"></div>
+   <div class="letras" style="position:absolute;left:18mm;right:18mm;top:24mm;font-size:66pt">${col('Escuela')}<br>${col('de magia')}</div>
+   <div style="position:absolute;left:0;right:0;top:96mm;text-align:center;font:700 30pt Fredoka,sans-serif;color:#5c544b">de Don Bosco</div>
+   <img class="db" style="top:116mm;height:222mm" src="${DB}" alt="Don Bosco mago">
+   <img class="acc" style="left:20mm;top:140mm;width:62mm" src="${ACC('chistera-panuelos')}" alt="">
+   <img class="acc" style="right:22mm;top:136mm;width:52mm;transform:rotate(10deg)" src="${ACC('varita-destellos')}" alt="">
+   <div style="position:absolute;left:0;right:0;top:342mm;text-align:center;font:700 19pt Fredoka,sans-serif;color:#5c544b">Aprendices · Magos · Maestros de magos</div>
+   ${pie().replace('Escuela de Magia de Don Bosco','La alegría tiene truco')}</div>`},
+ {id:'servid',tit:'Servid al Señor con alegría',html:()=>`<div class="hoja a3v cm" style="--c:#f0b400;--ci:#a07800;--fondo-c:#fffaea">${confeti(23)}<div class="marco"></div>
+   <div class="cita" style="top:28mm;font-size:52pt;line-height:1.05">«Servid al Señor<br>con alegría»<small>Don Bosco</small></div>
+   <img class="db" style="top:122mm;height:214mm" src="${DB}" alt="Don Bosco mago">
+   <img class="acc" style="left:22mm;top:170mm;width:60mm" src="${ACC('panuelos')}" alt="">
+   <img class="acc" style="right:20mm;top:180mm;width:60mm" src="${ACC('estrellas')}" alt="">${pie()}</div>`},
+ {id:'aqui',tit:'Aquí y ahora',html:()=>`<div class="hoja a3v cm" style="--c:#ee6a1f;--ci:#c4531a;--fondo-c:#fff5ee"><div class="marco"></div>
+   <div class="letras" style="position:absolute;left:18mm;right:18mm;top:26mm;font-size:76pt">${col('Aquí')}<br>${col('y ahora')}</div>
+   <div class="cita" style="top:118mm;font-size:22pt;line-height:1.25">«El Reino de Dios está en medio de nosotros»<small style="font-size:24pt">Lc 17, 21</small></div>
+   <img class="db" style="top:160mm;height:180mm" src="${DB}" alt="Don Bosco mago">
+   <img class="acc" style="left:24mm;top:220mm;width:58mm" src="${ACC('chistera')}" alt="">
+   <img class="acc" style="right:22mm;top:214mm;width:58mm" src="${ACC('cartas')}" alt="">${pie()}</div>`},
+ {id:'magos',tit:'Aquí hay magos',html:()=>`<div class="hoja a3v cm" style="--c:#1fa2b3;--ci:#1b7f8c;--fondo-c:#eef8f9">${confeti(41)}<div class="marco"></div>
+   <div style="position:absolute;left:0;right:0;top:30mm;text-align:center;font:700 24pt Fredoka,sans-serif;color:#5c544b">En esta clase</div>
+   <div class="letras" style="position:absolute;left:18mm;right:18mm;top:44mm;font-size:70pt">${col('hay magos')}</div>
+   <div style="position:absolute;left:0;right:0;top:82mm;text-align:center;font:600 20pt 'Fira Sans',sans-serif;color:#5c544b">que hacen trucos… ¡de alegría!</div>
+   <img class="db" style="top:106mm;height:232mm" src="${DB}" alt="Don Bosco mago">
+   <img class="acc" style="left:20mm;top:250mm;width:60mm" src="${ACC('chistera-panuelos')}" alt="">
+   <img class="acc" style="right:20mm;top:250mm;width:58mm" src="${ACC('monedas')}" alt="">${pie()}</div>`},
+ {id:'colorear',tit:'Para colorear',html:()=>`<div class="hoja a3v cm" style="--c:#444;--ci:#333;--fondo-c:#fff"><div class="marco" style="border-width:1.2mm"></div>
+   <div class="contorno" style="position:absolute;left:16mm;right:16mm;top:26mm;font-size:72pt">La alegría<br>tiene truco</div>
+   <img class="db" style="top:126mm;height:240mm" src="../img/donbosco-colorear-cuerpo.png" alt="Don Bosco mago para colorear">
+   <div class="nombre-linea">Lo ha coloreado:</div></div>`},
+];
+function pintar(id){const L=id?CARTELES.filter(c=>c.id===id):CARTELES;document.getElementById('hojas').innerHTML=L.map(c=>c.html()).join('');
+  document.getElementById('pdf').href='../pdf/carteles-mago-'+(id||'todos')+'.pdf';
+  document.querySelectorAll('#filtros button').forEach(b=>b.classList.toggle('activo',(b.dataset.id||'')===(id||'')));}
+document.getElementById('filtros').innerHTML='<button data-id="">Todos</button>'+CARTELES.map((c,i)=>`<button data-id="${c.id}">${i+1}. ${c.tit}</button>`).join('');
+document.getElementById('filtros').onclick=e=>{if(e.target.dataset.id===undefined)return;const id=e.target.dataset.id;history.replaceState(null,'',id?'?id='+id:location.pathname);pintar(id);};
+pintar(new URLSearchParams(location.search).get('id')||'');
+</script>
+<script src="ajustar.js"></script>
+<script src="../js/pwa.js"></script>
+</body>
+</html>

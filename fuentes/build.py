@@ -139,12 +139,18 @@ RECURSOS = [
     ("rosa", "🖍️", "Láminas para colorear", "Infantil y Primaria",
      "Don Bosco mago y Juanito saltimbanqui, para colorear en clase.",
      "recursos/laminas.html", "Abrir láminas"),
+]
+
+DECO = [
     ("azul", "🪧", "Carteles de pasillo", "Espacios comunes",
      "Cuatro carteles de 100 × 40 cm: el lema y uno por semana con la vida de Don Bosco. PDF para imprenta y en hojas A3 para imprimir en el cole.",
      "recursos/carteles.html", "Abrir carteles"),
     ("verde", "🕰️", "Línea del tiempo de Don Bosco", "Recibidor",
      "De 1815 a hoy en hojas A4 que se unen en una sola línea. Se completa cada lunes con los hitos de la semana.",
      "recursos/linea-tiempo.html", "Abrir línea del tiempo"),
+    ("rosa", "🎩", "Carteles A3 de Don Bosco mago", "Clases y pasillos",
+     "Varios carteles A3 con la nueva estética para que cada profesor elija el suyo.",
+     "recursos/carteles-mago.html", "Abrir carteles"),
 ]
 
 def recursos():
@@ -153,15 +159,21 @@ def recursos():
         f'<span class="r-para">{html.escape(para)}</span><strong>{html.escape(t)}</strong>'
         f'<span class="r-desc">{html.escape(d)}</span><span class="r-boton">{html.escape(b)} →</span></a>'
         for c, i, t, para, d, u, b in RECURSOS)
+    deco = "".join(
+        f'<a class="recurso {c}" href="{u}"><span class="r-icono" aria-hidden="true">{i}</span>'
+        f'<span class="r-para">{html.escape(para)}</span><strong>{html.escape(t)}</strong>'
+        f'<span class="r-desc">{html.escape(d)}</span><span class="r-boton">{html.escape(b)} →</span></a>'
+        for c, i, t, para, d, u, b in DECO)
     profes = "".join(
         f'<a class="recurso {c}" href="{u}"><span class="r-icono" aria-hidden="true">{i}</span>'
         f'<span class="r-para">{html.escape(para)}</span><strong>{html.escape(t)}</strong>'
         f'<span class="r-desc">{html.escape(d)}</span><span class="r-boton">{html.escape(b)} →</span></a>'
         for c, i, t, para, d, u, b in PROFES)
     return (f'<section class="tarjeta mascota-recursos"><img src="img/donbosco-mago-400.png" alt="Don Bosco mago"><div>{md(leer("recursos.md"), enlaces=False)}</div></section>'
-            f'<h2 class="rec-titulo">Para el aula</h2><div class="recursos">{tarjetas}</div>'
-            f'<h2 class="rec-titulo" id="profesorado">Para el profesorado</h2><div class="recursos">{profes}</div>'
-            '<p class="rec-mas"><a href="recursos/profesorado.html">Todo el material para el profesorado →</a></p>')
+            f'<h2 class="rec-titulo" id="alumnado">Alumnado</h2><div class="recursos">{tarjetas}</div>'
+            f'<h2 class="rec-titulo" id="profesorado">Profesorado</h2><div class="recursos">{profes}</div>'
+            '<p class="rec-mas"><a href="recursos/profesorado.html">Todo el material para el profesorado →</a></p>'
+            f'<h2 class="rec-titulo" id="decoracion">Decoración</h2><div class="recursos">{deco}</div>')
 
 
 TIPOS = {"equipo": "Equipo de Pastoral", "bbdd": "Buenos días", "magia": "Escuela de magia",

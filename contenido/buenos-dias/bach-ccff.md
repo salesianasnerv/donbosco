@@ -10,6 +10,8 @@ Textos breves con más fondo, una pregunta personal y un momento de silencio. Un
 
 **Guiño a Don Bosco.** La vocación de Juan Bosco empezó en un sueño a los nueve años, pero tardó muchos años en entenderlo. Estas tres semanas recorremos su vida, y vosotros sois los maestros de magos: los que enseñan.
 
+**Lo que vamos a hacer.** Estas tres semanas sois los maestros de magos. El viernes 15, en la tutoría, dibujáis el estandarte; en Ciclos, cada clase prepara además lo que llevará a su clase madrina de Infantil, y en Bachillerato los voluntarios se organizan. El viernes 22 bajáis a Infantil (Bachillerato, en el recreo) y recibís el diploma de maestro de magos. El lunes 25 votamos el estandarte de la clase y el viernes 29 sale en el pasacalles.
+
 **Para pensar.** Estáis tomando decisiones sobre vuestro futuro. ¿Quién es mi «Elí», la persona que me ayuda a discernir?
 
 **Silencio.** Un minuto: ¿qué quiero hacer con mi vida?
@@ -49,6 +51,8 @@ Textos breves con más fondo, una pregunta personal y un momento de silencio. Un
 **Para pensar.** Los de 3, 4 y 5 años os van a mirar como Juanito miraba a los saltimbanquis. ¿Qué queréis que vean en vosotros?
 
 **Rezamos.** Señor, que sepamos hacer felices a los más pequeños.
+
+**Tutoría.** Hoy dibujamos el estandarte y preparamos lo que llevaremos a Infantil el viernes 22.
 
 # Semana 2 · Juan, joven y líder (adolescencia y juventud)
 
@@ -98,6 +102,8 @@ Textos breves con más fondo, una pregunta personal y un momento de silencio. Un
 
 **Rezamos.** Beata Laura Vicuña, intercede por las mujeres y las familias que sufren violencia.
 
+**Maestros de magos.** Hoy bajamos a Infantil (Bachillerato, en el recreo) y recibimos el diploma de maestro de magos.
+
 # Semana 3 · Don Bosco, sacerdote y fundador
 
 ## Lunes 25 · Palabra de Dios · Los últimos, primero
@@ -111,6 +117,8 @@ Textos breves con más fondo, una pregunta personal y un momento de silencio. Un
 **Recuerdo de San Francisco de Sales.** Ayer fue San Francisco de Sales, patrono de los periodistas y santo de la amabilidad. Don Bosco lo eligió como modelo y en enero de 1854 dijo a sus primeros jóvenes colaboradores: «Desde ahora nos llamaremos salesianos».
 
 **Reto de la semana.** Alegrar el día a alguien que lo necesite.
+
+**Estandarte.** Hoy votamos entre todos el dibujo que será el estandarte de la clase.
 
 ## Martes 26 · Historia · Un chico, un avemaría
 
