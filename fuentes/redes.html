@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<!-- Imágenes para redes sociales. Se generan con: node fuentes/generar_redes.js (salen en img/redes/). -->
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Fredoka:wght@600;700&family=Fira+Sans+Condensed:wght@700;800&family=Fira+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+body{width:1080px;background:#fff}
+.g{position:relative;width:1080px;overflow:hidden;background:var(--fondo,#fffdf7);font-family:"Fira Sans",sans-serif;color:#2b2622}
+.post{height:1350px}.story{height:1920px}
+.marco{position:absolute;inset:26px;border:10px solid var(--c);border-radius:46px}
+.conf i{position:absolute;border-radius:50%}
+.chip{display:inline-block;background:var(--c);color:#fff;font:700 40px Fredoka,sans-serif;padding:10px 34px;border-radius:99px}
+.eyebrow{font:700 30px "Fira Sans Condensed";letter-spacing:.16em;text-transform:uppercase;color:var(--ci)}
+h1{font:800 74px/1.02 "Fira Sans Condensed";color:#22302f;text-wrap:balance}
+h1 span{color:var(--ci)}
+.mano{font:700 54px/1.1 Caveat,cursive;color:var(--ci)}
+.foto{border-radius:34px;border:10px solid #fff;box-shadow:0 10px 30px rgba(0,0,0,.18);object-fit:cover}
+.esta{background:#fff;border-left:14px solid var(--c);border-radius:22px;padding:22px 30px;font:600 32px/1.3 "Fira Sans";box-shadow:0 6px 18px rgba(0,0,0,.08)}
+.esta b{display:block;font:800 26px "Fira Sans Condensed";letter-spacing:.12em;text-transform:uppercase;color:var(--ci);margin-bottom:6px}
+.pie{position:absolute;left:70px;right:70px;bottom:62px;display:flex;justify-content:space-between;align-items:flex-end}
+.pie .t{font:700 30px Fredoka;color:var(--ci);line-height:1.15}.pie .t small{display:block;font:600 22px "Fira Sans";color:#6b6258;letter-spacing:.04em}
+.pie img{height:78px}
+.abs{position:absolute}
+.centro{left:0;right:0;text-align:center}
+</style></head><body><div id="g"></div>
+<script>
+const Q=new URLSearchParams(location.search), id=Q.get('id')||'lanzamiento', f=Q.get('f')||'post';
+const H=f==='post'?1350:1920, S=f==='story';
+function conf(n,seed){let s=seed,h='';const r=()=>(s=(s*9301+49297)%233280)/233280;const C=['#1fa2b3','#f0b400','#7cb82f','#ee6a1f'];for(let i=0;i<n;i++){const d=12+r()*16;h+=`<i style="left:${40+r()*1000}px;top:${40+r()*(H-80)}px;width:${d}px;height:${d}px;background:${C[i%4]};opacity:.75"></i>`}return `<div class="conf">${h}</div>`;}
+const pie=(t='Escuela de Magia de Don Bosco')=>`<div class="pie"><div class="t">${t}<small>Salesianas Nervión · Aquí y ahora</small></div><img src="../img/logo-nervion.png"></div>`;
+const SEM={
+ semana1:{c:'#3490b0',ci:'#22708c',fondo:'#f2f9fc',chip:'1ª semana · 11-15 enero',eb:'Infancia',t:'Juanito, el pequeño <span>saltimbanqui</span>',m:'Aprendió trucos para alegrar a los demás y acercarlos a Dios',img:'../img/carteles/semana1.jpg',
+   esta:'Los pequeños reciben su carnet de mago y aprenden su primer truco. El viernes, ¡primer sello!'},
+ semana2:{c:'#9aa000',ci:'#6d7200',fondo:'#f8f9ea',chip:'2ª semana · 18-22 enero',eb:'Adolescencia y juventud',t:'Juan y la Sociedad <span>de la Alegría</span>',m:'Estar alegres, cumplir los deberes y ser buenos amigos',img:'../img/carteles/semana2.jpg',
+   esta:'Cada clase dibuja su estandarte. El viernes, los mayores bajan a enseñar magia a los pequeños.'},
+ semana3:{c:'#ee712a',ci:'#c4531a',fondo:'#fff5ee',chip:'3ª semana · 25-28 enero',eb:'Sacerdote y fundador',t:'Don Bosco, <span>padre y maestro</span>',m:'«Basta que seáis jóvenes para que os ame mucho»',img:'../img/carteles/semana3.jpg',
+   esta:'Votamos el estandarte de cada clase. El jueves, ¡graduación de magos! Y el viernes 29, fiesta y pasacalles.'}};
+let html='';
+if(SEM[id]){const d=SEM[id];
+ html=`<div class="g ${f}" style="--c:${d.c};--ci:${d.ci};--fondo:${d.fondo}">${conf(S?26:18,id.length*7)}<div class="marco"></div>
+ <div class="abs centro" style="top:${S?130:80}px"><span class="chip">${d.chip}</span></div>
+ <div class="abs centro" style="top:${S?230:170}px"><div class="eyebrow">${d.eb}</div><h1 style="margin-top:12px;padding:0 70px">${d.t}</h1></div>
+ <img class="abs foto" style="left:90px;top:${S?560:420}px;width:900px;height:${S?640:500}px" src="${d.img}">
+ <div class="abs centro mano" style="top:${S?1240:950}px;padding:0 90px">${d.m}</div>
+ <div class="abs esta" style="left:90px;right:90px;top:${S?1420:1075}px">${S?'<b>Esta semana en el cole</b>':''}${d.esta}</div>
+ ${S?`<img class="abs" style="right:60px;top:1500px;width:200px;transform:rotate(8deg)" src="../img/accesorios/varita-destellos.png">`:''}
+ ${pie()}</div>`;}
+else if(id==='lanzamiento'){
+ html=`<div class="g ${f}" style="--c:#3490b0;--ci:#22708c">${conf(S?30:22,5)}<div class="marco"></div>
+ <img class="abs" style="left:110px;width:860px;top:${S?130:80}px" src="../img/titulo-alegria-truco.png">
+ <div class="abs centro" style="top:${S?370:310}px"><h1 style="font-size:${S?76:66}px">Escuela de Magia <span>de Don Bosco</span></h1><div class="chip" style="margin-top:22px">Del 11 al 28 de enero</div></div>
+ <img class="abs" style="left:50%;transform:translateX(-50%);top:${S?640:500}px;height:${S?900:640}px" src="../img/donbosco-mago-cuerpo.png">
+ <img class="abs" style="left:70px;top:${S?820:600}px;width:220px;transform:rotate(-10deg)" src="../img/accesorios/chistera-panuelos.png">
+ <img class="abs" style="right:70px;top:${S?900:660}px;width:220px" src="../img/accesorios/estrellas.png">
+ ${S?`<div class="abs esta" style="left:90px;right:90px;top:1600px;text-align:center">Aprendices, magos y maestros de magos: ¡todo el colegio aprende con Don Bosco que la alegría tiene truco!</div>`:''}
+ ${pie('Salesianas Nervión')}</div>`;}
+else if(id==='fiesta'){
+ html=`<div class="g ${f}" style="--c:#f0b400;--ci:#a07800;--fondo:#fffaea">${conf(S?34:26,11)}<div class="marco"></div>
+ <div class="abs centro" style="top:${S?150:90}px"><div class="eyebrow">31 de enero · San Juan Bosco</div><h1 style="font-size:${S?110:96}px;margin-top:14px">¡Feliz fiesta<br><span>de Don Bosco!</span></h1></div>
+ <img class="abs" style="left:50%;transform:translateX(-50%);top:${S?560:420}px;height:${S?900:640}px" src="../img/donbosco-mago-cartas.png">
+ <div class="abs centro mano" style="top:${S?1520:1090}px;font-size:${S?72:62}px">«Estad siempre alegres»</div>
+ ${pie()}</div>`;}
+else if(id==='graduacion'){
+ html=`<div class="g ${f}" style="--c:#7cb82f;--ci:#5d8a1c;--fondo:#f5faec">${conf(S?30:22,17)}<div class="marco"></div>
+ <div class="abs centro" style="top:${S?150:90}px"><div class="eyebrow">Jueves 28 de enero</div><h1 style="font-size:${S?96:84}px;margin-top:14px">¡Ya somos <span>magos!</span></h1></div>
+ <img class="abs" style="left:50%;transform:translateX(-50%);top:${S?430:280}px;height:${S?1000:760}px" src="../img/donbosco-mago-ninos.png">
+ <div class="abs esta" style="left:90px;right:90px;top:${S?1480:1080}px;text-align:center">Aprendices y magos reciben su tercer sello. Gracias a los maestros de magos por enseñarnos sus trucos.</div>
+ ${pie()}</div>`;}
+document.getElementById('g').innerHTML=html;
+</script></body></html>

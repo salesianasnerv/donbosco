@@ -52,7 +52,7 @@ Textos breves con más fondo, una pregunta personal y un momento de silencio. Un
 
 **Rezamos.** Señor, que sepamos hacer felices a los más pequeños.
 
-**Tutoría.** Hoy dibujamos el estandarte y preparamos lo que llevaremos a Infantil el viernes 22.
+**Tutoría.** Hoy dibujamos el estandarte y preparamos lo que llevaremos a Infantil el viernes 22. Ideas en las [fichas para Bachillerato y CCFF](recursos/trucos.html?etapa=bach): la pimienta que huye del jabón, «la poción mágica», el globo que no explota y la flor de papel que se abre en el agua.
 
 # Semana 2 · Juan, joven y líder (adolescencia y juventud)
 

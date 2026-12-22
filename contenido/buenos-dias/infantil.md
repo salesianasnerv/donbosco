@@ -22,6 +22,8 @@ Cuentos cortos, con lámina o con gestos, y una pregunta sencilla. Unos 5 minuto
 
 **Nuestro carnet.** Cada niño recibe su carnet de aprendiz de mago, todavía sin sellos. Esta semana practicamos el primer reto para ser grandes magos, el lápiz bigote: el viernes veremos quién lo supera.
 
+**Truco de la semana.** El lápiz que se pega a la mano.
+
 ## Martes 12 · Cuento ilustrado · Mamá Margarita y el pequeño Juan
 
 **Cuento ilustrado:** «Mamá Margarita y el pequeño Juan». Juan nace en una casita de campo, con sus hermanos José y Antonio. Cuando tiene dos años muere su papá, Francisco. Mamá Margarita trabaja en casa y en el campo, confía en Dios y reza con sus hijos a la Virgen. Sus manos trabajan mucho y también acarician; sus brazos fuertes también abrazan. De ella Juan aprende a trabajar, a confiar en Dios y a ayudar a los demás.
@@ -80,6 +82,8 @@ Cuentos cortos, con lámina o con gestos, y una pregunta sencilla. Unos 5 minuto
 
 **Banderita.** Esta semana coloreamos nuestra banderita de Don Bosco para el pasacalles.
 
+**Truco de la semana.** El pañuelo que desaparece en el puño: lo hace la tutora y los niños soplan.
+
 ## Martes 19 · Cuento ilustrado · Juan aprende y comparte
 
 **Cuento ilustrado:** «Juan aprende y comparte». En casa de Juan había poco dinero, pero se compartía: si alguien llamaba con hambre, mamá Margarita le daba sopa y pan. A Juan le encantaba aprender y leía bajo un árbol mientras cuidaba las vacas. Su hermano Antonio se enfadaba al verlo con libros, así que con doce años mamá Margarita le preparó ropa, dos libros y un pan, y lo acogió la familia Moglia, en cuya granja trabajaba y por la noche seguía leyendo.
@@ -133,6 +137,8 @@ Cuentos cortos, con lámina o con gestos, y una pregunta sencilla. Unos 5 minuto
 **Palabra mágica de la semana:** «¡Sonríe!».
 
 **Banderita.** Esta semana terminamos la banderita y la pegamos a su palo: ¡el viernes 29 salimos con ella en el pasacalles!
+
+**Truco de la semana.** La moneda que pasa de mano: lo hace la tutora y el jueves cada uno enseña su truco en la graduación.
 
 ## Martes 26 · Cuento ilustrado · El oratorio de Don Bosco
 

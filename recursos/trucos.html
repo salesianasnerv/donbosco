@@ -50,14 +50,15 @@
   <div class="grupo" id="filtros">
     <button data-f="todas" class="activo">Todas</button>
     <button data-f="infantil">Infantil</button>
-    <button data-f="primaria">Primaria</button>
-    <button data-f="eso">ESO, Bach.</button>
-    <button data-f="ccff">CCFF</button>
+    <button data-f="p13">Primaria 1º-3º</button>
+    <button data-f="p46">Primaria 4º-6º</button>
+    <button data-f="eso">ESO</button>
+    <button data-f="bach">Bach. y CCFF</button>
   </div>
   <div class="grupo"><a class="boton pdf" id="pdf" href="../pdf/trucos-todas.pdf" download>Descargar PDF</a><button class="imprimir" onclick="print()">Imprimir</button></div>
 </div>
 <div class="ayuda">
-  <b>Dos fichas por A4</b> (se pueden cortar en A5). Para imprimir, mejor <b>descargar el PDF</b> y sacarlo a tamaño real. Cada ficha trae el material, los pasos, el secreto y el mensaje para conectarlo con Don Bosco. Filtra por etapa e imprime solo esas. Los textos se cambian en <code>recursos/trucos.js</code>.
+  <b>Dos fichas por A4</b> (se pueden cortar en A5), y cada hoja es de una sola etapa, con trucos adaptados a su edad. Para imprimir, mejor <b>descargar el PDF</b> y sacarlo a tamaño real. Cada ficha trae el material, los pasos, el secreto y el mensaje para conectarlo con Don Bosco. Filtra por etapa e imprime solo esas. Los textos se cambian en <code>recursos/trucos.js</code>.
 </div>
 <div class="envoltorio" id="hojas"></div>
 <script src="trucos.js"></script>
@@ -74,9 +75,12 @@ function ficha(t,n){
 }
 function pintar(f){
   const solo=new URLSearchParams(location.search).get('truco');
-  const lista=solo&&f==='uno'?TRUCOS.filter(t=>t.id===solo):TRUCOS.filter(t=>f==='todas'||t.etapa.includes(f));
-  let html='';
-  for(let i=0;i<lista.length;i+=2) html+=`<div class="hoja a4">${ficha(lista[i],i+1)}${lista[i+1]?ficha(lista[i+1],i+2):''}</div>`;
+  if(f==='primaria') f='p13'; if(f==='ccff') f='bach';
+  const lista=solo&&f==='uno'?TRUCOS.filter(t=>t.id===solo):TRUCOS.filter(t=>f==='todas'||t.etapa===f);
+  // Se pagina por etapa: una hoja nunca mezcla fichas de dos etapas.
+  const grupos=[]; lista.forEach(t=>{const g=grupos[grupos.length-1]; if(g&&g.e===t.etapa) g.l.push(t); else grupos.push({e:t.etapa,l:[t]});});
+  let html='', n=0;
+  for(const g of grupos) for(let i=0;i<g.l.length;i+=2){ html+=`<div class="hoja a4">${ficha(g.l[i],++n)}${g.l[i+1]?ficha(g.l[i+1],++n):''}</div>`; }
   document.getElementById('hojas').innerHTML=html;
   document.querySelectorAll('#filtros button').forEach(b=>b.classList.toggle('activo',b.dataset.f===f));
   document.getElementById('pdf').href='../pdf/trucos-'+(f==='uno'?'todas':f)+'.pdf';

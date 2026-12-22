@@ -215,3 +215,4 @@ table.t-semanas td:last-child a{display:inline-block;margin:1px 0}
 .block .prose a.recurso-link{color:var(--ci)}
 .rec-titulo{font-family:var(--f-display,"Fira Sans Condensed");font-weight:800;font-size:1.5rem;margin:28px 0 10px}
 .rec-mas{margin:12px 0 0;font-weight:600}
+.org li .oc-et{font-weight:800;letter-spacing:.03em;margin-right:2px}

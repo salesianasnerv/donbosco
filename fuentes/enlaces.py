@@ -25,7 +25,19 @@ REGLAS = [
     (r"(?:el )?lápiz que se pega a la mano", "recursos/trucos.html?truco=lapiz-pegado"),
     (r"(?:el )?pañuelo que desaparece(?: en el puño)?", "recursos/trucos.html?truco=panuelo"),
     (r"(?:la )?moneda que pasa(?: de mano)?", "recursos/trucos.html?truco=moneda"),
+    (r"(?:el )?lápiz bigote", "recursos/trucos.html?truco=lapiz-bigote"),
     (r"(?:la )?cuerda cortada(?: que se une)?", "recursos/trucos.html?truco=cuerda"),
+    (r"(?:los )?clips que se dan la mano", "recursos/trucos.html?truco=clips"),
+    (r"marionetas? de bolsa de papel", "recursos/trucos.html?truco=marioneta-bolsa"),
+    (r"(?:el )?nudo imposible", "recursos/trucos.html?truco=nudo"),
+    (r"(?:el )?agua que no se cae", "recursos/trucos.html?truco=vaso"),
+    (r"(?:la )?cascada(?: con tres pelotas)?|malabares con tres pelotas", "recursos/trucos.html?truco=cascada"),
+    (r"(?:la )?goma que salta(?: de dedos)?", "recursos/trucos.html?truco=goma"),
+    (r"(?:la )?carta que siempre sube", "recursos/trucos.html?truco=carta-ambiciosa"),
+    (r"teatro de marionetas(?: de calcetín)?", "recursos/trucos.html?truco=marioneta-eso"),
+    (r"(?:la )?pajita que obedece(?: al dedo)?", "recursos/trucos.html?truco=pajita"),
+    (r"(?:el )?globo que no explota", "recursos/trucos.html?truco=globo"),
+    (r"(?:la )?flor de papel(?: que se abre en el agua)?", "recursos/trucos.html?truco=flor"),
     (r"(?:el )?lápiz de goma", "recursos/trucos.html?truco=lapiz-goma"),
     (r"(?:la )?carta adivinada", "recursos/trucos.html?truco=carta"),
     (r"(?:la )?cinta de Möbius", "recursos/trucos.html?truco=mobius"),
@@ -66,8 +78,9 @@ def destino(m, etapa):
     d = REGLAS[i][1]
     infantil = etapa and etapa.startswith("infantil")
     d = d.replace("{carnet}", "recursos/carnets.html?tipo=" + ("aprendiz" if infantil else "mago"))
-    et = "infantil" if infantil else "primaria" if etapa and etapa.startswith("primaria") else \
-         "eso" if etapa == "eso" else "ccff" if etapa in ("ccff", "bach-ccff", "bachillerato") else "todas"
+    et = "infantil" if infantil else "p13" if etapa == "primaria-1-3" else "p46" if etapa == "primaria-4-6" else \
+         "p13" if etapa and etapa.startswith("primaria") else \
+         "eso" if etapa == "eso" else "bach" if etapa in ("ccff", "bach-ccff", "bachillerato") else "todas"
     return d.replace("{etapa_trucos}", et)
 
 def clave(url):

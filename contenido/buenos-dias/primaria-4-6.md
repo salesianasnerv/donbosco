@@ -18,6 +18,8 @@ Historias con algo más de detalle, una noticia, un vídeo a la semana y dinámi
 
 **Reto de la semana.** Fijarme en lo bueno de los demás y decírselo.
 
+**Trucos de la semana.** El nudo imposible y los malabares con pañuelos.
+
 ## Martes 12 · Historia · Lo que se aprende en casa
 
 **Historia.** Juan Bosco nació el 16 de agosto de 1815 en I Becchi, en el norte de Italia. Su padre, Francisco, murió cuando él no tenía dos años. Su madre, Margarita Occhiena, se quedó con tres hijos, la abuela y muy poco dinero; además, eran años de hambre. Margarita no sabía leer, pero sabía educar: trabajo, oración, sinceridad y un gran corazón con los pobres. Juan diría de mayor que todo lo que sabía de educar lo había aprendido de ella.
@@ -65,6 +67,8 @@ Historias con algo más de detalle, una noticia, un vídeo a la semana y dinámi
 **Reto de la semana.** Poner lo que se me da bien al servicio de alguien.
 
 **Estandarte.** Esta semana cada uno dibuja su propuesta de estandarte (en Plástica o en tutoría). El lunes 25 la clase elige uno.
+
+**Trucos de la semana.** La carta adivinada y la cinta de Möbius.
 
 ## Martes 19 · Noticia · Trabajar y estudiar
 
@@ -119,6 +123,8 @@ Historias con algo más de detalle, una noticia, un vídeo a la semana y dinámi
 **Reto de la semana.** Alegrar el día a alguien que lo necesite.
 
 **Estandarte.** Hoy votamos entre todos el dibujo que será el estandarte de la clase.
+
+**Truco de la semana.** El agua que no se cae. Y si la clase quiere, taller de marionetas de calcetín.
 
 ## Martes 26 · Historia · Bartolomé Garelli
 

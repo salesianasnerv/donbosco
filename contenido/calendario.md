@@ -1,20 +1,10 @@
 <!-- Calendario de organización (pestaña Hilo conductor).
-     Cada «# » es un día (número de enero) o el bloque previo (antes).
-     Cada línea: - tipo | texto. Tipos: equipo, bbdd, magia, estandarte, deco -->
-# antes · Antes de Navidad (todo listo: volvemos el lunes 11, primer día de la campaña)
-- equipo | Visto bueno del equipo de Pastoral y presentación al claustro
-- magia | Fichas de trucos y ficha de la tutoría del 15 al profesorado de ESO, Bachillerato y CCFF
-- estandarte | Plantilla del estandarte a todos los tutores
-- equipo | Hablar con la comisión de fiestas: estandartes en el pasacalles
-- magia | Bachillerato: abrir la lista de voluntarios
-- deco | Encargar o imprimir los carteles de pasillo y la línea del tiempo
-- magia | Imprimir carnets (Infantil y Primaria) y diplomas, y repartirlos a los tutores
-- equipo | Aviso a las familias: qué es la Escuela de magia (ilusionismo, nada esotérico)
-
+     Cada «# » es un día (número de enero). Cada línea: - tipo | texto.
+     Tipos: bbdd (Buenos días), magia (Escuela de magia), estandarte, deco (decoración), fiesta -->
 # 11
-- bbdd | Volvemos de Navidad. Empiezan los Buenos días: infancia (Palabra de Dios)
-- deco | A primera hora: cartel del lema en la entrada, cartel de la 1ª semana y cabecera e hitos 1815-1826 en el recibidor
-- magia | Entrega del carnet en blanco en Infantil y Primaria
+- bbdd | Infancia · Palabra de Dios y presentación de la campaña
+- magia | Carnet en blanco (Infantil y Primaria) y truco de la semana
+- deco | Cartel del lema, cartel de la 1ª semana y línea del tiempo
 
 # 12
 - bbdd | Infancia
@@ -26,13 +16,16 @@
 - bbdd | Infancia
 
 # 15
-- estandarte | Tutoría de ESO, Bachillerato y CCFF: dibujo del estandarte
-- magia | Opcional: preparar lo del día 22
-- magia | 1er sello en los carnets
+- bbdd | Infancia
+- magia | 1er sello (Infantil: el lápiz bigote)
+- estandarte | Tutoría de ESO, Bachillerato y CCFF: dibujo
+- magia | Mayores: preparan lo del día 22 (opcional)
 
 # 18
-- bbdd | Adolescencia y juventud (Palabra de Dios)
-- deco | Cartel de la 2ª semana e hitos 1831-1835
+- bbdd | Juventud · Palabra de Dios
+- magia | Truco de la semana
+- estandarte | Primaria dibuja esta semana; Infantil, banderitas
+- deco | Cartel de la 2ª semana
 
 # 19
 - bbdd | Juventud
@@ -42,26 +35,29 @@
 
 # 21
 - bbdd | Juventud
+- estandarte | 1º-3º dibujan en clase
 
 # 22
-- bbdd | Laura Vicuña (con vídeo)
-- magia | Los mayores bajan a su clase madrina (Bachillerato, en el recreo)
-- magia | 2º sello y diplomas de maestro de magos
+- bbdd | Laura Vicuña
+- magia | Los mayores bajan a su clase madrina: 2º sello y diplomas
 
 # 25
-- bbdd | Sacerdote y fundador (Palabra de Dios) y recuerdo de San Francisco de Sales
-- deco | Cartel de la 3ª semana e hitos 1841-1934
-- estandarte | Entrega de dibujos y votación en cada clase (Infantil: terminar las banderitas)
+- bbdd | Sacerdote y fundador · Palabra de Dios y San Francisco de Sales
+- magia | Truco de la semana
+- estandarte | Entrega y votación en cada clase
+- deco | Cartel de la 3ª semana
 
 # 26
-- estandarte | Ampliar a A3 e imprimir los estandartes
+- bbdd | Sacerdote y fundador
+- estandarte | El tutor lo amplía a A3
 
 # 27
-- estandarte | Último día para imprimir y plastificar
+- bbdd | Sacerdote y fundador
+- estandarte | Imprimir y plastificar
 
 # 28
-- bbdd | Último Buenos días: presentamos el estandarte de la clase
-- magia | Cierre en clase: 3er sello y carnets firmados
+- bbdd | Último Buenos días: presentamos el estandarte
+- magia | Graduación: 3er sello y carnet firmado
 
 # 29
-- fiesta | Fiesta de Don Bosco: Eucaristía y pasacalles con los estandartes (comisión de fiestas)
+- fiesta | Fiesta de Don Bosco: nuestra celebración y el pasacalles

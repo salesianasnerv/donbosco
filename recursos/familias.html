@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Familias · Escuela de Magia de Don Bosco</title>
+<link rel="icon" href="../favicon.ico?v=3" sizes="any">
+<link rel="icon" href="../favicon.svg?v=3" type="image/svg+xml">
+<link rel="icon" href="../img/iconos/favicon-32.png?v=3" sizes="32x32" type="image/png">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta name="theme-color" content="#22708c">
+<meta property="og:title" content="Familias · Escuela de Magia de Don Bosco">
+<meta property="og:description" content="La alegría tiene truco · Del 11 al 28 de enero de 2027">
+<meta property="og:image" content="https://donbosco-nervion.vercel.app/img/og.jpg?v=2">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fira+Sans+Condensed:wght@600;700;800&family=Fira+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="recursos.css">
+<style>
+@page{size:A4 portrait;margin:0}
+.doc{padding:14mm 16mm 12mm;display:flex;flex-direction:column;font-size:10.5pt;line-height:1.45}
+.doc-cab{display:flex;justify-content:space-between;align-items:center;border-bottom:1.2mm solid var(--amarillo);padding-bottom:3mm;margin-bottom:4mm}
+.doc-cab{gap:5mm}.doc-tit{flex:1}.doc-cab img{height:13mm}.doc-cab img.doc-db{width:24mm;height:24mm}
+.doc-cab .esc{font-size:8.5pt;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:#6b6258}
+.doc h1{font-family:var(--f-display);font-weight:800;font-size:30pt;line-height:1;margin:1mm 0 0}
+.doc h1 span{color:var(--rosa)}
+.doc h2{font-family:var(--f-display);font-weight:800;font-size:15pt;margin:4mm 0 1mm;color:var(--asfalto)}
+.doc p{margin:1mm 0 2mm}
+.doc table{border-collapse:collapse;width:100%;font-size:9.5pt;margin:1mm 0 2mm}
+.doc th{background:var(--asfalto);color:var(--tiza);text-align:left;padding:1.6mm 2.4mm}
+.doc td{border-bottom:.3mm solid #e0d8c9;padding:1.6mm 2.4mm;vertical-align:top}
+.doc ul,.doc ol{margin:1mm 0 2mm;padding-left:6mm}
+.doc li{margin:.6mm 0}
+.destacado{background:var(--tiza);border-left:2mm solid var(--rosa);border-radius:2mm;padding:2.5mm 4mm;margin:2mm 0}
+.doc-pie{margin-top:auto;display:flex;justify-content:space-between;font-size:8pt;color:#8a8175;border-top:.3mm solid #e0d8c9;padding-top:2mm}
+.doc-pie b{font-family:var(--f-display);font-weight:800;font-size:11pt;color:var(--asfalto)}
+.tiempo{display:inline-block;background:var(--azul);color:#fff;border-radius:99px;padding:0 2.5mm;font-weight:600;font-size:9pt;margin-right:1.5mm}
+.retos td{font-size:10pt}.retos .est{font-size:26pt;text-align:center;color:#f0b400;vertical-align:middle}
+.carta{font-size:9.8pt;line-height:1.4}.carta td{padding:1mm 2.4mm}.carta h2{margin-top:3mm}
+.firma{margin:0 0 3mm;font-size:11pt}
+</style>
+</head>
+<body>
+<div class="herramientas">
+  <a class="volver" href="../#recursos">← Volver</a>
+  <h1>Familias</h1>
+  <div class="grupo" id="docs">
+    <button data-d="infantil" class="activo">Carta · Infantil</button>
+    <button data-d="primaria">Carta · Primaria</button>
+    <button data-d="eso">Carta · ESO</button>
+    <button data-d="bach">Carta · Bach. y CCFF</button>
+    <button data-d="casa">Para casa · pequeños</button>
+    <button data-d="casa-mayores">Para casa · mayores</button>
+  </div>
+  <div class="grupo"><a class="boton pdf" id="pdf" href="../pdf/familias-infantil.pdf" download>Descargar PDF</a><a class="boton imprimir" id="imp" href="../pdf/familias-infantil.pdf" target="_blank" style="background:var(--rosa);color:#fff">Abrir PDF para imprimir</a></div>
+</div>
+<div class="ayuda">Una carta para las familias de cada etapa (se puede enviar por la plataforma o imprimir) y dos hojas para hacer en casa. Se imprimen en A4.</div>
+<div class="envoltorio">
+<div class="hoja a4 doc carta" data-d="infantil">
+  <div class="doc-cab"><img class="doc-db" src="../img/donbosco-mago-400.png" alt="Don Bosco mago"><div class="doc-tit"><div class="esc">Comunicación a las familias · Infantil</div><h1>Escuela <span>de Magia</span></h1></div><img src="../img/logo-nervion.png" alt="Salesianas Nervión"></div>
+  <p><b>Queridas familias:</b></p>
+  <p>Del <b>11 al 28 de enero</b> celebramos en el colegio la campaña de Don Bosco, con el lema <b>«La alegría tiene truco»</b>. Don Bosco, de niño, aprendió trucos de magia y malabares de los saltimbanquis de las ferias, y los usaba para reunir a sus amigos y llevarlos hacia el bien. Este año todo el colegio se convierte en una <b>Escuela de Magia</b>.</p>
+  <h2>Qué vamos a hacer en Infantil</h2>
+  <ul><li>Cada día escucharemos un <b>cuento ilustrado</b> de la vida de Juanito Bosco.</li>
+    <li>Cada niño será <b>aprendiz de mago</b>: recibe un carnet y gana tres sellos, uno por semana, con pequeños retos (el lápiz bigote, ayudar en clase, hacer reír a alguien).</li>
+    <li>El viernes 22 vendrán los alumnos mayores de Ciclos y Bachillerato a hacerles magia, canciones y cuentos.</li>
+    <li>Colorearán una <b>banderita</b> de Don Bosco para salir con ella en el pasacalles.</li></ul>
+  <h2>Cómo podéis ayudar en casa</h2>
+  <ul><li>Preguntadle qué cuento ha escuchado hoy y qué truco ha aprendido.</li>
+    <li>Practicad juntos el <b>lápiz bigote</b>: un lápiz sin punta entre la nariz y el labio, ¡cinco segundos sin manos!</li>
+    <li>Pedidle que os enseñe su truco: el jueves 28 lo hará en su graduación de aprendiz de mago.</li></ul>
+  <h2>Fechas para apuntar</h2>
+  <table><tr><th>Cuándo</th><th>Qué</th></tr>
+    <tr><td><b>Lunes 11</b></td><td>Reciben el carnet de aprendiz de mago</td></tr>
+    <tr><td><b>Viernes 15</b></td><td>1er sello: el lápiz bigote</td></tr>
+    <tr><td><b>Viernes 22</b></td><td>Visita de los mayores y 2º sello</td></tr>
+    <tr><td><b>Jueves 28</b></td><td>Graduación de aprendices de mago</td></tr>
+    <tr><td><b>Viernes 29</b></td><td>Fiesta de Don Bosco y pasacalles</td></tr>
+  </table>
+  <div class="destacado"><b>¿Magia? Sí, pero de la buena.</b> Hablamos de ilusionismo: juegos de manos, malabares y trucos sencillos, como los que aprendió Juanito Bosco de los saltimbanquis para alegrar a sus amigos y acercarlos a Dios. Nada esotérico.</div>
+  <p>Gracias por acompañar a vuestros hijos también en casa. Os esperamos el <b>viernes 29</b> en la fiesta de Don Bosco.</p>
+  <p style="text-align:right;margin-top:3mm">Equipo de Pastoral<br>Salesianas Nervión</p>
+  <div class="doc-pie"><b>Escuela de Magia de Don Bosco · La alegría tiene truco</b><span>Salesianas Nervión · Pastoral · Aquí y ahora</span></div>
+</div>
+<div class="hoja a4 doc carta" data-d="primaria">
+  <div class="doc-cab"><img class="doc-db" src="../img/donbosco-mago-400.png" alt="Don Bosco mago"><div class="doc-tit"><div class="esc">Comunicación a las familias · Primaria</div><h1>Escuela <span>de Magia</span></h1></div><img src="../img/logo-nervion.png" alt="Salesianas Nervión"></div>
+  <p><b>Queridas familias:</b></p>
+  <p>Del <b>11 al 28 de enero</b> celebramos en el colegio la campaña de Don Bosco, con el lema <b>«La alegría tiene truco»</b>. Don Bosco, de niño, aprendió trucos de magia y malabares de los saltimbanquis de las ferias, y los usaba para reunir a sus amigos y llevarlos hacia el bien. Este año todo el colegio se convierte en una <b>Escuela de Magia</b>.</p>
+  <h2>Qué vamos a hacer en Primaria</h2>
+  <ul><li>Cada mañana, en los <b>Buenos días</b>, conoceremos la vida de Don Bosco: su infancia, su juventud y su obra.</li>
+    <li>Cada alumno será <b>mago</b>: recibe un carnet y gana tres sellos aprendiendo un truco cada semana y explicando su mensaje.</li>
+    <li>El viernes 22 los alumnos de ESO vendrán a sus clases a enseñarles magia, malabares y canciones.</li>
+    <li>Cada uno dibujará una propuesta de <b>estandarte</b>; la clase elegirá uno que saldrá en el pasacalles del día 29.</li></ul>
+  <h2>Cómo podéis ayudar en casa</h2>
+  <ul><li>Pedidle que os haga el truco de la semana y que os cuente su mensaje.</li>
+    <li>Proponed juntos un «reto de magia» en familia: ayudar sin que nos lo pidan, hacer reír a alguien, perdonar.</li>
+    <li>Si tenéis cuerda, una baraja o tiras de papel, dejad que practique: ¡los magos ensayan mucho!</li></ul>
+  <h2>Fechas para apuntar</h2>
+  <table><tr><th>Cuándo</th><th>Qué</th></tr>
+    <tr><td><b>Lunes 11</b></td><td>Reciben el carnet de mago</td></tr>
+    <tr><td><b>Viernes 15</b></td><td>1er sello</td></tr>
+    <tr><td><b>Semana del 18</b></td><td>Dibujo del estandarte</td></tr>
+    <tr><td><b>Viernes 22</b></td><td>Visita de ESO y 2º sello</td></tr>
+    <tr><td><b>Lunes 25</b></td><td>Votación del estandarte de la clase</td></tr>
+    <tr><td><b>Jueves 28</b></td><td>Graduación de magos</td></tr>
+    <tr><td><b>Viernes 29</b></td><td>Fiesta de Don Bosco y pasacalles</td></tr>
+  </table>
+  <div class="destacado"><b>¿Magia? Sí, pero de la buena.</b> Hablamos de ilusionismo: juegos de manos, malabares y trucos sencillos, como los que aprendió Juanito Bosco de los saltimbanquis para alegrar a sus amigos y acercarlos a Dios. Nada esotérico.</div>
+  <p>Gracias por acompañar a vuestros hijos también en casa. Os esperamos el <b>viernes 29</b> en la fiesta de Don Bosco.</p>
+  <p style="text-align:right;margin-top:3mm">Equipo de Pastoral<br>Salesianas Nervión</p>
+  <div class="doc-pie"><b>Escuela de Magia de Don Bosco · La alegría tiene truco</b><span>Salesianas Nervión · Pastoral · Aquí y ahora</span></div>
+</div>
+<div class="hoja a4 doc carta" data-d="eso">
+  <div class="doc-cab"><img class="doc-db" src="../img/donbosco-mago-400.png" alt="Don Bosco mago"><div class="doc-tit"><div class="esc">Comunicación a las familias · ESO</div><h1>Escuela <span>de Magia</span></h1></div><img src="../img/logo-nervion.png" alt="Salesianas Nervión"></div>
+  <p><b>Queridas familias:</b></p>
+  <p>Del <b>11 al 28 de enero</b> celebramos en el colegio la campaña de Don Bosco, con el lema <b>«La alegría tiene truco»</b>. Don Bosco, de niño, aprendió trucos de magia y malabares de los saltimbanquis de las ferias, y los usaba para reunir a sus amigos y llevarlos hacia el bien. Este año todo el colegio se convierte en una <b>Escuela de Magia</b>.</p>
+  <h2>Qué vamos a hacer en ESO</h2>
+  <ul><li>En los <b>Buenos días</b> conoceremos a Don Bosco como educador: cómo atraía a los jóvenes con alegría para ayudarles a crecer.</li>
+    <li>Los alumnos serán <b>maestros de magos</b>: en la tutoría del viernes 15 preparan, si quieren, un número de magia, una canción, un vídeo o un cuento.</li>
+    <li>El viernes 22 bajarán a las clases de Primaria a enseñárselo a los pequeños y recibirán un diploma.</li>
+    <li>Cada uno dibuja una propuesta de <b>estandarte</b> para el pasacalles del día 29.</li></ul>
+  <h2>Cómo podéis ayudar en casa</h2>
+  <ul><li>Preguntadles qué están preparando para los pequeños y animadles a ensayar.</li>
+    <li>Hablad con ellos sobre sus talentos: ¿qué se les da bien y a quién pueden ayudar con ello?</li>
+    <li>Si usan herramientas de IA para una canción o un vídeo, que sea desde la cuenta del profesor y sin subir fotos ni voces.</li></ul>
+  <h2>Fechas para apuntar</h2>
+  <table><tr><th>Cuándo</th><th>Qué</th></tr>
+    <tr><td><b>Viernes 15</b></td><td>Tutoría: estandarte y preparación para los pequeños</td></tr>
+    <tr><td><b>Viernes 22</b></td><td>Bajan a Primaria; diploma de maestro de magos</td></tr>
+    <tr><td><b>Lunes 25</b></td><td>Votación del estandarte de la clase</td></tr>
+    <tr><td><b>Viernes 29</b></td><td>Fiesta de Don Bosco y pasacalles</td></tr>
+  </table>
+  <div class="destacado"><b>¿Magia? Sí, pero de la buena.</b> Hablamos de ilusionismo: juegos de manos, malabares y trucos sencillos, como los que aprendió Juanito Bosco de los saltimbanquis para alegrar a sus amigos y acercarlos a Dios. Nada esotérico.</div>
+  <p>Gracias por acompañar a vuestros hijos también en casa. Os esperamos el <b>viernes 29</b> en la fiesta de Don Bosco.</p>
+  <p style="text-align:right;margin-top:3mm">Equipo de Pastoral<br>Salesianas Nervión</p>
+  <div class="doc-pie"><b>Escuela de Magia de Don Bosco · La alegría tiene truco</b><span>Salesianas Nervión · Pastoral · Aquí y ahora</span></div>
+</div>
+<div class="hoja a4 doc carta" data-d="bach">
+  <div class="doc-cab"><img class="doc-db" src="../img/donbosco-mago-400.png" alt="Don Bosco mago"><div class="doc-tit"><div class="esc">Comunicación a las familias · Bachillerato y Ciclos</div><h1>Escuela <span>de Magia</span></h1></div><img src="../img/logo-nervion.png" alt="Salesianas Nervión"></div>
+  <p><b>Queridas familias:</b></p>
+  <p>Del <b>11 al 28 de enero</b> celebramos en el colegio la campaña de Don Bosco, con el lema <b>«La alegría tiene truco»</b>. Don Bosco, de niño, aprendió trucos de magia y malabares de los saltimbanquis de las ferias, y los usaba para reunir a sus amigos y llevarlos hacia el bien. Este año todo el colegio se convierte en una <b>Escuela de Magia</b>.</p>
+  <h2>Qué vamos a hacer en Bachillerato y Ciclos</h2>
+  <ul><li>En los <b>Buenos días</b> reflexionaremos sobre Don Bosco, la vocación, el trabajo y el servicio a los demás.</li>
+    <li>En Ciclos, cada clase prepara algo de su profesión para los niños de Infantil: «tu oficio también es magia».</li>
+    <li>En Bachillerato, los voluntarios bajarán a Infantil en el recreo del viernes 22.</li>
+    <li>Todos dibujan una propuesta de <b>estandarte</b> para el pasacalles del día 29.</li></ul>
+  <h2>Cómo podéis ayudar en casa</h2>
+  <ul><li>Preguntadles qué han preparado para los pequeños: lo que aprenden puede cambiarle el día a alguien.</li>
+    <li>Conversad sobre lo que estudian y para qué sirve a los demás.</li>
+    <li>Animadles a dedicar un rato de la semana a acompañar a alguien más pequeño o que lo necesite.</li></ul>
+  <h2>Fechas para apuntar</h2>
+  <table><tr><th>Cuándo</th><th>Qué</th></tr>
+    <tr><td><b>Viernes 15</b></td><td>Tutoría: estandarte y preparación para Infantil</td></tr>
+    <tr><td><b>Viernes 22</b></td><td>Bajan a Infantil (Bachillerato, en el recreo)</td></tr>
+    <tr><td><b>Lunes 25</b></td><td>Votación del estandarte de la clase</td></tr>
+    <tr><td><b>Viernes 29</b></td><td>Fiesta de Don Bosco y pasacalles</td></tr>
+  </table>
+  <div class="destacado"><b>¿Magia? Sí, pero de la buena.</b> Hablamos de ilusionismo: juegos de manos, malabares y trucos sencillos, como los que aprendió Juanito Bosco de los saltimbanquis para alegrar a sus amigos y acercarlos a Dios. Nada esotérico.</div>
+  <p>Gracias por acompañar a vuestros hijos también en casa. Os esperamos el <b>viernes 29</b> en la fiesta de Don Bosco.</p>
+  <p style="text-align:right;margin-top:3mm">Equipo de Pastoral<br>Salesianas Nervión</p>
+  <div class="doc-pie"><b>Escuela de Magia de Don Bosco · La alegría tiene truco</b><span>Salesianas Nervión · Pastoral · Aquí y ahora</span></div>
+</div>
+<div class="hoja a4 doc" data-d="casa">
+  <div class="doc-cab"><img class="doc-db" src="../img/donbosco-mago-400.png" alt="Don Bosco mago"><div class="doc-tit"><div class="esc">Para hacer en casa · Infantil y Primaria</div><h1>La magia <span>en familia</span></h1></div><img src="../img/logo-nervion.png" alt="Salesianas Nervión"></div>
+  <p>Tres semanas, tres retos para hacer juntos. Cuando lo consigáis, coloread la estrella. ¡La alegría tiene truco!</p>
+  <table class="retos"><tr><th style="width:24%">Semana</th><th>Reto en familia</th><th style="width:16%">¿Hecho?</th></tr>
+    <tr><td><b>1ª · 11-15 enero</b><br>Juanito, un niño como tú</td><td>Cenamos juntos sin pantallas y cada uno cuenta algo bueno que le ha pasado hoy. Como Mamá Margarita, que reunía a sus hijos alrededor de la mesa.</td><td class="est">☆</td></tr>
+    <tr><td><b>2ª · 18-22 enero</b><br>Juan, el chico alegre</td><td>Preparamos un «espectáculo» en casa: el niño hace su truco de la semana y la familia es el público. ¡Aplausos!</td><td class="est">☆</td></tr>
+    <tr><td><b>3ª · 25-28 enero</b><br>Don Bosco, amigo de los niños</td><td>Hacemos algo bueno por alguien sin que nos lo pida: un vecino, un abuelo, un amigo. Como Don Bosco con sus chicos.</td><td class="est">☆</td></tr></table>
+  <h2>Un truco para aprender juntos: los clips que se dan la mano</h2>
+  <ol><li>Dobla una tira de papel (20 × 5 cm) en forma de S.</li>
+    <li>Pon un clip uniendo la primera parte con la del medio, y otro uniendo la del medio con la última.</li>
+    <li>Tira fuerte de los extremos: los clips saltan… ¡y caen enganchados!</li></ol>
+  <p><i>El mensaje:</i> los buenos amigos se unen para ayudarse.</p>
+  <h2>Rezamos en familia</h2>
+  <div class="destacado">Don Bosco, amigo de los niños y de los jóvenes, enséñanos a vivir con alegría, a querernos en casa y a ayudar a los demás. María Auxiliadora, cuida de nuestra familia. Amén.</div>
+  <h2>Dibujamos nuestro truco favorito</h2>
+  <div style="flex:1;min-height:40mm;border:.5mm dashed #b6c3c8;border-radius:3mm;margin:1mm 0 3mm"></div>
+  <p class="firma">Nombre: ______________________________ Clase: __________</p>
+  <div class="doc-pie"><b>Escuela de Magia de Don Bosco · La alegría tiene truco</b><span>Salesianas Nervión · Pastoral · Aquí y ahora</span></div>
+</div>
+<div class="hoja a4 doc" data-d="casa-mayores">
+  <div class="doc-cab"><img class="doc-db" src="../img/donbosco-mago-400.png" alt="Don Bosco mago"><div class="doc-tit"><div class="esc">Para hablar en casa · ESO, Bachillerato y Ciclos</div><h1>Una conversación <span>con truco</span></h1></div><img src="../img/logo-nervion.png" alt="Salesianas Nervión"></div>
+  <p>Don Bosco decía que la educación es «cosa del corazón». Os proponemos tres preguntas, una por semana, para una conversación tranquila en familia, por ejemplo durante la cena.</p>
+  <table><tr><th style="width:24%">Semana</th><th>Pregunta para hablar</th></tr>
+    <tr><td><b>1ª · 11-15 enero</b></td><td>¿Quién te enseñó algo importante cuando eras pequeño? ¿Qué te enseñó?</td></tr>
+    <tr><td><b>2ª · 18-22 enero</b></td><td>¿Cuál es tu talento? ¿Para quién lo usas? Esta semana bajáis a enseñar a los pequeños: ¿qué les vais a llevar?</td></tr>
+    <tr><td><b>3ª · 25-28 enero</b></td><td>Don Bosco empezó su obra con un solo chico, Bartolomé Garelli. ¿Qué pequeño gesto podríamos hacer como familia por alguien que lo necesite?</td></tr></table>
+  <h2>Para ver juntos</h2>
+  <p>La película <b>«Don Bosco» (2004)</b>, de Lodovico Gasparini, cuenta su vida de forma amena y emocionante. Es una buena excusa para una tarde de cine en casa.</p>
+  <h2>Una frase para la nevera</h2>
+  <div class="destacado" style="font-size:16pt;text-align:center;font-family:var(--f-display);font-weight:800">«Estad siempre alegres»<br><small style="font-size:10pt;font-weight:600">San Juan Bosco</small></div>
+  <div class="doc-pie"><b>Escuela de Magia de Don Bosco · La alegría tiene truco</b><span>Salesianas Nervión · Pastoral · Aquí y ahora</span></div>
+</div>
+</div>
+<script>
+const DOCS=['infantil','primaria','eso','bach','casa','casa-mayores'];
+function ver(d){document.querySelectorAll('.envoltorio > .hoja').forEach(h=>h.classList.toggle('oculto',h.dataset.d!==d));
+  document.querySelectorAll('#docs button').forEach(b=>b.classList.toggle('activo',b.dataset.d===d));history.replaceState(null,'','#'+d);document.getElementById('pdf').href=document.getElementById('imp').href='../pdf/familias-'+d+'.pdf';}
+document.querySelectorAll('#docs button').forEach(b=>b.onclick=()=>ver(b.dataset.d));
+ver(DOCS.includes(location.hash.slice(1))?location.hash.slice(1):'infantil');
+</script>
+<script src="ajustar.js"></script>
+<script src="../js/pwa.js"></script>
+</body>
+</html>

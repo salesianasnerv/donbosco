@@ -52,7 +52,7 @@ Textos breves de la vida de Don Bosco (muchos de sus Memorias del Oratorio), una
 
 **Rezamos.** Señor, que lo que preparemos hoy haga felices a los pequeños.
 
-**Tutoría.** Hoy dibujamos el estandarte y empezamos a preparar lo que llevaremos a Primaria el viernes 22.
+**Tutoría.** Hoy dibujamos el estandarte y empezamos a preparar lo que llevaremos a Primaria el viernes 22. Para los trucos están las [fichas de ESO](recursos/trucos.html?etapa=eso): la goma que salta de dedos, la pajita que obedece, la carta que siempre sube, malabares con tres pelotas y teatro de marionetas.
 
 # Semana 2 · Juan, el líder alegre (adolescencia y juventud)
 

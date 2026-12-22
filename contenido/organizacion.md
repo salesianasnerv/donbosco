@@ -1,26 +1,34 @@
-Todo se imprime en el cole, sin herramientas de pago. Pulsa en cada material para abrirlo.
+Todo el material está en la pestaña [Recursos](#recursos), dividido en cinco partes. Todo se imprime en el cole, sin herramientas de pago. Pulsa en cada material para abrirlo.
 
-| Material | Para quién | Notas |
-| --- | --- | --- |
-| [Buenos días por etapa (Word y PDF)](#buenos-dias) | Tutores | 14 días lectivos: 5 + 5 + 4. Un documento por etapa, por semana y por día |
-| [Láminas de la vida de Don Bosco](recursos/laminas-vida.html) | Infantil y Primaria | 13 láminas a color en A3, una por episodio, para contar los Buenos días |
-| [Láminas para colorear](recursos/laminas.html) | Infantil y Primaria | Don Bosco mago, Juanito saltimbanqui y el aprendiz de mago |
-| [Carnet de aprendiz de mago](recursos/carnets.html?tipo=aprendiz) y [carnet de mago](recursos/carnets.html?tipo=mago) | Infantil y Primaria | Tamaño tarjeta, 8 por A4, con anverso y reverso |
-| [Diploma de maestro de magos](recursos/diploma.html) | ESO, Bachillerato y CCFF | A4 horizontal, en blanco o con nombres |
-| [Fichas de trucos, malabares y marionetas](recursos/trucos.html) | Todas las etapas | Paso a paso, con el secreto y el mensaje; incluye cómo hacer las pelotas de globo y arroz |
-| [Plantilla del estandarte](recursos/estandarte.html#plantilla), [banderitas de Infantil](recursos/estandarte.html#banderitas) y [guía para tutores](recursos/estandarte.html#guia) | Todos los tutores | Plantilla A4 para dibujar; el dibujo elegido se amplía a A3 |
-| [Ficha de la tutoría del viernes 15](recursos/estandarte.html#tutoria) | ESO, Bachillerato y CCFF | Dibujo del estandarte e ideas opcionales para el día 22 |
-| [Carteles de pasillo 100 × 40 cm](recursos/carteles.html) | Espacios comunes | El lema y uno por semana; PDF para imprenta y en hojas A3 |
-| [Línea del tiempo de Don Bosco](recursos/linea-tiempo.html) | Recibidor | Hojas A4 que se completan cada lunes |
-| Vídeos | Buenos días | En preparación |
+**1. Alumnado**
+
+- [Carnet de aprendiz de mago](recursos/carnets.html?tipo=aprendiz) (Infantil) y [carnet de mago](recursos/carnets.html?tipo=mago) (Primaria)
+- [Diploma de maestro de magos](recursos/diploma.html) (ESO, Bachillerato y CCFF)
+- [Fichas de trucos](recursos/trucos.html), por etapas y adaptadas a cada edad
+- [Plantilla del estandarte](recursos/estandarte.html#plantilla) y [banderitas de Infantil](recursos/estandarte.html#banderitas)
+- [Láminas de la vida de Don Bosco](recursos/laminas-vida.html), [cuentos ilustrados de Infantil](#buenos-dias/infantil) y [láminas para colorear](recursos/laminas.html)
+
+**2. Profesorado**
+
+- [Buenos días por etapa](#buenos-dias), en Word y PDF
+- [Película «Don Bosco» (2004) y su guía](recursos/profesorado.html)
+- [Ficha de la tutoría del viernes 15](recursos/estandarte.html#tutoria)
+- [Guía del estandarte para tutores](recursos/estandarte.html#guia) y [guía para Plástica](recursos/estandarte.html#plastica)
+
+**3. Decoración**
+
+- [Carteles de pasillo 100 × 40 cm](recursos/carteles.html)
+- [Línea del tiempo de Don Bosco](recursos/linea-tiempo.html) para el recibidor
+- [Carteles A3 de Don Bosco mago](recursos/carteles-mago.html)
+- [Accesorios de mago en A3](recursos/accesorios.html) para recortar (chistera, varita, pañuelos, cartas, monedas y estrellas)
+
+**4. Familias**
+
+- [Carta a las familias por etapa](recursos/familias.html#infantil)
+- Para casa: [la magia en familia](recursos/familias.html#casa) (Infantil y Primaria) y [una conversación con truco](recursos/familias.html#casa-mayores) (ESO, Bachillerato y CCFF)
+
+**5. Redes sociales**
+
+- [Publicaciones e historias para Instagram y Facebook](recursos/redes.html), con el texto propuesto
 
 <!-- corte -->
-
-- [ ] Visto bueno del equipo de Pastoral al planteamiento.
-- [ ] Si se pone la línea del tiempo en el recibidor o basta con los carteles.
-- [ ] Comprobar el lema del Aguinaldo 2027 del Rector Mayor por si conviene enlazarlo.
-- [ ] Confirmar con cada ciclo (Informática, Administrativo, Auxiliar de enfermería, Farmacia y parafarmacia) su aportación.
-- ✓ Bachillerato entero (1º y 2º) participa como voluntario: bajan a Infantil en el recreo del viernes 22.
-- ✓ Se quita el concurso: cada clase hace su estandarte para el pasacalles (entrega lunes 25).
-- [ ] Reparto definitivo de clases madrinas, hora de la visita del 22.
-- [ ] Hablar con la comisión de fiestas: estandartes en el pasacalles (cómo se llevan y quién los lleva).

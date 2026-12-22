@@ -1,7 +1,7 @@
 ## Las tres partes de la campaña
 
 
-La campaña tiene tres partes que van en paralelo del 11 al 28 de enero de 2027 y se cierran el jueves 28 en cada clase. La fiesta del viernes 29 (Eucaristía y pasacalles) la organiza la comisión de fiestas y no forma parte de la campaña.
+La campaña tiene tres partes que van en paralelo del 11 al 28 de enero de 2027 y se cierran el jueves 28 en cada clase. El viernes 29 es la fiesta de Don Bosco, con nuestra celebración y el pasacalles.
 
 1. [**Los Buenos días**](#buenos-dias), sobre la vida de Don Bosco: 1ª semana, infancia; 2ª semana, adolescencia y juventud; 3ª semana, sacerdote y fundador. Los lunes se mantiene la Palabra de Dios, siempre con un guiño a Don Bosco.
 2. [**La Escuela de magia**](#escuela): los pequeños consiguen su carnet de mago y los mayores aprenden trucos, malabares o marionetas para enseñárselos. Los mayores preparan algo en la tutoría del viernes 15 y el viernes 22 se lo presentan a Infantil y Primaria.

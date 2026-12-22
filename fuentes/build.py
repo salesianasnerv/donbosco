@@ -140,7 +140,7 @@ RECURSOS = [
      "Once cuentos ilustrados de la vida de Don Bosco, preparados por el profesorado de Infantil. Cada uno está enlazado en su día.",
      "#buenos-dias/infantil", "Ver en los Buenos días"),
     ("rosa", "🖍️", "Láminas para colorear", "Infantil y Primaria",
-     "Don Bosco mago y Juanito saltimbanqui, para colorear en clase.",
+     "Nueve láminas: Don Bosco mago, la cuerda floja, el sueño, Mamá Margarita, el Oratorio, Domingo Savio, Laura Vicuña…",
      "recursos/laminas.html", "Abrir láminas"),
 ]
 
@@ -154,7 +154,34 @@ DECO = [
     ("rosa", "🎩", "Carteles A3 de Don Bosco mago", "Clases y pasillos",
      "Varios carteles A3 con la nueva estética para que cada profesor elija el suyo.",
      "recursos/carteles-mago.html", "Abrir carteles"),
+    ("amarillo", "🪄", "Accesorios de mago en A3", "Pórtico, puertas y pasillos",
+     "Los accesorios del mural (chistera, varita, pañuelos, cartas, monedas y estrellas), uno por A3 para recortar y pegar.",
+     "recursos/accesorios.html", "Abrir accesorios"),
 ]
+
+FAMILIAS = [
+    ("azul", "✉️", "Carta a las familias", "Una por etapa",
+     "Qué vamos a hacer, las fechas para apuntar y cómo ayudar en casa. Para enviar por la plataforma o imprimir.",
+     "recursos/familias.html#infantil", "Abrir cartas"),
+    ("amarillo", "🏠", "La magia en familia", "Para casa · Infantil y Primaria",
+     "Un reto en familia por semana, un truco para aprender juntos y una oración.",
+     "recursos/familias.html#casa", "Abrir hoja"),
+    ("verde", "💬", "Una conversación con truco", "Para casa · ESO, Bachillerato y CCFF",
+     "Una pregunta por semana para hablar en familia y una película para ver juntos.",
+     "recursos/familias.html#casa-mayores", "Abrir hoja"),
+]
+REDES = [
+    ("rosa", "📱", "Publicaciones e historias", "Instagram y Facebook",
+     "Lanzamiento, una por semana, la graduación y la fiesta, en formato publicación e historia, con el texto propuesto.",
+     "recursos/redes.html", "Abrir imágenes"),
+]
+
+def tj(lista):
+    return "".join(
+        f'<a class="recurso {c}" href="{u}"><span class="r-icono" aria-hidden="true">{i}</span>'
+        f'<span class="r-para">{html.escape(para)}</span><strong>{html.escape(t)}</strong>'
+        f'<span class="r-desc">{html.escape(d)}</span><span class="r-boton">{html.escape(b)} →</span></a>'
+        for c, i, t, para, d, u, b in lista)
 
 def recursos():
     tarjetas = "".join(
@@ -175,12 +202,14 @@ def recursos():
     return (f'<section class="tarjeta mascota-recursos"><img src="img/donbosco-mago-400.png" alt="Don Bosco mago"><div>{md(leer("recursos.md"), enlaces=False)}</div></section>'
             f'<h2 class="rec-titulo" id="alumnado">Alumnado</h2><div class="recursos">{tarjetas}</div>'
             f'<h2 class="rec-titulo" id="profesorado">Profesorado</h2><div class="recursos">{profes}</div>'
-            '<p class="rec-mas"><a href="recursos/profesorado.html">Todo el material para el profesorado →</a></p>'
-            f'<h2 class="rec-titulo" id="decoracion">Decoración</h2><div class="recursos">{deco}</div>')
+            f'<h2 class="rec-titulo" id="decoracion">Decoración</h2><div class="recursos">{deco}</div>'
+            f'<h2 class="rec-titulo" id="familias">Familias</h2><div class="recursos">{tj(FAMILIAS)}</div>'
+            f'<h2 class="rec-titulo" id="redes">Redes sociales</h2><div class="recursos">{tj(REDES)}</div>')
 
 
-TIPOS = {"equipo": "Equipo de Pastoral", "bbdd": "Buenos días", "magia": "Escuela de magia",
-         "estandarte": "Estandarte", "deco": "Decoración", "fiesta": "Fiesta"}
+TIPOS = {"bbdd": ("BBDD", "Buenos días: cada mañana en clase"), "magia": ("Magia", "Escuela de magia: trucos, sellos, visitas"),
+         "estandarte": ("Estandarte", "Dibujo, votación y ampliación"), "deco": ("Deco", "Decoración del cole"),
+         "fiesta": ("Fiesta", "Fiesta de Don Bosco"), "equipo": ("Equipo", "Equipo de Pastoral")}
 
 def calendario():
     """Calendario de organización a partir de contenido/calendario.md."""
@@ -195,9 +224,9 @@ def calendario():
                 items.append((m.group(1), m.group(2)))
         dias[cab.split("·")[0].strip()] = (cab.split("·")[1].strip() if "·" in cab else "", items)
     def chips(items):
-        return "".join(f'<li class="oc-{t}">{html.escape(x)}</li>' for t, x in items)
+        return "".join(f'<li class="oc-{t}"><b class="oc-et">{TIPOS[t][0]}</b> {html.escape(x)}</li>' for t, x in items)
     out = '<h2>Calendario para organizarnos</h2><div class="org-leyenda">' + "".join(
-        f'<span class="oc-{k}">{v}</span>' for k, v in TIPOS.items() if k != "fiesta") + '</div>'
+        f'<span class="oc-{k}"><b>{v[0]}</b> = {v[1]}</span>' for k, v in TIPOS.items() if k in ("bbdd", "magia", "estandarte", "deco")) + '</div>'
     out += '<div class="org-previo">'
     for k in ("antes",):
         if k in dias:
@@ -228,8 +257,7 @@ for clave, nombre, carpeta, etapas in PESTANAS:
                     f'<div class="plegable-c">{cuerpo_html}</div></details>')
         cuerpo = "".join(plegable(sec.split("\n", 1)[0].strip(), md(sec.split("\n", 1)[1], enlaces=(i != 0)), i == 0) for i, sec in enumerate(secciones))
         cuerpo += plegable("Calendario para organizarnos", calendario().replace("<h2>Calendario para organizarnos</h2>", ""), extra=" org")
-        cuerpo += plegable("Materiales", md(org))
-        cuerpo += plegable("Decisiones pendientes", md(pend))
+        cuerpo += plegable("Materiales: índice de Recursos", md(org, enlaces=False))
     else:
         sub = "".join(f'<a href="#{clave}/{e}" data-sub="{e}">{html.escape(n)}</a>' for e, n in etapas)
         cont = ""

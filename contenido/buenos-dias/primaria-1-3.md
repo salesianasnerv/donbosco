@@ -18,6 +18,8 @@ Historias cortas, una dinámica o una canción y una pregunta para hablar. Unos 
 
 **Reto de la semana.** Decirle a alguien: «Dios nos llama cada día para estar a su lado».
 
+**Truco de la semana.** La cuerda cortada que se une: lo que parece roto se puede arreglar.
+
 ## Martes 12 · Cuento · Mamá Margarita
 
 **Historia.** Juan Bosco nació en 1815 en I Becchi, una aldea de Italia. Cuando tenía menos de dos años, su padre murió. Su madre, Margarita, sacó adelante a sus tres hijos trabajando en el campo. Era pobre, pero muy generosa: si un mendigo llamaba a la puerta, siempre le daba algo. Y enseñaba a sus hijos a rezar y a hacer el bien, porque «Dios te ve».
@@ -67,6 +69,8 @@ Historias cortas, una dinámica o una canción y una pregunta para hablar. Unos 
 **Rezamos.** Jesús, ayúdame a ser ejemplo con lo que digo y con lo que hago.
 
 **Reto de la semana.** Poner lo que se me da bien al servicio de alguien.
+
+**Truco de la semana.** El lápiz de goma: no todo es lo que parece.
 
 ## Martes 19 · Historia · Mozo de granja y estudiante
 
@@ -121,6 +125,8 @@ Historias cortas, una dinámica o una canción y una pregunta para hablar. Unos 
 **Reto de la semana.** Alegrar el día a alguien que lo necesite.
 
 **Estandarte.** Hoy votamos entre todos el dibujo que será el estandarte de la clase.
+
+**Truco de la semana.** Los clips que se dan la mano: los amigos se unen para ayudarse. El jueves enseñamos nuestros trucos en la graduación.
 
 ## Martes 26 · Cuento · ¿Sabes silbar?
 
