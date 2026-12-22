@@ -50,13 +50,9 @@ Cuentos cortos, con lámina o con gestos, y una pregunta sencilla. Unos 5 minuto
 
 **Reto.** Si hoy me equivoco, lo digo y pido perdón.
 
-## Viernes 15 · Buenos días completo · Juan, el pequeño saltimbanqui
+## Viernes 15 · Cuento ilustrado · Juan, el pequeño saltimbanqui
 
-**Buenos días completo:** «Juan, el pequeño saltimbanqui», para leer o proyectar.
-
-**Introducción.** Hoy descubrimos cómo Juan compartía sus juegos y su alegría, y hablaba de Jesús a sus amigos.
-
-**Cuento.** A Juan le encantaba ir a la feria a mirar a los saltimbanquis. En casa practicaba una y otra vez y, aunque los juegos no le salían, tenía paciencia. Un día preparó una función en un prado, entre dos perales. Antes de empezar invitó a sus amigos a rezar y cantar, y les contó una historia de Jesús que había oído en la iglesia. Después, malabares y trucos con pelotas. Les pedía decir la verdad, hablar bien de los demás y usar palabras amables. Al terminar, rezaban un Ave María.
+**Cuento ilustrado:** «Juan, el pequeño saltimbanqui». A Juan le encantaba mirar a los saltimbanquis en la feria. En casa practicaba una y otra vez y, aunque los juegos no le salían, tenía paciencia. Un día preparó una función en un prado, entre dos perales: antes de empezar invitó a sus amigos a rezar y cantar, y les contó una historia de Jesús. Después, malabares y trucos con pelotas. Les pedía decir la verdad, hablar bien de los demás y usar palabras amables. Al terminar, rezaban un Ave María.
 
 **Reflexión.** ¿Qué hacía Juan cuando un juego no le salía? ¿De quién hablaba Juan a sus amigos? ¿Qué podemos hacer para alegrar a los demás?
 
@@ -98,13 +94,13 @@ Cuentos cortos, con lámina o con gestos, y una pregunta sencilla. Unos 5 minuto
 
 **Rezamos.** Jesús, quiero aprender paso a paso, con esfuerzo y alegría.
 
-## Jueves 21 · Cuento · Un buen amigo
+## Jueves 21 · Cuento ilustrado · Un buen amigo: Luis Comollo
 
-**Cuento.** En Chieri, Juan tuvo un amigo muy especial: Luis. Luis era tranquilo y muy bueno. Un día unos chicos le pegaron y Luis, en vez de pegar, les perdonó. Juan aprendió mucho de él. Los buenos amigos nos ayudan a ser mejores.
+**Cuento ilustrado:** «Un buen amigo: Luis Comollo». Juan, fuerte y con mucha energía, y Luis, tímido y tranquilo, se hacen buenos amigos en el colegio. Cuando unos compañeros se burlan de Luis, Juan pierde la calma y se pelea por defenderlo. Luis le explica con cariño que Dios nos invita a querernos y a perdonarnos, y que su fuerza puede servir para hacer el bien. Juntos estudian y rezan, y Juan aprende que ser fuerte también es dominar el enfado.
 
-**Hacemos.** Cada uno dibuja en el aire la cara de un buen amigo.
+**Hablamos.** Si alguien hace daño a un amigo, ¿qué podemos hacer? (Decir «¡Basta! Eso hace daño», acompañarlo y avisar a un adulto).
 
-**Rezamos.** Jesús, gracias por mis amigos. Ayúdame a ser un buen amigo.
+**Rezamos.** Jesús, gracias por mis amigos. Ayúdame a ser valiente y cariñoso a la vez.
 
 ## Viernes 22 · Cuento ilustrado · Laura Vicuña, una amiga que ayuda
 

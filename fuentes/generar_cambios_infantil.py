@@ -33,13 +33,13 @@ FILAS = [
   ("Martes 12", "Cuento: Juanito y mamá Margarita", "«Mamá Margarita y el pequeño Juan»", "Coincidía. Su cuento sustituye al nuestro; se mantienen la pregunta, la oración y el reto del abrazo."),
   ("Miércoles 13", "Cuento con lámina: el sueño", "«El sueño que Juan nunca olvidó»", "Coincidía. Su versión (Jesús, María como maestra, cabritos) sustituye a la nuestra."),
   ("Jueves 14", "Canción con gestos: Juanito el saltimbanqui", "«Juan dice la verdad»", "Tema nuevo (la botella de aceite). Añadidas pregunta, oración y reto de decir la verdad. El saltimbanqui pasa al viernes, como lo tenía ella."),
-  ("Viernes 15", "Oración: bienvenida a la Escuela y entrega del carnet", "Buenos días completo «Juan, el pequeño saltimbanqui» + reto del lápiz bigote", "Se usa entero (cuento, reflexión, oración y reto). El primer sello se pone a quien supere el lápiz bigote. Su Ave María ya va en el «Para terminar» común."),
+  ("Viernes 15", "Oración: bienvenida a la Escuela y entrega del carnet", "«Juan, el pequeño saltimbanqui» + reto del lápiz bigote", "Su cuento ilustrado (sustituye al primer borrador de Buenos días que se coló). Se mantienen la reflexión, la oración y el reto del lápiz bigote: el primer sello se pone a quien lo supere."),
  ]),
  ("Semana 2 · 18-22 enero (adolescencia y juventud)", [
   ("Lunes 18", "Palabra de Dios «Aunque sea pequeño»", "Sin cuento suyo: se mantiene", "—"),
   ("Martes 19", "Cuento: Juan quiere aprender (don Calosso)", "«Juan aprende y comparte»", "Coincidía casi. Su cuento (compartir, su hermano Antonio, la granja Moglia) sustituye al nuestro; don Calosso pasa al miércoles con su cuento."),
   ("Miércoles 20", "Juego: el club de la alegría", "«Juan sigue su camino»", "Su cuento (Calosso, Chieri, «sé humilde y fuerte») y, al final, una frase sobre la Sociedad de la Alegría y nuestro juego de pasar la sonrisa."),
-  ("Jueves 21", "Cuento: Un buen amigo (Luis Comollo)", "Sin cuento suyo: se mantiene", "—"),
+  ("Jueves 21", "Cuento: Un buen amigo (Luis Comollo)", "«Un buen amigo: Luis Comollo»", "Su cuento sustituye al nuestro. Añadidas la pregunta (qué hacer si alguien hace daño a un amigo) y la oración."),
   ("Viernes 22", "Cuento breve: Laura Vicuña", "«Laura Vicuña, una amiga que ayuda»", "Coincidía. Su cuento sustituye al nuestro; se avisa de que ese día es breve porque bajan los mayores (segundo sello)."),
  ]),
  ("Semana 3 · 25-28 enero (sacerdote y fundador)", [
@@ -51,7 +51,7 @@ FILAS = [
 ]
 
 FALTA = [
- ("Cuentos para los días sin cuento suyo", "Lunes 11, 18 y 25 (Palabra de Dios) y jueves 21 (Luis Comollo, el buen amigo). Si tu compañera quiere, son los cuatro días que quedarían por ilustrar; mientras, se usan nuestros textos y las láminas de la web."),
+ ("Cuentos para los días sin cuento suyo", "Lunes 11, 18 y 25 (Palabra de Dios). Si tu compañera quiere, son los tres días que quedarían por ilustrar; mientras, se usan nuestros textos y las láminas de la web."),
  ("Retos 2 y 3 del carnet", "Su viernes 15 habla del «primer reto para ser grandes magos». Los sellos 2 y 3 siguen con nuestros retos (ayudar en clase con «su magia» y hacer reír a alguien). Si queréis que sean pruebas como el lápiz bigote, faltaría elegirlas."),
  ("Viernes 22", "Su cuento de Laura Vicuña es más largo de lo que pensábamos para ese día. Y queda pendiente meter tu vídeo de Laura Vicuña cuando lo tengas."),
  ("Canciones", "Al pasar el saltimbanqui al viernes, el jueves 14 ya no lleva canción con gestos. Queda una canción el miércoles 27, todavía sin elegir."),
@@ -68,7 +68,7 @@ for f in d.sections[0].footer.paragraphs:
 
 d.add_paragraph("Escuela de Magia de Don Bosco · La alegría tiene truco", style="Antetítulo")
 d.add_paragraph("Buenos días de Infantil: cuentos incorporados", style="Heading 1")
-p = d.add_paragraph("Se han incorporado los diez documentos de «Otros BBDD Infantil»: nueve cuentos ilustrados y el Buenos días completo del viernes 15. "
+p = d.add_paragraph("Se han incorporado los once cuentos ilustrados de «Otros BBDD Infantil». "
     "Cada cuento está enlazado en su día (en la web y en los Word y PDF de los Buenos días) y se puede abrir para leerlo o proyectarlo. "
     "Se mantienen el Inicio y el Para terminar comunes, la palabra mágica de cada semana y los tres sellos del carnet.")
 for r in p.runs: r.font.size = Pt(10)
