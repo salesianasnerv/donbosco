@@ -10,11 +10,11 @@ Historias cortas, una dinámica o una canción y una pregunta para hablar. Unos 
 
 **Guiño a Don Bosco.** Dios también llamó a un niño de nueve años, Juanito Bosco, a través de un sueño. Estas tres semanas conoceremos su vida: de niño, de joven y de sacerdote. Y nosotros seremos magos en su Escuela de magia.
 
-**Para hablar.** ¿Escuchamos cuando nos hablan? ¿Cómo nos puede hablar Dios hoy?
+**Silencio.** Hacemos unos segundos de silencio y me imagino la voz de Dios llamándome por mi nombre. Una voz cariñosa, dulce, que dice mi nombre. Siento su amor y las ganas que tiene de que le escuche. (…) Abrimos los ojos: ¿cómo me siento cuando me doy cuenta de todo lo que Dios me quiere?
 
 **Rezamos.** Habla, Señor, que te escucho. Ayúdame a estar atento a lo que me pides.
 
-**Reto de la semana.** Fijarme en lo bueno de los demás y decírselo.
+**Reto de la semana.** Decirle a alguien: «Dios nos llama cada día para estar a su lado».
 
 ## Martes 12 · Cuento · Mamá Margarita
 
@@ -28,7 +28,9 @@ Historias cortas, una dinámica o una canción y una pregunta para hablar. Unos 
 
 **Historia.** Con nueve años, Juanito soñó que estaba en un patio con muchos chicos que se peleaban y decían palabrotas. Se lanzó a pararlos a puñetazos, pero un hombre lleno de luz le dijo: «No con golpes, sino con mansedumbre y caridad deberás ganarte a estos amigos». Luego apareció una Señora, la Virgen, y los chicos se convirtieron en fieras que después se volvieron corderos mansos. Juanito no entendió el sueño, pero la Señora le dijo: «A su tiempo lo comprenderás todo».
 
-**Para hablar.** Cuando hay un problema en clase, ¿qué funciona mejor: gritar o hablar con calma?
+**Para hablar.** Cuando hay un problema en clase, ¿qué funciona mejor: gritar o hablar con calma? Si yo estoy enfadado, ¿me ayuda que me hablen gritando? ¿Cómo me relajo mejor?
+
+**Cantamos.** Cantamos juntos la canción «No con golpes, con amor».
 
 **Rezamos.** Jesús, enséñame a arreglar las cosas con cariño y no con golpes.
 
@@ -44,9 +46,9 @@ Historias cortas, una dinámica o una canción y una pregunta para hablar. Unos 
 
 **Recordamos.** Juanito aprendió mirando y practicando. Nosotros somos los magos de su Escuela.
 
-**Revisión del reto.** ¿Hemos dicho a alguien lo bueno que tiene? Cada uno dice algo bueno de su compañero de al lado.
+**Reto.** ¿Me esfuerzo cada día en ser mejor? No para presumir ni para que me digan cosas bonitas: para sentirme orgulloso u orgullosa de mí y, sobre todo, para hacer el bien a los demás. Juanito aprendía para los demás. ¿Qué cosa nueva puedo aprender yo para hacer más felices a los demás?
 
-**Rezamos.** Gracias, Señor, por mis compañeros y por lo bueno que tienen.
+**Rezamos.** Gracias, Señor, por mis compañeros y por lo bueno que tienen. Yo quiero ser bueno para los demás, como Juanito Bosco.
 
 **Escuela de magia.** Primer sello del carnet de mago.
 
@@ -54,7 +56,7 @@ Historias cortas, una dinámica o una canción y una pregunta para hablar. Unos 
 
 ## Lunes 18 · Palabra de Dios · Ser ejemplo
 
-**Palabra de Dios** (1 Tim 4, 12). San Pablo escribe a su amigo Timoteo, que era joven: «Que nadie te desprecie por tu juventud; sé, en cambio, un modelo para los fieles en la palabra, en la conducta, en el amor, en la fe».
+**Palabra de Dios** (1 Tim 4, 12). San Pablo escribe a su amigo Timoteo, que era joven: «Que nadie te desprecie por tu juventud; sé, en cambio, un modelo para los cristianos en la palabra, en la conducta, en el amor, en la fe».
 
 **Guiño a Don Bosco.** De mayor, Juan era el líder de sus amigos: todos le seguían porque era alegre, sabía hacer de todo y era buena persona. No hace falta ser mayor para ser ejemplo.
 
@@ -74,7 +76,7 @@ Historias cortas, una dinámica o una canción y una pregunta para hablar. Unos 
 
 ## Miércoles 20 · Dinámica · La Sociedad de la Alegría
 
-**Historia.** Cuando Juan estudiaba en la ciudad de Chieri, fundó con sus amigos la «Sociedad de la Alegría». Tenía dos normas: no hacer ni decir nada que no estuviera bien, y cumplir con las tareas del colegio y con la oración. ¡Y estar siempre alegres!
+**Historia.** Cuando Juan tenía 17 años, estudiaba en la ciudad de Chieri. Allí fundó con sus amigos la «Sociedad de la Alegría». La idea era reunir a los chicos de la zona en torno a la amistad, el estudio, la fe y el tiempo libre sano. Tenía pocas normas: no hacer ni decir nada que no estuviera bien, y cumplir con las tareas del colegio y con la oración. ¡Y estar siempre alegres!
 
 **Dinámica.** Por grupos, inventamos tres normas para que nuestra clase sea una «sociedad de la alegría». Las ponemos en común y elegimos las mejores.
 
@@ -84,7 +86,11 @@ Historias cortas, una dinámica o una canción y una pregunta para hablar. Unos 
 
 **Historia.** En Chieri, Juan conoció a Luis Comollo, un chico tranquilo y bueno. Un día unos compañeros pegaron a Luis y él no se defendió: les perdonó. Juan, que era muy fuerte, quería pelear por él, pero Luis le enseñó que el perdón es más fuerte que los puños. Fueron muy amigos y juntos entraron en el seminario para ser sacerdotes.
 
-**Cantamos.** Una canción sobre la amistad.
+**Reto.** ¿Ayudamos a alguien sin que nos lo pida? Tendremos que estar muy atentos para aprovechar la ocasión.
+
+**Estandarte.** Repartimos la plantilla del estandarte y cada uno hace su dibujo. La semana que viene la clase elegirá uno, que la representará.
+
+**Cantamos.** [«La amistad», de Laura Pausini](https://www.youtube.com/watch?v=On5AS23Tcog).
 
 **Rezamos.** Jesús, gracias por mis amigos. Que nos ayudemos a ser mejores.
 
@@ -96,7 +102,7 @@ Historias cortas, una dinámica o una canción y una pregunta para hablar. Unos 
 
 **Rezamos.** Beata Laura Vicuña, ayúdanos a querer y a rezar por nuestra familia.
 
-**Escuela de magia.** Hoy viene nuestra clase madrina de ESO. Segundo sello del carnet.
+**Escuela de magia.** Hoy vienen a nuestra clase los magos de ESO. Segundo sello del carnet.
 
 # Semana 3 · Don Bosco, padre y maestro (sacerdote y fundador)
 
@@ -104,9 +110,9 @@ Historias cortas, una dinámica o una canción y una pregunta para hablar. Unos 
 
 **Palabra de Dios** (Mc 10, 13-16). Le acercaban niños a Jesús para que los tocara, pero los discípulos los regañaban. Jesús se enfadó y les dijo: «Dejad que los niños se acerquen a mí: no se lo impidáis, pues de los que son como ellos es el reino de Dios». Y los abrazaba y los bendecía.
 
-**Guiño a Don Bosco.** En 1841, Juan se hizo sacerdote: Don Bosco. Igual que Jesús, dedicó su vida a los niños y jóvenes, sobre todo a los más pobres.
+**Guiño a Don Bosco.** En 1841, Juan se hizo sacerdote: Don Bosco. Igual que Jesús, dedicó su vida a los niños y jóvenes, sobre todo a los más pobres. En la época de Jesús, los niños apenas tenían valor: no contaban para la sociedad. Jesús daba valor a quienes los demás despreciaban. Don Bosco quiso ser como Jesús y estar con los más pobres, los que parecían menos importantes. Sabía que Dios nos quiere ahí, junto a ellos.
 
-**Rezamos.** Jesús, gracias porque me quieres tal como soy.
+**Rezamos.** Jesús, gracias porque me quieres tal como soy y me ayudas a abrir mi mundo a los demás.
 
 **Recuerdo de San Francisco de Sales.** Ayer, 24 de enero, fue San Francisco de Sales, un obispo famoso por su amabilidad. Don Bosco lo admiraba tanto que lo eligió como patrono y dijo a sus primeros chicos: «Desde ahora nos llamaremos salesianos».
 
@@ -114,9 +120,9 @@ Historias cortas, una dinámica o una canción y una pregunta para hablar. Unos 
 
 ## Martes 26 · Cuento · ¿Sabes silbar?
 
-**Historia.** El 8 de diciembre de 1841, Don Bosco se preparaba para la misa cuando vio que el sacristán echaba a golpes a un chico. «¡Es mi amigo!», le dijo. Le preguntó: «¿Cómo te llamas?». «Bartolomé Garelli». «¿Sabes leer? ¿Escribir? ¿Cantar?». «No». «¿Y silbar?». Bartolomé sonrió: «Eso sí». Rezaron juntos un avemaría. Así empezó el Oratorio, donde llegaron a reunirse cientos de chicos.
+**Historia.** El 8 de diciembre de 1841, Don Bosco se preparaba para la misa cuando vio que el sacristán echaba a golpes a un chico. «¡Es mi amigo!», le dijo. Le preguntó: «¿Cómo te llamas?». «Bartolomé Garelli». «¿Sabes leer? ¿Escribir? ¿Cantar?». «No». «¿Y silbar?». Bartolomé sonrió: «Eso sí». Rezaron juntos un avemaría. Así empezó el Oratorio, donde llegaron a reunirse cientos de chicos. Es lo mismo que celebramos el 8 de diciembre. Hoy volvemos a traer al corazón esta historia para recordar que Don Bosco buscaba la felicidad de los demás.
 
-**Para hablar.** ¿Hay alguien en el patio que esté solo? ¿Qué puedo hacer?
+**Para hablar.** ¿Qué juegos se nos ocurren para jugar todos juntos? En el recreo solemos irnos con los amigos, pero ¿y si hoy jugáramos todos juntos el primer ratito? ¿A qué os gustaría?
 
 **Rezamos.** María, que yo sea el primer amigo de alguien que esté solo.
 
@@ -124,7 +130,9 @@ Historias cortas, una dinámica o una canción y una pregunta para hablar. Unos 
 
 **Historia.** En la casa de Don Bosco, en Valdocco, vivía un chico llamado Domingo Savio. Un día le dijo a un compañero nuevo: «Aquí la santidad consiste en estar siempre muy alegres». Domingo ayudaba a todos, separaba a los que se peleaban y jugaba con los que estaban solos. Hoy es santo.
 
-**Para hablar.** ¿Se puede ser bueno y alegre a la vez? ¿Conocemos a alguien así?
+**Para hablar.** ¿Qué personas conoces que sean muy buenas?
+
+**Cantamos.** Escuchamos [«Domingo Savio, tú eres»](https://www.youtube.com/watch?v=9inIg-zIZE0).
 
 **Rezamos.** Santo Domingo Savio, ayúdame a ser bueno y alegre.
 
