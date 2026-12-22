@@ -1,5 +1,5 @@
 // Generado por fuentes/generar_sw.py: no editar a mano.
-const VERSION = "donbosco-v30";
+const VERSION = "donbosco-v31";
 const ARCHIVOS = [
   "./",
   "./index.html",
@@ -16,6 +16,7 @@ const ARCHIVOS = [
   "./recursos/laminas-vida.html",
   "./recursos/laminas.html",
   "./recursos/linea-tiempo.html",
+  "./recursos/profesorado.html",
   "./recursos/trucos.html",
   "./recursos/recursos.css",
   "./recursos/ajustar.js",
@@ -28,6 +29,7 @@ const ARCHIVOS = [
   "./img/firma-don-bosco-blanca.png",
   "./img/firma-don-bosco.png",
   "./img/logo-nervion.png",
+  "./img/titulo-alegria-truco.png",
   "./img/cartel.jpg",
   "./img/og.jpg",
   "./img/chistera.svg",

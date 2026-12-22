@@ -102,6 +102,18 @@ PESTANAS = [
 ]
 
 # Tarjetas de la pestaña Recursos: (color, icono, título, para quién, descripción, enlace, texto del botón)
+PROFES = [
+    ("azul", "🎬", "Película «Don Bosco» (2004)", "Profesorado · ESO, Bachillerato y CCFF",
+     "La película en castellano, su guía didáctica con 50 propuestas y las escenas clave con los minutos.",
+     "recursos/profesorado.html", "Ver película y guía"),
+    ("verde", "🧑‍🏫", "Ficha de la tutoría del viernes 15", "Profesorado de ESO, Bachillerato y CCFF",
+     "La hora paso a paso, categorías, ideas y herramientas gratuitas para preparar lo del día 22.",
+     "recursos/estandarte.html#tutoria", "Abrir ficha"),
+    ("amarillo", "🚩", "Guía del estandarte para tutores", "Tutores de Primaria a CCFF",
+     "Cómo se dibuja, se vota el lunes 25, se amplía a A3 y se prepara para el pasacalles.",
+     "recursos/estandarte.html#guia", "Abrir guía"),
+]
+
 RECURSOS = [
     ("amarillo", "🪪", "Carnet de aprendiz de mago", "Infantil",
      "Tamaño tarjeta, 8 por A4, con anverso y reverso: se dibujan a sí mismos, su nombre de mago y tres sellos, uno por semana.",
@@ -118,9 +130,6 @@ RECURSOS = [
     ("amarillo", "🚩", "Plantilla del estandarte", "Todo el colegio",
      "Hoja A4 para dibujar el estandarte de la clase, banderitas para colorear de Infantil y guía para los tutores: votación, ampliar a A3 e imprimir.",
      "recursos/estandarte.html#plantilla", "Abrir estandarte"),
-    ("azul", "🧑‍🏫", "Ficha de la tutoría del viernes 15", "Profesorado de ESO, Bachillerato y CCFF",
-     "La hora paso a paso, categorías, ideas y herramientas gratuitas para preparar lo del día 22.",
-     "recursos/estandarte.html#tutoria", "Abrir ficha"),
     ("verde", "🖼️", "Láminas de la vida de Don Bosco", "Buenos días de Infantil y Primaria",
      "Trece láminas a color, una por episodio (de Mamá Margarita a Laura Vicuña), en A3 para enseñarlas mientras se cuenta la historia.",
      "recursos/laminas-vida.html", "Abrir láminas"),
@@ -144,8 +153,15 @@ def recursos():
         f'<span class="r-para">{html.escape(para)}</span><strong>{html.escape(t)}</strong>'
         f'<span class="r-desc">{html.escape(d)}</span><span class="r-boton">{html.escape(b)} →</span></a>'
         for c, i, t, para, d, u, b in RECURSOS)
+    profes = "".join(
+        f'<a class="recurso {c}" href="{u}"><span class="r-icono" aria-hidden="true">{i}</span>'
+        f'<span class="r-para">{html.escape(para)}</span><strong>{html.escape(t)}</strong>'
+        f'<span class="r-desc">{html.escape(d)}</span><span class="r-boton">{html.escape(b)} →</span></a>'
+        for c, i, t, para, d, u, b in PROFES)
     return (f'<section class="tarjeta mascota-recursos"><img src="img/donbosco-mago-400.png" alt="Don Bosco mago"><div>{md(leer("recursos.md"), enlaces=False)}</div></section>'
-            f'<div class="recursos">{tarjetas}</div>')
+            f'<h2 class="rec-titulo">Para el aula</h2><div class="recursos">{tarjetas}</div>'
+            f'<h2 class="rec-titulo" id="profesorado">Para el profesorado</h2><div class="recursos">{profes}</div>'
+            '<p class="rec-mas"><a href="recursos/profesorado.html">Todo el material para el profesorado →</a></p>')
 
 
 TIPOS = {"equipo": "Equipo de Pastoral", "bbdd": "Buenos días", "magia": "Escuela de magia",
