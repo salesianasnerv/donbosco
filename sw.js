@@ -1,5 +1,5 @@
 // Generado por fuentes/generar_sw.py: no editar a mano.
-const VERSION = "donbosco-v40";
+const VERSION = "donbosco-v41";
 const ARCHIVOS = [
   "./",
   "./index.html",
@@ -43,6 +43,8 @@ const ARCHIVOS = [
   "./img/titulo-alegria-truco.png",
   "./img/cartel.jpg",
   "./img/og.jpg",
+  "./img/portada-video-alumnado.jpg",
+  "./img/portada-video-profesorado.jpg",
   "./img/chistera.svg",
   "./img/iconos/apple-touch-icon.png",
   "./img/iconos/favicon-16.png",

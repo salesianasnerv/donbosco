@@ -24,7 +24,7 @@
     const destino = dia && document.getElementById(etapa + '-' + dia);
     (destino || document.querySelector('.tabs')).scrollIntoView({behavior: 'smooth'});
   }
-  window.addEventListener('hashchange', () => { mostrar(); irA(); });
+  window.addEventListener('hashchange', () => { document.querySelectorAll('video').forEach(v => v.pause()); mostrar(); irA(); });
   const arriba = document.getElementById('arriba');
   if (arriba) {
     window.addEventListener('scroll', () => arriba.classList.toggle('on', scrollY > 900), {passive: true});

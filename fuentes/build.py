@@ -42,6 +42,16 @@ def md(texto, etapa=None, enlaces=True):
     h = h.replace("<li>[ ] ", '<li class="tarea">')
     return h
 
+def reproductor(tipo, titulo, pie=""):
+    return (f'<figure class="video"><video controls playsinline preload="none" poster="img/portada-video-{tipo}.jpg" aria-label="{html.escape(titulo)}">'
+            f'<source src="video/escuela-magia-{tipo}.mp4" type="video/mp4"></video>'
+            f'<figcaption><strong>{html.escape(titulo)}</strong>{html.escape(pie)}</figcaption></figure>')
+
+def con_video(h):
+    """En los Buenos días, el párrafo que enlaza el vídeo de presentación lleva debajo el reproductor."""
+    return re.sub(r'(<p>(?:(?!</p>).)*video/escuela-magia-alumnado\.mp4.*?</p>)',
+                  lambda m: m.group(1) + reproductor("alumnado", "Vídeo de presentación", "Pulsa para verlo; se puede poner a pantalla completa."), h, count=1, flags=re.S)
+
 def leer(p):
     return (C / p).read_text(encoding="utf-8")
 
@@ -80,7 +90,7 @@ def buenos_dias(texto, etapa, nombre_etapa):
             tarjetas += (f'<article class="day" id="{ident}"><header><span class="when">{html.escape(dia)} ene</span>'
                          f'<span class="what">{html.escape(tipo)} · {html.escape(nombre)}</span>'
                          f'{descargas(etapa, f"s{n}_{DIAS_SLUG[nom_dia]}-{num}-ene", "dl sm")}</header>'
-                         f'<div class="prose">{INICIO}{md(dias[j + 1], etapa)}{FINAL}</div></article>')
+                         f'<div class="prose">{INICIO}{con_video(md(dias[j + 1], etapa))}{FINAL}</div></article>')
         if n == 3:
             cal += '<span class="cal-d fiesta"><b>29</b><span>Fiesta de Don Bosco</span></span>'
         cal += '</div>'
@@ -261,7 +271,10 @@ for clave, nombre, carpeta, etapas in PESTANAS:
         def plegable(titulo, cuerpo_html, abierto=False, extra=""):
             return (f'<details class="tarjeta plegable{extra}"{" open" if abierto else ""}><summary>{html.escape(titulo)}</summary>'
                     f'<div class="plegable-c">{cuerpo_html}</div></details>')
-        cuerpo = "".join(plegable(sec.split("\n", 1)[0].strip(), md(sec.split("\n", 1)[1], enlaces=(i != 0)), i == 0) for i, sec in enumerate(secciones))
+        cuerpo = ('<section class="tarjeta videos"><h2>La campaña en vídeo</h2><div class="videos-g">'
+                  + reproductor("profesorado", "Para el profesorado", "Las tres partes, las fechas clave y dónde está todo (2 min).")
+                  + reproductor("alumnado", "Para el alumnado", "Para ponerlo en clase el lunes 11 (poco más de 1 min).") + '</div></section>')
+        cuerpo += "".join(plegable(sec.split("\n", 1)[0].strip(), md(sec.split("\n", 1)[1], enlaces=(i != 0)), i == 0) for i, sec in enumerate(secciones))
         cuerpo += plegable("Calendario para organizarnos", calendario().replace("<h2>Calendario para organizarnos</h2>", ""), extra=" org")
         cuerpo += plegable("Materiales: índice de Recursos", md(org, enlaces=False))
     else:

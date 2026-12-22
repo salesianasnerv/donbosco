@@ -216,3 +216,12 @@ table.t-semanas td:last-child a{display:inline-block;margin:1px 0}
 .rec-titulo{font-family:var(--f-display,"Fira Sans Condensed");font-weight:800;font-size:1.5rem;margin:28px 0 10px}
 .rec-mas{margin:12px 0 0;font-weight:600}
 .org li .oc-et{font-weight:800;letter-spacing:.03em;margin-right:2px}
+
+/* Vídeos */
+.video{margin:16px 0;max-width:640px}
+.video video{display:block;width:100%;aspect-ratio:16/9;border-radius:14px;background:#fffdf7;box-shadow:0 4px 16px rgba(0,0,0,.14)}
+.video figcaption{margin-top:8px;font-size:.92rem;color:#5c544b}
+.video figcaption strong{display:block;color:#22302f;font-size:1rem}
+.videos-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px}
+.videos-g .video{margin:0;max-width:none}
+@media print{.video{display:none}}
