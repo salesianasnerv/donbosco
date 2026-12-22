@@ -1,5 +1,5 @@
 // Generado por fuentes/generar_sw.py: no editar a mano.
-const VERSION = "donbosco-v31";
+const VERSION = "donbosco-v32";
 const ARCHIVOS = [
   "./",
   "./index.html",
@@ -23,9 +23,14 @@ const ARCHIVOS = [
   "./recursos/ajustar.js",
   "./recursos/laminas.js",
   "./recursos/trucos.js",
+  "./img/donbosco-colorear-cuerpo.png",
   "./img/donbosco-colorear.png",
   "./img/donbosco-mago-400.png",
+  "./img/donbosco-mago-cartas.png",
   "./img/donbosco-mago-cuerpo.png",
+  "./img/donbosco-mago-malabares.png",
+  "./img/donbosco-mago-ninos.png",
+  "./img/donbosco-mago-varita.png",
   "./img/donbosco-mago.png",
   "./img/firma-don-bosco-blanca.png",
   "./img/firma-don-bosco.png",
@@ -71,6 +76,13 @@ const ARCHIVOS = [
   "./pdf/carnets-aprendiz.pdf",
   "./pdf/carnets-mago.pdf",
   "./pdf/carteles-100x40.pdf",
+  "./pdf/carteles-mago-aqui.pdf",
+  "./pdf/carteles-mago-colorear.pdf",
+  "./pdf/carteles-mago-escuela.pdf",
+  "./pdf/carteles-mago-lema.pdf",
+  "./pdf/carteles-mago-magos.pdf",
+  "./pdf/carteles-mago-servid.pdf",
+  "./pdf/carteles-mago-todos.pdf",
   "./pdf/carteles-mosaico-a3.pdf",
   "./pdf/diploma.pdf",
   "./pdf/estandarte-banderitas.pdf",
