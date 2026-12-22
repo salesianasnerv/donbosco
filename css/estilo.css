@@ -90,6 +90,7 @@ li.tarea::before{content:"☐";position:absolute;left:-1.3em}
 .cal-h{margin-bottom:6px}.cal-h::before{content:""}
 .cal-h span{font:700 .72rem var(--f-display);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-align:center}
 .cal-w{margin-bottom:6px}
+.cal i{display:none;font-style:normal}
 .cal-n{font:700 .8rem var(--f-display);color:var(--muted);display:flex;align-items:center;justify-content:center}
 .cal-d{display:flex;flex-direction:column;gap:2px;min-height:74px;padding:8px 9px;border-radius:10px;text-decoration:none;color:var(--ink);background:color-mix(in srgb,var(--c) 12%,var(--surface));border:1px solid color-mix(in srgb,var(--c) 35%,transparent);transition:transform .12s,box-shadow .12s}
 .cal-d b{font:800 1.15rem var(--f-display);line-height:1;color:var(--ci)}
@@ -144,8 +145,10 @@ a.cal-d:hover{transform:translateY(-2px);box-shadow:0 6px 16px -8px rgba(0,0,0,.
   .mascota-recursos img{width:72px}
 }
 @media (max-width:620px){
-  .cal{padding:8px}.cal-h,.cal-w{grid-template-columns:1.6em repeat(5,1fr);gap:4px}
-  .cal-d{min-height:52px;padding:6px 5px;align-items:center;text-align:center}.cal-d span{display:none}.cal-d b{font-size:1.05rem}
+  /* calendario en el móvil: una lista por semana, con el tema de cada día */
+  .cal{padding:12px}.cal-h{display:none}.cal-w{grid-template-columns:1fr;gap:6px;margin-bottom:18px}.cal-w:last-child{margin-bottom:0}
+  .cal i{display:inline}.cal-n{display:block;font-size:.95rem;color:var(--ci)}
+  .cal-d{min-height:44px;padding:9px 12px;flex-direction:row;align-items:center;gap:12px}.cal-d b{font-size:1rem;flex:0 0 3.9em}.cal-d span{font-size:.92rem;color:var(--ink);-webkit-line-clamp:none}.cal-d.fiesta span{color:#fff}
   .dl.sm{margin-left:0}
 }
 @media print{.tabs,.hero,.etapas,.pie,.totop,.dlbar,.cal,.dl,details.intro,.instalar{display:none}.day{break-inside:avoid}}

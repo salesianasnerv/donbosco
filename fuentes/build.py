@@ -79,20 +79,20 @@ def buenos_dias(texto, etapa, nombre_etapa):
         titulo = partes[i].strip()
         nombre_sem = titulo.split("·", 1)[-1].strip()
         dias = re.split(r"^## (.+)$", partes[i + 1], flags=re.M)
-        cal += f'<div class="cal-w w{n}"><span class="cal-n">{n}ª</span>'
+        cal += f'<div class="cal-w w{n}"><span class="cal-n">{n}ª<i> semana · {html.escape(nombre_sem)}</i></span>'
         tarjetas = ""
         for j in range(1, len(dias), 2):
             trozos = [t.strip() for t in dias[j].split("·")]
             dia, tipo, nombre = (trozos + ["", ""])[:3]
             nom_dia, num = dia.split()
             ident = f"{etapa}-{num}"
-            cal += f'<a class="cal-d" href="#buenos-dias/{etapa}/{num}"><b>{num}</b><span>{html.escape(nombre)}</span></a>'
+            cal += f'<a class="cal-d" href="#buenos-dias/{etapa}/{num}"><b><i>{nom_dia[:3]} </i>{num}</b><span>{html.escape(nombre)}</span></a>'
             tarjetas += (f'<article class="day" id="{ident}"><header><span class="when">{html.escape(dia)} ene</span>'
                          f'<span class="what">{html.escape(tipo)} · {html.escape(nombre)}</span>'
                          f'{descargas(etapa, f"s{n}_{DIAS_SLUG[nom_dia]}-{num}-ene", "dl sm")}</header>'
                          f'<div class="prose">{INICIO}{con_video(md(dias[j + 1], etapa))}{FINAL}</div></article>')
         if n == 3:
-            cal += '<span class="cal-d fiesta"><b>29</b><span>Fiesta de Don Bosco</span></span>'
+            cal += '<span class="cal-d fiesta"><b><i>Vie </i>29</b><span>Fiesta de Don Bosco</span></span>'
         cal += '</div>'
         bloques += (f'<section class="block w{n}"><div class="blockhead"><div><p class="eyebrow">{n}ª semana · {FECHAS_SEMANA[n]}</p>'
                     f'<h3>{html.escape(nombre_sem)}</h3></div>{descargas(etapa, f"semana{n}")}</div><div class="days">{tarjetas}</div></section>')
