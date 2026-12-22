@@ -114,7 +114,7 @@ PESTANAS = [
 # Tarjetas de la pestaña Recursos: (color, icono, título, para quién, descripción, enlace, texto del botón)
 PROFES = [
     ("rosa", "▶️", "Vídeo para el profesorado", "Claustro y tutores",
-     "La campaña explicada en dos minutos: las tres partes, las fechas clave y dónde está cada material.",
+     "La campaña explicada en dos minutos: las tres partes, el calendario semana a semana y dónde está cada material.",
      "video/escuela-magia-profesorado.mp4", "Ver vídeo"),
     ("azul", "🎬", "Película «Don Bosco» (2004)", "Profesorado · ESO, Bachillerato y CCFF",
      "La película en castellano, su guía didáctica con 50 propuestas y las escenas clave con los minutos.",
@@ -266,13 +266,14 @@ for clave, nombre, carpeta, etapas in PESTANAS:
     if clave == "recursos":
         cuerpo = recursos()
     elif carpeta is None:
-        secciones = re.split(r"^## ", leer("hilo.md"), flags=re.M)[1:]
+        entrada, *secciones = re.split(r"^## ", leer("hilo.md"), flags=re.M)  # lo que va antes del primer ## es la introducción
         org, pend = leer("organizacion.md").split("<!-- corte -->")
         def plegable(titulo, cuerpo_html, abierto=False, extra=""):
             return (f'<details class="tarjeta plegable{extra}"{" open" if abierto else ""}><summary>{html.escape(titulo)}</summary>'
                     f'<div class="plegable-c">{cuerpo_html}</div></details>')
-        cuerpo = ('<section class="tarjeta videos"><h2>La campaña en vídeo</h2><div class="videos-g">'
-                  + reproductor("profesorado", "Para el profesorado", "Las tres partes, las fechas clave y dónde está todo (2 min).")
+        cuerpo = (f'<section class="tarjeta entrada">{md(entrada)}</section>'
+                  '<section class="tarjeta videos"><h2>La campaña en vídeo</h2><div class="videos-g">'
+                  + reproductor("profesorado", "Para el profesorado", "Las tres partes, el calendario semana a semana y dónde está todo (2 min).")
                   + reproductor("alumnado", "Para el alumnado", "Para ponerlo en clase el lunes 11 (poco más de 1 min).") + '</div></section>')
         cuerpo += "".join(plegable(sec.split("\n", 1)[0].strip(), md(sec.split("\n", 1)[1], enlaces=(i != 0)), i == 0) for i, sec in enumerate(secciones))
         cuerpo += plegable("Calendario para organizarnos", calendario().replace("<h2>Calendario para organizarnos</h2>", ""), extra=" org")
