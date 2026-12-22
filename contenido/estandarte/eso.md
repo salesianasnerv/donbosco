@@ -11,3 +11,5 @@ En la tutoría del **viernes 15** todos hacen su dibujo para el estandarte. En l
 | 3ª · 25–28 ene | Lunes 25: entrega y votación. Jueves 28: se presenta en clase. Viernes 29: pasacalles |
 
 Pueden dibujar a mano o con una tableta, siempre que el resultado se pueda imprimir en A3 y lleve Don Bosco, «Curso 2026/27» y la clase.
+
+**En Plástica (EPVA).** La [guía para Plástica](recursos/estandarte.html#plastica) propone dos sesiones para completar y mejorar el dibujo del estandarte durante la semana del 18 al 22.

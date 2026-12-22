@@ -9,3 +9,5 @@ Cada alumno hace su dibujo en la plantilla del estandarte: Don Bosco como cada u
 | 1ª · 11–15 ene | Se presenta el estandarte al conocer la infancia de Juanito |
 | 2ª · 18–22 ene | Se dibuja en clase (Plástica o tutoría) |
 | 3ª · 25–28 ene | Lunes 25: entrega y votación. Jueves 28: se presenta en clase. Viernes 29: pasacalles |
+
+**En Plástica (Educación Artística).** La [guía para Plástica](recursos/estandarte.html#plastica) propone dos sesiones para completar y mejorar el dibujo del estandarte durante la semana del 18 al 22.

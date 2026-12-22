@@ -26,3 +26,5 @@ Cada clase de Primaria, ESO, Bachillerato y CCFF tiene su **estandarte** para el
 | Viernes 29 | Sale en el pasacalles |
 
 **Consejos para que luzca.** Colores vivos y trazos gruesos (rotulador mejor que lápiz), nada pegado al borde para que no se corte al ampliar, y el nombre de la clase bien grande. Para llevarlo, plastificado y pegado en cartón pluma o en un palo; cómo se lleva y quién lo lleva se acuerda con la comisión de fiestas, que organiza el pasacalles. Después pueden exponerse en los pasillos.
+
+Para el profesorado de Plástica hay una [guía para Plástica](recursos/estandarte.html#plastica) con dos sesiones para Primaria (Educación Artística) y para ESO (EPVA).

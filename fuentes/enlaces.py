@@ -54,6 +54,7 @@ REGLAS = [
     (r"plantilla(?: común| del estandarte)?", "recursos/estandarte.html#plantilla"),
     (r"(?:nuestras |su |sus |las )?banderitas?(?: que hemos coloreado)?", "recursos/estandarte.html#banderitas"),
     (r"(?:el )?estandarte de (?:la|su) clase|(?:el )?dibujo que hemos elegido", "recursos/estandarte.html#ejemplos"),
+    (r"[Gg]uía (?:para|de) (?:la profesora de |el profesorado de )?Plástica", "recursos/estandarte.html#plastica"),
     (r"ficha (?:de|para) (?:la )?tutoría(?: del (?:viernes )?15)?", "recursos/estandarte.html#tutoria"),
     (r"(?:la )?línea del tiempo", "recursos/linea-tiempo.html"),
     (r"carteles? de (?:pasillo|la [123]ª semana)|cartel del lema", "recursos/carteles.html"),

@@ -1,5 +1,5 @@
 // Generado por fuentes/generar_sw.py: no editar a mano.
-const VERSION = "donbosco-v35";
+const VERSION = "donbosco-v36";
 const ARCHIVOS = [
   "./",
   "./index.html",
@@ -89,6 +89,7 @@ const ARCHIVOS = [
   "./pdf/estandarte-ejemplos.pdf",
   "./pdf/estandarte-guia.pdf",
   "./pdf/estandarte-plantilla.pdf",
+  "./pdf/estandarte-plastica.pdf",
   "./pdf/estandarte-tutoria.pdf",
   "./pdf/laminas-aprendiz-mago.pdf",
   "./pdf/laminas-donbosco-chistera.pdf",
