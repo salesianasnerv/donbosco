@@ -1,7 +1,7 @@
 """Escribe sw.js con la lista de archivos de la web. Ejecutar tras cada cambio (lo llama build.py).
 Sube VERSION en cada publicación para que los móviles descarguen la versión nueva."""
 import pathlib
-VERSION = "donbosco-v38"
+VERSION = "donbosco-v39"
 R = pathlib.Path(__file__).resolve().parent.parent
 incluir = ["index.html", "manifest.webmanifest", "favicon.svg", "favicon.ico"]
 for carpeta, patrones in [("css", ["*.css"]), ("js", ["*.js"]), ("recursos", ["*.html", "*.css", "*.js"]),
@@ -24,7 +24,7 @@ self.addEventListener("activate", e => {{
 self.addEventListener("fetch", e => {{
   if (e.request.method !== "GET") return;
   e.respondWith(fetch(e.request).then(r => {{
-    if (r.ok && new URL(e.request.url).origin === location.origin) {{
+    if (r.status === 200 && !e.request.url.includes(".mp4") && new URL(e.request.url).origin === location.origin) {{
       const copia = r.clone(); caches.open(VERSION).then(c => c.put(e.request, copia));
     }}
     return r;

@@ -10,6 +10,8 @@ Textos breves de la vida de Don Bosco (muchos de sus Memorias del Oratorio), una
 
 **Guiño a Don Bosco.** A los nueve años, Juan Bosco tuvo un sueño que le acompañó toda la vida. Estas tres semanas recorremos su historia: niño, joven y sacerdote. Y vosotros sois los maestros de magos de su Escuela: los que enseñan a los pequeños.
 
+**Vídeo.** Para empezar, podemos ver el [vídeo de presentación](video/escuela-magia-alumnado.mp4) de la Escuela de Magia (minuto y medio).
+
 **Lo que vamos a hacer.** Estas tres semanas sois los maestros de magos. El viernes 15, en la tutoría, cada uno dibuja su estandarte y elegís qué vais a preparar para los pequeños: una canción, trucos, malabares, un vídeo, un cuento o un juego. El viernes 22 bajáis a Primaria (1º y 2º de ESO a 1º-3º; 3º y 4º de ESO a 4º-6º) y recibís el diploma de maestro de magos. El lunes 25 votamos el estandarte de la clase y el viernes 29 sale en el pasacalles.
 
 **Para pensar.** Vivimos rodeados de ruido (móvil, notificaciones, música). ¿Cuándo fue la última vez que hice silencio de verdad para escuchar?

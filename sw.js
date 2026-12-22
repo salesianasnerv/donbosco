@@ -1,5 +1,5 @@
 // Generado por fuentes/generar_sw.py: no editar a mano.
-const VERSION = "donbosco-v38";
+const VERSION = "donbosco-v39";
 const ARCHIVOS = [
   "./",
   "./index.html",
@@ -103,6 +103,15 @@ const ARCHIVOS = [
   "./img/accesorios-a3/panuelos.jpg",
   "./img/accesorios-a3/varita-destellos.jpg",
   "./img/accesorios-a3/varita.jpg",
+  "./pdf/accesorios-cartas.pdf",
+  "./pdf/accesorios-chistera-panuelos.pdf",
+  "./pdf/accesorios-chistera.pdf",
+  "./pdf/accesorios-estrellas.pdf",
+  "./pdf/accesorios-monedas.pdf",
+  "./pdf/accesorios-panuelos.pdf",
+  "./pdf/accesorios-todos.pdf",
+  "./pdf/accesorios-varita-destellos.pdf",
+  "./pdf/accesorios-varita.pdf",
   "./pdf/carnets-aprendiz.pdf",
   "./pdf/carnets-mago.pdf",
   "./pdf/carteles-100x40.pdf",
@@ -121,9 +130,21 @@ const ARCHIVOS = [
   "./pdf/estandarte-plantilla.pdf",
   "./pdf/estandarte-plastica.pdf",
   "./pdf/estandarte-tutoria.pdf",
+  "./pdf/familias-bach.pdf",
+  "./pdf/familias-casa-mayores.pdf",
+  "./pdf/familias-casa.pdf",
+  "./pdf/familias-eso.pdf",
+  "./pdf/familias-infantil.pdf",
+  "./pdf/familias-primaria.pdf",
   "./pdf/laminas-aprendiz-mago.pdf",
+  "./pdf/laminas-cuerda-floja.pdf",
+  "./pdf/laminas-domingo-savio.pdf",
   "./pdf/laminas-donbosco-chistera.pdf",
   "./pdf/laminas-juanito-malabares.pdf",
+  "./pdf/laminas-laura-vicuna.pdf",
+  "./pdf/laminas-mama-margarita-pan.pdf",
+  "./pdf/laminas-patio-oratorio.pdf",
+  "./pdf/laminas-sueno-nueve-anos.pdf",
   "./pdf/laminas-todas.pdf",
   "./pdf/laminas-vida-01-mama-margarita.pdf",
   "./pdf/laminas-vida-02-sueno-nueve-anos.pdf",
@@ -144,10 +165,11 @@ const ARCHIVOS = [
   "./pdf/linea-tiempo-semana2.pdf",
   "./pdf/linea-tiempo-semana3.pdf",
   "./pdf/linea-tiempo.pdf",
-  "./pdf/trucos-ccff.pdf",
+  "./pdf/trucos-bach.pdf",
   "./pdf/trucos-eso.pdf",
   "./pdf/trucos-infantil.pdf",
-  "./pdf/trucos-primaria.pdf",
+  "./pdf/trucos-p13.pdf",
+  "./pdf/trucos-p46.pdf",
   "./pdf/trucos-todas.pdf"
 ];
 self.addEventListener("install", e => {
@@ -160,7 +182,7 @@ self.addEventListener("activate", e => {
 self.addEventListener("fetch", e => {
   if (e.request.method !== "GET") return;
   e.respondWith(fetch(e.request).then(r => {
-    if (r.ok && new URL(e.request.url).origin === location.origin) {
+    if (r.status === 200 && !e.request.url.includes(".mp4") && new URL(e.request.url).origin === location.origin) {
       const copia = r.clone(); caches.open(VERSION).then(c => c.put(e.request, copia));
     }
     return r;

@@ -2,6 +2,7 @@ Todo el material está en la pestaña [Recursos](#recursos), dividido en cinco p
 
 **1. Alumnado**
 
+- [Vídeo de presentación](video/escuela-magia-alumnado.mp4) para el lunes 11
 - [Carnet de aprendiz de mago](recursos/carnets.html?tipo=aprendiz) (Infantil) y [carnet de mago](recursos/carnets.html?tipo=mago) (Primaria)
 - [Diploma de maestro de magos](recursos/diploma.html) (ESO, Bachillerato y CCFF)
 - [Fichas de trucos](recursos/trucos.html), por etapas y adaptadas a cada edad
@@ -10,6 +11,7 @@ Todo el material está en la pestaña [Recursos](#recursos), dividido en cinco p
 
 **2. Profesorado**
 
+- [Vídeo que explica la campaña](video/escuela-magia-profesorado.mp4)
 - [Buenos días por etapa](#buenos-dias), en Word y PDF
 - [Película «Don Bosco» (2004) y su guía](recursos/profesorado.html)
 - [Ficha de la tutoría del viernes 15](recursos/estandarte.html#tutoria)

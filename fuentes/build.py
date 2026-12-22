@@ -103,6 +103,9 @@ PESTANAS = [
 
 # Tarjetas de la pestaña Recursos: (color, icono, título, para quién, descripción, enlace, texto del botón)
 PROFES = [
+    ("rosa", "▶️", "Vídeo para el profesorado", "Claustro y tutores",
+     "La campaña explicada en dos minutos y medio: las tres partes, las fechas clave y dónde está cada material.",
+     "video/escuela-magia-profesorado.mp4", "Ver vídeo"),
     ("azul", "🎬", "Película «Don Bosco» (2004)", "Profesorado · ESO, Bachillerato y CCFF",
      "La película en castellano, su guía didáctica con 50 propuestas y las escenas clave con los minutos.",
      "recursos/profesorado.html", "Ver película y guía"),
@@ -118,6 +121,9 @@ PROFES = [
 ]
 
 RECURSOS = [
+    ("rosa", "▶️", "Vídeo de presentación", "Todas las etapas · lunes 11",
+     "Quién era Juanito Bosco y qué vamos a hacer estas tres semanas, en menos de minuto y medio.",
+     "video/escuela-magia-alumnado.mp4", "Ver vídeo"),
     ("amarillo", "🪪", "Carnet de aprendiz de mago", "Infantil",
      "Tamaño tarjeta, 8 por A4, con anverso y reverso: se dibujan a sí mismos, su nombre de mago y tres sellos, uno por semana.",
      "recursos/carnets.html?tipo=aprendiz", "Abrir carnets"),

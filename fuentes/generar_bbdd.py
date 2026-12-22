@@ -5,6 +5,7 @@ Salida: descargas/<etapa>/word/*.docx y descargas/<etapa>/pdf/*.pdf
 Base de estilos: fuentes/base-bbdd-adviento.docx (un Word de Adviento: membrete «Aquí y ahora», Fira Sans y estilos propios).
 """
 import copy, re, sys, subprocess, pathlib, shutil
+from concurrent.futures import ThreadPoolExecutor
 import docx
 import docx.opc.constants, docx.oxml, docx.oxml.ns, docx.shared
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -94,9 +95,16 @@ def _hipervinculo(p, texto, url, base_rpr=None, bold=None, italic=None):
     r._r.getparent().remove(r._r); h.append(r._r); p._p.append(h)
 
 def _texto(p, texto, base_rpr=None, bold=None, italic=None):
-    for t, u in trozos(texto, ETAPA_ACTUAL):
-        if u: _hipervinculo(p, t, WEB + u, base_rpr, bold, italic)
-        else: _run(p, t, base_rpr, bold=bold, italic=italic)
+    # Primero los enlaces escritos a mano, [texto](url); en el resto, los automáticos de enlaces.py
+    for parte in re.split(r"(\[[^\]]+\]\([^)]+\))", texto):
+        m = re.fullmatch(r"\[([^\]]+)\]\(([^)]+)\)", parte)
+        if m:
+            url = m.group(2)
+            _hipervinculo(p, m.group(1), url if url.startswith("http") else WEB + url, base_rpr, bold, italic)
+            continue
+        for t, u in trozos(parte, ETAPA_ACTUAL):
+            if u: _hipervinculo(p, t, WEB + u, base_rpr, bold, italic)
+            else: _run(p, t, base_rpr, bold=bold, italic=italic)
 
 def inline(p, texto, base_rpr=None):
     """**negrita** y *cursiva* dentro de un párrafo, con enlaces a los recursos."""
@@ -251,11 +259,15 @@ def main():
                 todos.append(guardar(d, carpeta, f"BBDD_DonBosco_{etapa}_s{n}_{slug(cab)}", hacer_pdf))
     print(len(todos), "documentos Word")
     if hacer_pdf:
-        for etapa, _ in ETAPAS:
+        # Una conversión por etapa, en paralelo (cada LibreOffice con su propio perfil)
+        def convertir(etapa):
             carpeta = R / "descargas" / etapa
             (carpeta / "pdf").mkdir(exist_ok=True)
-            subprocess.run(["soffice", "--headless", "--convert-to", "pdf", "--outdir", str(carpeta / "pdf"),
-                            *map(str, sorted((carpeta / "word").glob("*.docx")))], check=True, capture_output=True)
+            subprocess.run(["soffice", f"-env:UserInstallation=file:///tmp/lo-{etapa}", "--headless", "--convert-to", "pdf",
+                            "--outdir", str(carpeta / "pdf"), *map(str, sorted((carpeta / "word").glob("*.docx")))],
+                           check=True, capture_output=True)
+        with ThreadPoolExecutor(3) as ex:
+            list(ex.map(convertir, [e for e, _ in ETAPAS]))
         print("PDF generados")
 
 if __name__ == "__main__":

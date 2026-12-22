@@ -1,0 +1,83 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">
+<!-- Vídeos explicativos. Escenas en ESCENAS[tipo]; cada escena dura su parte proporcional del audio (ver render.js). -->
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Fredoka:wght@600;700&family=Fira+Sans+Condensed:wght@700;800&family=Fira+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:#fffdf7;font-family:"Fira Sans",sans-serif;color:#2b2622}
+.esc{position:absolute;inset:0;opacity:0}
+.marco{position:absolute;inset:28px;border:10px solid var(--c,#3490b0);border-radius:50px}
+.conf i{position:absolute;border-radius:50%;opacity:.7}
+h1{font:800 96px/1 "Fira Sans Condensed";color:#22302f}
+h1 span{color:var(--ci,#22708c)}
+.chip{display:inline-block;background:var(--c,#3490b0);color:#fff;font:700 44px Fredoka;padding:10px 38px;border-radius:99px}
+.mano{font:700 64px/1.1 Caveat;color:var(--ci,#22708c)}
+.foto{position:absolute;border-radius:30px;border:12px solid #fff;box-shadow:0 12px 34px rgba(0,0,0,.2);object-fit:cover}
+.a{position:absolute}
+.tarj{position:absolute;background:#fff;border-radius:30px;box-shadow:0 8px 24px rgba(0,0,0,.1);border-top:16px solid var(--t);padding:26px 30px;text-align:center}
+.tarj img{height:300px}.tarj b{display:block;font:800 46px "Fira Sans Condensed";color:var(--t);margin-top:10px}.tarj small{font:600 30px "Fira Sans";color:#5c544b}
+.lin{position:absolute;display:flex;gap:26px;align-items:center;background:#fff;border-radius:24px;padding:22px 34px;box-shadow:0 6px 18px rgba(0,0,0,.08);border-left:16px solid var(--t)}
+.lin b{font:800 44px "Fira Sans Condensed";color:var(--t);min-width:300px}.lin span{font:600 36px/1.25 "Fira Sans"}
+.logo{position:absolute;right:70px;bottom:62px;height:80px}
+/* animaciones (se controlan desde render.js con currentTime) */
+@keyframes entra{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+@keyframes zoom{from{transform:scale(1)}to{transform:scale(1.08)}}
+@keyframes aparece{from{opacity:0}to{opacity:1}}
+@keyframes pop{0%{opacity:0;transform:scale(.6)}70%{transform:scale(1.05)}100%{opacity:1;transform:scale(1)}}
+.e{animation:entra .8s ease-out both}.p{animation:pop .7s ease-out both}.z{animation:zoom 14s linear both}
+</style></head><body>
+<script>
+const tipo=new URLSearchParams(location.search).get('v')||'alumnado';
+function conf(n,s){let h='';const r=()=>(s=(s*9301+49297)%233280)/233280;const C=['#1fa2b3','#f0b400','#7cb82f','#ee6a1f'];for(let i=0;i<n;i++){const d=16+r()*20;h+=`<i style="left:${60+r()*1800}px;top:${60+r()*960}px;width:${d}px;height:${d}px;background:${C[i%4]}"></i>`}return `<div class="conf">${h}</div>`}
+const I='../../img/', D=(s)=>`style="animation-delay:${s}s"`;
+const LOGO=`<img class="logo" src="${I}logo-nervion.png">`;
+const titulo=(c)=>`<div style="--c:#3490b0">${conf(30,3)}<div class="marco"></div>
+ <img class="a p" style="left:160px;top:110px;width:900px" src="${I}titulo-alegria-truco.png">
+ <h1 class="a e" style="left:170px;top:400px;font-size:80px" ${D(.6)}>Escuela de Magia<br><span>de Don Bosco</span></h1>
+ <div class="a e" style="left:170px;top:620px" ${D(1.2)}><span class="chip">${c}</span></div>
+ <img class="a p" style="right:120px;top:80px;height:900px" ${D(.3)} src="${I}donbosco-mago-cuerpo.png">${LOGO}</div>`;
+const foto=(img,chip,txt,c='#3490b0',ci='#22708c',img2='',t2=16)=>`<div style="--c:${c};--ci:${ci}"><div class="marco"></div>
+ <div class="a" style="left:110px;top:110px;width:1100px;height:740px;overflow:hidden;border-radius:30px;border:12px solid #fff;box-shadow:0 12px 34px rgba(0,0,0,.2)"><img class="z" style="width:100%;height:100%;object-fit:cover" src="${img}">${img2?`<img style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:aparece 1.2s ease both,zoom 20s linear both;animation-delay:${t2}s,${t2}s" src="${img2}">`:''}</div>
+ <div class="a e" style="left:1270px;top:170px;width:560px" ${D(.4)}><span class="chip">${chip}</span><div class="mano" style="margin-top:40px">${txt}</div></div>${LOGO}</div>`;
+const grados=(t)=>`<div style="--c:#7cb82f">${conf(20,9)}<div class="marco"></div>
+ <h1 class="a e" style="left:0;right:0;top:90px;text-align:center">${t}</h1>
+ <div class="tarj p" style="--t:#f0b400;left:150px;top:290px;width:500px" ${D(.5)}><img src="${I}donbosco-mago-malabares.png"><b>Aprendices</b><small>Infantil</small></div>
+ <div class="tarj p" style="--t:#3490b0;left:710px;top:290px;width:500px" ${D(1.5)}><img src="${I}donbosco-mago-varita.png"><b>Magos</b><small>Primaria</small></div>
+ <div class="tarj p" style="--t:#ee712a;left:1270px;top:290px;width:500px" ${D(2.5)}><img src="${I}donbosco-mago-cartas.png"><b>Maestros de magos</b><small>ESO · Bachillerato · CCFF</small></div>${LOGO}</div>`;
+const lista=(t,items,c='#ee712a')=>`<div style="--c:${c}"><div class="marco"></div>
+ <h1 class="a e" style="left:130px;top:100px">${t}</h1>
+ ${items.map((x,i)=>`<div class="lin e" style="--t:${x[2]||c};left:130px;right:130px;top:${270+i*175}px;animation-delay:${.8+i*1.6}s"><b>${x[0]}</b><span>${x[1]}</span></div>`).join('')}${LOGO}</div>`;
+const acc=(t,sub)=>`<div style="--c:#f0b400">${conf(24,5)}<div class="marco"></div>
+ <h1 class="a e" style="left:0;right:0;top:130px;text-align:center">${t}</h1><div class="a e mano" style="left:0;right:0;top:270px;text-align:center" ${D(.6)}>${sub}</div>
+ ${['chistera-panuelos','varita-destellos','cartas','monedas','estrellas'].map((n,i)=>`<img class="a p" style="left:${150+i*330}px;top:${450+(i%2)*120}px;width:300px;mix-blend-mode:multiply;animation-delay:${1+i*.5}s" src="${I}accesorios-a3/${n}.jpg">`).join('')}${LOGO}</div>`;
+const recursos=()=>`<div style="--c:#3490b0"><div class="marco"></div>
+ <h1 class="a e" style="left:0;right:0;top:90px;text-align:center">Todo en <span>Recursos</span></h1>
+ ${[['Alumnado','#f0b400'],['Profesorado','#3490b0'],['Decoración','#7cb82f'],['Familias','#ee712a'],['Redes sociales','#d94f8a']].map((x,i)=>`<div class="tarj p" style="--t:${x[1]};left:${120+i*345}px;top:300px;width:320px;padding:40px 10px;animation-delay:${.6+i*.8}s"><b style="font-size:40px">${x[0]}</b></div>`).join('')}
+ <img class="a e" style="left:260px;top:560px;height:400px;border-radius:16px;box-shadow:0 8px 24px rgba(0,0,0,.2)" ${D(5)} src="${I}estandartes/vista-plantilla.jpg">
+ <img class="a e" style="left:640px;top:600px;height:360px;border-radius:16px;box-shadow:0 8px 24px rgba(0,0,0,.2)" ${D(5.6)} src="${I}laminas/cuerda-floja.png">
+ <img class="a e" style="left:960px;top:580px;height:380px;border-radius:16px;box-shadow:0 8px 24px rgba(0,0,0,.2)" ${D(6.2)} src="${I}redes/semana1-post.jpg">
+ <img class="a e" style="left:1300px;top:600px;height:360px;border-radius:16px;mix-blend-mode:multiply" ${D(6.8)} src="${I}accesorios-a3/chistera.jpg">${LOGO}</div>`;
+const fin=(t)=>`<div style="--c:#ee712a">${conf(40,13)}<div class="marco"></div>
+ <img class="a p" style="left:50%;margin-left:-260px;top:70px;height:640px" src="${I}donbosco-mago-varita.png">
+ <img class="a p" style="left:510px;top:720px;width:900px" ${D(.8)} src="${I}titulo-alegria-truco.png">
+ <div class="a e mano" style="left:0;right:0;top:960px;text-align:center;font-size:54px" ${D(1.6)}>${t}</div>${LOGO}</div>`;
+const ESCENAS={
+ alumnado:[titulo('Del 11 al 28 de enero'),
+  foto(I+'vida/03-saltimbanqui.jpg','Juanito Bosco','Aprendió trucos para alegrar a sus amigos y acercarlos a Dios','#3490b0','#22708c',I+'vida/05-sociedad-alegria.jpg',18),
+  grados('¡Ahora vosotros sois sus alumnos!'),
+  acc('Un truco cada semana','y tres sellos en tu carnet de mago'),
+  foto(I+'estandartes/vista-propuestas.jpg','El estandarte','Cada clase dibuja el suyo para el pasacalles','#7cb82f','#5d8a1c'),
+  fin('¿Preparados? ¡Varita en mano!')],
+ profesorado:[titulo('Del 11 al 28 de enero'),
+  foto(I+'vida/03-saltimbanqui.jpg','La idea','Juanito usaba sus trucos para reunir a sus amigos y acercarlos a Dios','#3490b0','#22708c',I+'vida/09-valdocco.jpg',8),
+  lista('Parte 1 · <span>Buenos días</span>',[['1ª semana','Infancia de Don Bosco','#3490b0'],['2ª semana','Adolescencia y juventud','#9aa000'],['3ª semana','Sacerdote y fundador','#ee712a'],['Los lunes','Palabra de Dios, con un guiño a Don Bosco','#22708c']],'#3490b0'),
+  grados('Parte 2 · Escuela de magia'),
+  lista('Tres fechas <span>clave</span>',[['Viernes 15','Tutoría: los mayores dibujan el estandarte y preparan algo','#3490b0'],['Viernes 22','Bajan a su clase madrina: 2º sello y diploma','#9aa000'],['Jueves 28','Graduación en cada clase: 3er sello','#ee712a']],'#ee712a'),
+  lista('Parte 3 · <span>Estandarte</span>',[['Dibujo','Cada alumno, en la plantilla','#3490b0'],['Lunes 25','La clase vota su dibujo','#9aa000'],['26-27','El tutor lo amplía a A3','#ee712a'],['Viernes 29','Fiesta de Don Bosco y pasacalles','#d94f8a']],'#7cb82f'),
+  recursos(),
+  fin('«Estad siempre alegres» · San Juan Bosco')]};
+document.body.innerHTML=ESCENAS[tipo].map((h,i)=>`<section class="esc" id="e${i}">${h}</section>`).join('');
+window.N=ESCENAS[tipo].length;
+// Muestra la escena i y pone sus animaciones en el segundo t (desde que empieza)
+window.verEn=(i,t)=>{document.querySelectorAll('.esc').forEach((e,k)=>e.style.opacity=k===i?1:0);
+  const e=document.getElementById('e'+i);e.getAnimations({subtree:true}).forEach(a=>{a.pause();a.currentTime=t*1000;});};
+</script></body></html>

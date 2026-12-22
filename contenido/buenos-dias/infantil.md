@@ -12,6 +12,8 @@ Cuentos cortos, con lámina o con gestos, y una pregunta sencilla. Unos 5 minuto
 
 **Guiño a Don Bosco.** Os presento a un niño que se llamaba Juanito Bosco. A él también le habló Dios cuando era pequeño, en un sueño. Estas semanas vamos a conocer su historia. ¡Y vamos a ser aprendices de mago, como él!
 
+**Vídeo.** Para empezar, podemos ver el [vídeo de presentación](video/escuela-magia-alumnado.mp4) de la Escuela de Magia (minuto y medio).
+
 **Lo que vamos a hacer.** Estas tres semanas somos aprendices de mago. Cada día escuchamos un cuento de la vida de Juanito Bosco. Hoy recibimos el carnet de aprendiz, y ganaremos tres sellos: el viernes 15, si superamos el reto del lápiz bigote; el viernes 22, cuando vengan los mayores de Ciclos (y de Bachillerato en el recreo) a enseñarnos magia, canciones o cuentos; y el jueves 28, el día de nuestra graduación. Además, coloreamos una banderita de Don Bosco para salir con ella en el pasacalles del viernes 29.
 
 **Hablamos.** ¿Cómo nos habla Dios a nosotros? (Por los papás, las seños, los amigos…)

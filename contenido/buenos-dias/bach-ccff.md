@@ -10,6 +10,8 @@ Textos breves con más fondo, una pregunta personal y un momento de silencio. Un
 
 **Guiño a Don Bosco.** La vocación de Juan Bosco empezó en un sueño a los nueve años, pero tardó muchos años en entenderlo. Estas tres semanas recorremos su vida, y vosotros sois los maestros de magos: los que enseñan.
 
+**Vídeo.** Para empezar, podemos ver el [vídeo de presentación](video/escuela-magia-alumnado.mp4) de la Escuela de Magia (minuto y medio).
+
 **Lo que vamos a hacer.** Estas tres semanas sois los maestros de magos. El viernes 15, en la tutoría, dibujáis el estandarte; en Ciclos, cada clase prepara además lo que llevará a su clase madrina de Infantil, y en Bachillerato los voluntarios se organizan. El viernes 22 bajáis a Infantil (Bachillerato, en el recreo) y recibís el diploma de maestro de magos. El lunes 25 votamos el estandarte de la clase y el viernes 29 sale en el pasacalles.
 
 **Para pensar.** Estáis tomando decisiones sobre vuestro futuro. ¿Quién es mi «Elí», la persona que me ayuda a discernir?
