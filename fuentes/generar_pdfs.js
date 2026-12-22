@@ -1,5 +1,5 @@
 // Genera los PDF de recursos/ en pdf/ (A4 exacto) y comprueba que nada se sale de su hoja.
-// Uso (desde la raíz, con un servidor local en el puerto 8765):  python3 -m http.server 8765 & node fuentes/generar_pdfs.js
+// Uso (desde la raíz, con un servidor local en el puerto 8765):  python3 -m http.server 8765 & node fuentes/generar_pdfs.js [filtro]   (p. ej. carteles-mago)
 const {chromium} = require('playwright');
 const path = require('path'), fs = require('fs');
 const R = path.resolve(__dirname, '..'), BASE = 'http://localhost:8765/';
@@ -24,11 +24,12 @@ const TAREAS = [
 ];
 (async () => {
   fs.mkdirSync(path.join(R, 'pdf'), {recursive: true});
-  const b = await chromium.launch(); const p = await b.newPage({viewport: {width: 1400, height: 1000}});
+  const b = await chromium.launch(), filtro = process.argv[2] || '', cola = TAREAS.filter(t => t[1].includes(filtro));
   let problemas = 0;
-  for (const [url, nombre] of TAREAS) {
+  await Promise.all([1, 2, 3, 4].map(async () => { const p = await b.newPage({viewport: {width: 1400, height: 1000}});
+  while (cola.length) { const [url, nombre] = cola.shift();
     await p.goto(BASE + url, {waitUntil: 'networkidle'});
-    await p.evaluate(() => document.fonts.ready);
+    await p.evaluate(() => document.fonts.ready); await p.evaluate(() => typeof despejar === 'function' ? despejar() : 0);
     await p.emulateMedia({media: 'print'});
     const fuera = await p.evaluate(() => {
       const malos = [];
@@ -52,8 +53,8 @@ const TAREAS = [
     await p.pdf({path: path.join(R, 'pdf', nombre + '.pdf'), preferCSSPageSize: true, printBackground: true});
     await p.emulateMedia({media: 'screen'});
     console.log('✓', nombre);
-  }
+  }}));
   await b.close();
-  require('child_process').execSync('python3 ' + path.join(__dirname, 'generar_mosaico.py'), {stdio: 'inherit'});
+  if (!filtro) require('child_process').execSync('python3 ' + path.join(__dirname, 'generar_mosaico.py'), {stdio: 'inherit'});
   if (problemas) { console.log(problemas, 'documentos con contenido fuera de la hoja'); process.exitCode = 1; }
 })();

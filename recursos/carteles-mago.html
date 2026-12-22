@@ -46,12 +46,13 @@
 </div>
 <div class="ayuda">Carteles en <b>A3 vertical</b> con la estética del pórtico. Cada profesor elige el que quiera para su clase o su pasillo. Descarga el PDF e imprímelo a tamaño real (100 %) en A3; si solo hay A4, la impresora lo reduce sin cortar nada. El último es para colorear.</div>
 <div class="envoltorio" id="hojas"></div>
+<script src="confeti.js"></script>
 <script>
 const DB='../img/donbosco-mago-cuerpo.png', LOGO='../img/logo-nervion.png', ACC=n=>`../img/accesorios/${n}.png`;
 const col=t=>t.split('').map(ch=>ch===' '?' ':`<span>${ch}</span>`).join('');
 const pie=(c='')=>`<div class="pie"><div class="esc">Escuela de Magia de Don Bosco<small>Del 11 al 28 de enero de 2027 · Aquí y ahora</small></div><img src="${LOGO}" alt="Salesianas Nervión"></div>`;
 function confeti(semilla){let s=semilla,h='';const r=()=>(s=(s*9301+49297)%233280)/233280;const C=['#1fa2b3','#f0b400','#7cb82f','#ee6a1f'];
-  for(let i=0;i<26;i++){const d=3+r()*5;h+=`<i style="left:${12+r()*265}mm;top:${12+r()*390}mm;width:${d}mm;height:${d}mm;background:${C[i%4]}"></i>`}return `<div class="confeti">${h}</div>`;}
+  for(let i=0;i<44;i++){const d=3+r()*5;h+=`<i style="left:${12+r()*265}mm;top:${12+r()*390}mm;width:${d}mm;height:${d}mm;background:${C[i%4]}"></i>`}return `<div class="confeti">${h}</div>`;}
 const CARTELES=[
  {id:'lema',tit:'La alegría tiene truco',html:()=>`<div class="hoja a3v cm" style="--c:#3490b0;--ci:#22708c">${confeti(7)}<div class="marco"></div>
    <img class="tit-img" style="top:24mm" src="../img/titulo-alegria-truco.png" alt="La alegría tiene truco">
@@ -90,7 +91,8 @@ const CARTELES=[
    <img class="db" style="top:126mm;height:240mm" src="../img/donbosco-colorear-cuerpo.png" alt="Don Bosco mago para colorear">
    <div class="nombre-linea">Lo ha coloreado:</div></div>`},
 ];
-function pintar(id){const L=id?CARTELES.filter(c=>c.id===id):CARTELES;document.getElementById('hojas').innerHTML=L.map(c=>c.html()).join('');
+const despejar=()=>document.fonts.ready.then(()=>Promise.all([...document.images].map(i=>i.decode().catch(()=>{})))).then(()=>document.querySelectorAll('.cm').forEach(h=>limpiarConfeti(h,'.confeti i')));
+function pintar(id){const L=id?CARTELES.filter(c=>c.id===id):CARTELES;document.getElementById('hojas').innerHTML=L.map(c=>c.html()).join('');despejar();
   document.getElementById('pdf').href='../pdf/carteles-mago-'+(id||'todos')+'.pdf';
   document.querySelectorAll('#filtros button').forEach(b=>b.classList.toggle('activo',(b.dataset.id||'')===(id||'')));}
 document.getElementById('filtros').innerHTML='<button data-id="">Todos</button>'+CARTELES.map((c,i)=>`<button data-id="${c.id}">${i+1}. ${c.tit}</button>`).join('');

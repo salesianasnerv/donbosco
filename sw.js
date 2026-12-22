@@ -1,5 +1,5 @@
 // Generado por fuentes/generar_sw.py: no editar a mano.
-const VERSION = "donbosco-v39";
+const VERSION = "donbosco-v40";
 const ARCHIVOS = [
   "./",
   "./index.html",
@@ -24,6 +24,7 @@ const ARCHIVOS = [
   "./recursos/trucos.html",
   "./recursos/recursos.css",
   "./recursos/ajustar.js",
+  "./recursos/confeti.js",
   "./recursos/laminas.js",
   "./recursos/trucos.js",
   "./img/donbosco-colorear-cuerpo.png",

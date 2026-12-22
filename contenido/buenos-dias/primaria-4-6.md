@@ -10,7 +10,7 @@ Historias con algo más de detalle, una noticia, un vídeo a la semana y dinámi
 
 **Guiño a Don Bosco.** A Juanito Bosco, con nueve años, Dios le habló en un sueño que marcó toda su vida. Estas semanas recorremos su vida en tres etapas: niño, joven y sacerdote. Y vosotros sois los magos de su Escuela de magia.
 
-**Vídeo.** Para empezar, podemos ver el [vídeo de presentación](video/escuela-magia-alumnado.mp4) de la Escuela de Magia (minuto y medio).
+**Vídeo.** Para empezar, podemos ver el [vídeo de presentación](video/escuela-magia-alumnado.mp4) de la Escuela de Magia (poco más de un minuto).
 
 **Lo que vamos a hacer.** Estas tres semanas sois magos de la Escuela de Don Bosco. Hoy recibís el carnet de mago: os dibujáis en el recuadro y escribís vuestro nombre de mago. Tendrá tres sellos: el viernes 15, el viernes 22 (cuando vengan a clase los maestros de magos de 3º y 4º de ESO) y el jueves 28, el día de la graduación. Cada semana aprendéis un truco con mensaje. La semana que viene dibujáis el estandarte de la clase, el lunes 25 lo votamos y el viernes 29 sale en el pasacalles.
 
