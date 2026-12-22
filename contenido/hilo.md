@@ -14,15 +14,3 @@ Juanito Bosco aprendió de los saltimbanquis de las ferias trucos de magia, jueg
 **Nombre y lema.** «Escuela de Magia de Don Bosco», con el subtítulo «La alegría tiene truco».
 
 **Aclaración pastoral.** Es magia de ilusionismo, es decir, habilidad, ingenio y práctica, nunca nada esotérico. Conviene decirlo así a las familias desde el principio.
-
-## Hilo conductor: los tres grados de la Escuela de magia
-
-Cada etapa es un grado, y cada grado coincide con una etapa de la vida de Don Bosco que se cuenta en los Buenos días. Así el colegio entero «recorre» su vida.
-
-| Grado | Quién | Como Don Bosco... | Qué consiguen |
-| --- | --- | --- | --- |
-| Aprendices de mago | Infantil | De niño, Juanito miraba a los saltimbanquis y aprendía (infancia) | Carnet de aprendiz de mago, con 3 sellos |
-| Magos | Primaria | De joven, Juan usaba sus trucos para reunir a sus amigos y llevarlos hacia el bien (adolescencia y juventud) | Carnet de mago, con 3 sellos |
-| Maestros de magos | ESO, Bachillerato y CCFF | De sacerdote, Don Bosco enseñó a otros a educar y fundó los salesianos y, con Madre Mazzarello, las Hijas de María Auxiliadora (sacerdote y fundador) | Diploma de maestro de magos al presentar su trabajo el día 22 |
-
-El lema une los tres grados: aprender, practicar y enseñar, siempre para alegrar a otros. El carnet o el diploma es el único símbolo de la campaña; no hay más símbolos de aula.

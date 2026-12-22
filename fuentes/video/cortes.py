@@ -37,5 +37,24 @@ def cortes(tipo):
         if mejor is None or c < mejor[0]: mejor=(c,cam)
     M = dict(mejor[1]); fin = [k+1 for k,t in enumerate(T) if t[2]][:-1]
     assert all(f in M for f in fin), 'algún final de párrafo no tiene pausa'
+    # anclas (letras leídas, segundo en que vuelve la voz) para situar cualquier palabra
+    global ANCLAS; ANCLAS = [(0, 0.0)] + [(acc[a], Q[j][0]+Q[j][1]/2) for a,j in mejor[1]] + [(acc[m], dur)]
     return [0.0]+[Q[M[f]][0] for f in fin]+[dur], [Q[M[f]][1] for f in fin], mejor[0]
+def momentos(tipo, cuts):
+    """Segundo (desde el inicio de su escena) en que se dice cada texto data-cue de video.html."""
+    import bisect
+    cortes(tipo); L = lambda t: sum(len(re.sub(r'\W','',x))+1 for x in re.findall(r'[^.!?…:,]+[.!?…:,]*', t) if re.search(r'\w', x))
+    paras = [p for p in open(f'guion-{tipo}.txt', encoding='utf8').read().split('\n') if p.strip()]
+    claves = set(re.findall(r"'((?:El|Y|Infantil|si|ponen|Durante|Martes|Los|La|y) [^'<>$]*)'\]", open('video.html', encoding='utf8').read())) | {'Durante la semana'}
+    out = {}; base = 0
+    for i, p in enumerate(paras):
+        for c in claves:
+            k = p.lower().find(c.lower())
+            if k < 0: continue
+            n = base + L(p[:k]); j = bisect.bisect_right([a for a,_ in ANCLAS], n) - 1
+            (a0,t0),(a1,t1) = ANCLAS[j], ANCLAS[min(j+1, len(ANCLAS)-1)]
+            t = t0 + (n-a0)/max(1,a1-a0)*(t1-t0) - cuts[i]
+            out.setdefault(i, {})[c] = round(max(.2, t), 2)
+        base += L(p)
+    return out
 if __name__ == '__main__': print(cortes(sys.argv[1]))

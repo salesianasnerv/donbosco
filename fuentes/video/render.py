@@ -3,18 +3,19 @@ Necesita: servidor local en :8765 desde la raíz del repo, guion-<tipo>.txt (un 
 La música de fondo se sintetiza con musica.py y baja sola cuando suena la voz.
 Los cortes de escena salen de cortes.py."""
 import sys, subprocess, json, os, shutil
-from cortes import cortes
+from cortes import cortes, momentos
 tipo = sys.argv[1]; FPS = 20
 cuts = cortes(tipo)[0]; dur = cuts[-1]; cuts[-1] = dur + 2.5
 print('cortes', [round(c,1) for c in cuts])
 json.dump(cuts, open(f'cortes-{tipo}.json','w'))
+cues = momentos(tipo, cuts); json.dump(cues, open(f'cues-{tipo}.json','w'), ensure_ascii=False, indent=1)
 fr = f'/tmp/frames-{tipo}'; shutil.rmtree(fr, ignore_errors=True); os.makedirs(fr)
 cola = []
 for i in range(len(cuts)-1):
     cola += [(i, f/FPS) for f in range(round((cuts[i+1]-cuts[i])*FPS))]
 js = f'''const {{chromium}}=require('playwright');(async()=>{{const b=await chromium.launch();const Q={json.dumps(cola)},P={min(4, os.cpu_count())};
 await Promise.all([...Array(P).keys()].map(async w=>{{const p=await b.newPage({{viewport:{{width:1920,height:1080}}}});
-await p.goto('http://localhost:8765/fuentes/video/video.html?v={tipo}',{{waitUntil:'networkidle'}});await p.evaluate(()=>document.fonts.ready.then(limpiar));
+await p.goto('http://localhost:8765/fuentes/video/video.html?v={tipo}',{{waitUntil:'networkidle'}});await p.evaluate(C=>document.fonts.ready.then(()=>{{ponCues(C);limpiar()}}),{json.dumps(cues)});
 for(let n=w;n<Q.length;n+=P){{await p.evaluate(q=>verEn(...q),Q[n]);await p.screenshot({{path:'{fr}/'+String(n).padStart(5,'0')+'.jpg',type:'jpeg',quality:85}});}}}}));await b.close();}})()'''
 open('/tmp/r-'+tipo+'.js','w').write(js)
 subprocess.run(['node','/tmp/r-'+tipo+'.js'],check=True,cwd='/home/user/donbosco')

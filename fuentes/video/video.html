@@ -20,6 +20,25 @@ h1 span{color:var(--ci,#22708c)}
 .logo{position:absolute;right:80px;bottom:66px;height:90px}
 @keyframes baila{0%,100%{transform:rotate(-2.2deg)}50%{transform:rotate(2.2deg)}}
 .b{transform-origin:50% 95%;animation:baila 1.8s ease-in-out infinite}
+/* calendario */
+.cal{position:absolute;left:80px;right:80px;top:158px;display:grid;grid-template-columns:150px repeat(5,1fr);gap:12px}
+.cal .h{font:800 32px "Fira Sans Condensed";color:#5c544b;text-align:center;letter-spacing:.06em;text-transform:uppercase}
+.cal .s{border-radius:20px;background:var(--w);color:#fff;font:800 46px/1 "Fira Sans Condensed";display:flex;flex-direction:column;justify-content:center;align-items:center;gap:8px;text-align:center}
+.cal .s small{font:600 23px "Fira Sans"}
+.cal .d{background:#fff;border-radius:20px;border-top:9px solid var(--w);box-shadow:0 5px 16px rgba(0,0,0,.09);padding:10px 12px;height:228px}
+.cal .d>b{display:block;font:800 34px/1 "Fira Sans Condensed";color:var(--w);margin-bottom:8px}
+.cal .k{border-radius:11px;padding:6px 11px;margin-bottom:7px;font:600 23px/1.16 "Fira Sans";color:#fff}
+.k.bbdd{background:#22708c}.k.magia{background:#b4500f}.k.est{background:#4f7a14}.k.fie{background:#b8326c}
+.cal .off{opacity:.32}
+.gran{position:absolute;left:80px;right:80px;top:215px;display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+.gran .d{background:#fff;border-radius:26px;border-top:14px solid var(--w);box-shadow:0 8px 22px rgba(0,0,0,.1);padding:18px;height:660px}
+.gran .cab{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:14px}
+.gran .d small{font:700 30px "Fira Sans Condensed";color:#5c544b;text-transform:uppercase;letter-spacing:.05em}
+.gran .cab b{font:800 78px/1 "Fira Sans Condensed";color:var(--w)}
+.gran .k{border-radius:16px;padding:13px 16px;margin-bottom:13px;font:600 31px/1.17 "Fira Sans";color:#fff}
+.gran .k i{display:block;font:700 21px "Fira Sans Condensed";letter-spacing:.08em;text-transform:uppercase;opacity:.92}
+.ley{position:absolute;left:90px;bottom:78px;display:flex;gap:26px;font:600 28px "Fira Sans"}
+.ley span{display:flex;align-items:center;gap:10px}.ley i{width:28px;height:28px;border-radius:8px}
 /* animaciones (se controlan desde render.js con currentTime) */
 @keyframes entra{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
 @keyframes zoom{from{transform:scale(1)}to{transform:scale(1.08)}}
@@ -66,6 +85,45 @@ const estandarte=()=>`<div style="--c:#7cb82f;--ci:#5d8a1c">${conf(30,21)}<div c
  <h1 class="a e" style="left:0;right:0;top:90px;text-align:center">Cada clase, <span>su estandarte</span></h1>
  ${['primaria','eso','ccff'].map((n,i)=>`<img class="a p" style="left:${330+i*440}px;top:240px;width:380px;height:538px;object-fit:contain;animation-delay:${.6+i*.7}s" src="${I}estandartes/${n}.jpg">`).join('')}
  <div class="a e mano" style="left:0;right:0;top:840px;text-align:center" ${D(2.8)}>¡Y sale a la calle en el pasacalles!</div>${LOGO}</div>`;
+// Calendario del profesorado. [día, tipo, texto corto (mes), texto largo (semana), palabras del guion en las que aparece]
+const TIPO={bbdd:'Buenos días',magia:'Escuela de magia',est:'Estandarte',fie:'Fiesta'}, COL={bbdd:'#22708c',magia:'#b4500f',est:'#4f7a14',fie:'#b8326c'};
+const SEMS=[
+ {n:'1ª',f:'11-15 ene',t:'Infancia de Don Bosco',c:'#3490b0',d0:11,k:[
+  [11,'bbdd','Presentación y vídeo','Presentamos la campaña con el vídeo','El lunes once'],
+  [11,'magia','Carnet y truco 1','Infantil y Primaria: carnet y primer truco','Infantil y Primaria reciben'],
+  [15,'magia','1er sello','Infantil y Primaria: primer sello','El viernes quince'],
+  [15,'est','Mayores: dibujo en tutoría','ESO, Bach. y CCFF: dibujan en la tutoría','Y ese mismo viernes'],
+  [15,'magia','','Opcional: preparan algo para el 22','si quieren']]},
+ {n:'2ª',f:'18-22 ene',t:'Adolescencia y juventud',c:'#8a9000',d0:18,k:[
+  [18,'magia','Truco 2','Infantil y Primaria: segundo truco','El lunes dieciocho'],
+  ...[18,19,20,21].map(d=>[d,'est','Dibujos y banderitas','','Durante la semana']),
+  [22,'magia','Los mayores bajan: 2º sello y diploma','Los mayores bajan con los pequeños','Y el viernes veintidós'],
+  [22,'magia','','Segundo sello y diploma','ponen el segundo sello']]},
+ {n:'3ª',f:'25-29 ene',t:'Sacerdote y fundador',c:'#e0621c',d0:25,k:[
+  [25,'magia','Truco 3','Infantil y Primaria: tercer truco','El lunes veinticinco'],
+  [25,'est','Votación','Cada clase vota su estandarte','y cada clase vota'],
+  [26,'est','Ampliar a A3','El tutor lo amplía a A3','Martes y miércoles'],
+  [27,'est','Imprimir','Se imprime y se plastifica','Martes y miércoles'],
+  [28,'magia','Graduación: 3er sello','Graduación: tercer sello y carnet firmado','El jueves veintiocho'],
+  [29,'fie','Celebración y pasacalles','Nuestra celebración y el pasacalles','Y el viernes veintinueve']]}];
+const DS=['Lunes','Martes','Miércoles','Jueves','Viernes'];
+const leyenda=(t)=>`<div class="ley">${t.map(k=>`<span><i style="background:${COL[k]}"></i>${TIPO[k]}</span>`).join('')}</div>`;
+const semana=(w)=>{const S=SEMS[w];return `<div style="--c:${S.c};--ci:${S.c}"><div class="marco"></div>
+ <h1 class="a e" style="left:100px;top:85px">${S.n} semana · <span>${S.t}</span></h1>
+ <div class="gran">${DS.map((n,i)=>{const d=S.d0+i;return `<div class="d p" style="--w:${S.c};animation-delay:${.3+i*.12}s"><div class="cab"><small>${n}</small><b>${d}</b></div>
+  ${d===29||d===11?'':`<div class="k bbdd">Buenos días</div>`}${S.k.filter(x=>x[0]===d&&x[3]).map(x=>`<div class="k ${x[1]} p" data-cue="${x[4]}"><i>${TIPO[x[1]]}</i>${x[3]}</div>`).join('')}</div>`}).join('')}</div>
+ ${w===1?`<div class="a k-ancho p" data-cue="Durante la semana" style="left:98px;width:1370px;top:660px;background:${COL.est};color:#fff;border-radius:20px;padding:22px 30px;font:600 36px/1.25 'Fira Sans'"><b style="font-family:'Fira Sans Condensed'">DURANTE LA SEMANA · ESTANDARTE</b><br>Primaria dibuja su estandarte · Infantil colorea sus banderitas</div>`:''}
+ ${leyenda(w===2?['bbdd','magia','est','fie']:['bbdd','magia','est'])}${LOGO}</div>`};
+const mes=()=>`<div style="--c:#3490b0"><div class="marco"></div>
+ <h1 class="a e" style="left:0;right:0;top:66px;text-align:center;font-size:78px">El calendario, <span>completo</span></h1>
+ <div class="cal"><div></div>${DS.map(n=>`<div class="h">${n}</div>`).join('')}
+ ${SEMS.map((S,w)=>`<div class="s p" style="--w:${S.c};animation-delay:${.2+w*.4}s">${S.n}<small>semana</small></div>`+DS.map((n,i)=>{const d=S.d0+i;return `<div class="d p" style="--w:${S.c};animation-delay:${.3+w*.4+i*.06}s"><b>${d}</b>${d===29?'':'<div class="k bbdd">Buenos días</div>'}${S.k.filter(x=>x[0]===d&&x[2]).map(x=>`<div class="k ${x[1]}">${x[2]}</div>`).join('')}</div>`}).join('')).join('')}</div>
+ ${leyenda(['bbdd','magia','est','fie'])}${LOGO}</div>`;
+const partes=()=>`<div style="--c:#7cb82f">${conf(20,9)}<div class="marco"></div>
+ <h1 class="a e" style="left:0;right:0;top:90px;text-align:center">Tres partes <span>a la vez</span></h1>
+ ${[['Buenos días','Cada mañana','#22708c','carteles/semana1.jpg','Los Buenos días'],['Escuela de magia','Un truco cada semana','#b4500f','donbosco-mago-varita.png','La Escuela de magia'],['Estandarte','Uno por clase','#4f7a14','estandartes/primaria.jpg','Y el estandarte']].map((x,i)=>`<div class="tarj p" data-cue="${x[4]}" style="--t:${x[2]};left:${150+i*560}px;top:260px;width:500px"><img style="width:440px;object-fit:contain" src="${I}${x[3]}"><b>${x[0]}</b><small>${x[1]}</small></div>`).join('')}${LOGO}</div>`;
+// Tiempos de aparición según la voz: los calcula render.py (cues-<tipo>.json)
+window.ponCues=(C)=>document.querySelectorAll('.esc').forEach((e,i)=>e.querySelectorAll('[data-cue]').forEach(x=>{const t=(C[i]||{})[x.dataset.cue];if(t==null)throw Error('sin tiempo: '+x.dataset.cue);x.style.animationDelay=t+'s'}));
 const ESCENAS={
  alumnado:[titulo('Del 11 al 28 de enero'),
   foto(I+'vida/03-saltimbanqui.jpg','Juanito Bosco','Aprendió trucos para alegrar a sus amigos y acercarlos a Dios','#3490b0','#22708c',I+'vida/05-sociedad-alegria.jpg',18),
@@ -73,13 +131,9 @@ const ESCENAS={
   acc('Un truco cada semana','y tres sellos en tu carnet de mago'),
   estandarte(),
   fin('¿Preparados? ¡Varita en mano!')],
- profesorado:[titulo('Del 11 al 28 de enero'),
-  foto(I+'vida/03-saltimbanqui.jpg','La idea','Juanito usaba sus trucos para reunir a sus amigos y acercarlos a Dios','#3490b0','#22708c',I+'vida/09-valdocco.jpg',8),
-  lista('Parte 1 · <span>Buenos días</span>',[['1ª semana','Infancia de Don Bosco','#3490b0'],['2ª semana','Adolescencia y juventud','#9aa000'],['3ª semana','Sacerdote y fundador','#ee712a'],['Los lunes','Palabra de Dios, con un guiño a Don Bosco','#22708c']],'#3490b0'),
-  grados('Parte 2 · Escuela de magia'),
-  lista('Tres fechas <span>clave</span>',[['Viernes 15','Tutoría: los mayores dibujan el estandarte y preparan algo','#3490b0'],['Viernes 22','Bajan a su clase madrina: 2º sello y diploma','#9aa000'],['Jueves 28','Graduación en cada clase: 3er sello','#ee712a']],'#ee712a'),
-  lista('Parte 3 · <span>Estandarte</span>',[['Dibujo','Cada alumno, en la plantilla','#3490b0'],['Lunes 25','La clase vota su dibujo','#9aa000'],['26-27','El tutor lo amplía a A3','#ee712a'],['Viernes 29','Fiesta de Don Bosco y pasacalles','#d94f8a']],'#7cb82f'),
-  recursos(),
+ profesorado:[titulo('Del 11 al 29 de enero'),
+  foto(I+'vida/03-saltimbanqui.jpg','La idea','Juanito usaba sus trucos para reunir a sus amigos y acercarlos a Dios','#3490b0','#22708c',I+'vida/09-valdocco.jpg',6),
+  partes(),semana(0),semana(1),semana(2),mes(),recursos(),
   fin('«Estad siempre alegres»<br>San Juan Bosco')]};
 document.body.innerHTML=ESCENAS[tipo].map((h,i)=>`<section class="esc" id="e${i}">${h}</section>`).join('');
 const cajas=e=>[...e.querySelectorAll('img,h1,.chip,.mano,.tarj,.lin')].map(x=>{const g=document.createRange();g.selectNodeContents(x);const q=x.matches('h1,.mano')?g.getBoundingClientRect():x.getBoundingClientRect();return q});

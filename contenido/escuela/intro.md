@@ -1,10 +1,4 @@
-Además de los Buenos días, la Escuela de magia convierte el colegio en una escuela de magos. Cada etapa tiene su grado:
-
-| Grado | Quiénes | Qué hacen |
-| --- | --- | --- |
-| Aprendices de mago | Infantil | Un truco y un reto cada semana; ganan tres sellos en su carnet |
-| Magos | Primaria | Un truco con mensaje cada semana; ganan tres sellos en su carnet |
-| Maestros de magos | ESO, Bachillerato y CCFF | Preparan algo y se lo enseñan a los pequeños; reciben un diploma |
+Además de los Buenos días, el colegio se convierte en una escuela de magos: los pequeños aprenden un truco cada semana y los mayores preparan algo para enseñárselo.
 
 **Los tres momentos clave**
 

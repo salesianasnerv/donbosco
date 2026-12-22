@@ -5,7 +5,7 @@ contenido/
   hilo.md                      pestaña «Hilo conductor»
   organizacion.md              materiales y decisiones (dentro de «Hilo conductor»)
   buenos-dias/intro.md + una por etapa (# = semana, ## = día)
-  escuela/intro.md + una por etapa
+  escuela/grados.md (los tres grados) + intro.md + una por etapa
   estandarte/intro.md + una por etapa
 """
 import re, html, pathlib, sys, markdown
@@ -288,7 +288,9 @@ for clave, nombre, carpeta, etapas in PESTANAS:
                 cont += f'<div class="subpanel" data-sub="{e}">{cuerpo_e}</div>'
             else:
                 cont += f'<div class="subpanel" data-sub="{e}"><section class="tarjeta"><h2>{html.escape(n)}</h2>{cuerpo_e}</section></div>'
-        cuerpo = (f'<details class="tarjeta intro"><summary>Cómo funciona esta parte</summary>{md(leer(carpeta + "/intro.md"))}</details>'
+        grados = (f'<details class="tarjeta plegable" open><summary>Los tres grados</summary><div class="plegable-c">{md(leer(carpeta + "/grados.md"))}</div></details>'
+                  if carpeta == "escuela" else "")
+        cuerpo = (f'{grados}<details class="tarjeta intro"><summary>Cómo funciona esta parte</summary>{md(leer(carpeta + "/intro.md"))}</details>'
                   f'<nav class="etapas">{sub}</nav>{cont}')
     paneles.append(f'<div class="panel" id="panel-{clave}"><h1 class="titulo-parte">{html.escape(nombre)}</h1>{cuerpo}</div>')
 
