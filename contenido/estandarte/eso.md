@@ -2,7 +2,7 @@
 
 En la tutoría del **viernes 15** todos hacen su dibujo para el estandarte. En la misma hora, de forma **opcional**, los grupos que quieran empiezan lo que llevarán el día 22 a su clase madrina de Primaria (ver Parte 2).
 
-<div class="galeria"><figure><a href="recursos/estandarte.html#plantilla"><img src="img/estandartes/vista-plantilla.jpg" alt="Plantilla del estandarte (A4)" loading="lazy"></a><figcaption><a href="recursos/estandarte.html#plantilla">Plantilla del estandarte (A4)</a></figcaption></figure><figure><a href="recursos/estandarte.html#ejemplos"><img src="img/estandartes/vista-propuestas.jpg" alt="Tres maneras de llevarlo" loading="lazy"></a><figcaption><a href="recursos/estandarte.html#ejemplos">Tres maneras de llevarlo</a></figcaption></figure></div>
+<div class="galeria"><figure><a href="recursos/estandarte.html#plantilla"><img src="img/estandartes/vista-plantilla.jpg?v=2" alt="Plantilla del estandarte (A4)" loading="lazy"></a><figcaption><a href="recursos/estandarte.html#plantilla">Plantilla del estandarte (A4)</a></figcaption></figure><figure><a href="recursos/estandarte.html#ejemplos"><img src="img/estandartes/vista-propuestas.jpg?v=2" alt="Tres maneras de llevarlo" loading="lazy"></a><figcaption><a href="recursos/estandarte.html#ejemplos">Tres maneras de llevarlo</a></figcaption></figure></div>
 
 | Semana | Qué se hace |
 | --- | --- |

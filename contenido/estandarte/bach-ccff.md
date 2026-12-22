@@ -2,7 +2,7 @@
 
 Aunque en Bachillerato bajar el día 22 es voluntario, **cada clase de Bachillerato y de CCFF tiene también su estandarte** para el pasacalles. Se dibuja en la tutoría del viernes 15, en la plantilla común.
 
-<div class="galeria"><figure><a href="recursos/estandarte.html#plantilla"><img src="img/estandartes/vista-plantilla.jpg" alt="Plantilla del estandarte (A4)" loading="lazy"></a><figcaption><a href="recursos/estandarte.html#plantilla">Plantilla del estandarte (A4)</a></figcaption></figure><figure><a href="recursos/estandarte.html#ejemplos"><img src="img/estandartes/vista-propuestas.jpg" alt="Tres maneras de llevarlo" loading="lazy"></a><figcaption><a href="recursos/estandarte.html#ejemplos">Tres maneras de llevarlo</a></figcaption></figure></div>
+<div class="galeria"><figure><a href="recursos/estandarte.html#plantilla"><img src="img/estandartes/vista-plantilla.jpg?v=2" alt="Plantilla del estandarte (A4)" loading="lazy"></a><figcaption><a href="recursos/estandarte.html#plantilla">Plantilla del estandarte (A4)</a></figcaption></figure><figure><a href="recursos/estandarte.html#ejemplos"><img src="img/estandartes/vista-propuestas.jpg?v=2" alt="Tres maneras de llevarlo" loading="lazy"></a><figcaption><a href="recursos/estandarte.html#ejemplos">Tres maneras de llevarlo</a></figcaption></figure></div>
 
 | Semana | Qué se hace |
 | --- | --- |
