@@ -224,7 +224,7 @@ Bachillerato tiene menos tiempo (sobre todo 2º). Como el resto de mayores, prep
 - **Jurado del concurso:** un grupo de 1º valora con Pastoral los trabajos de todas las categorías.
 - **2º Bachillerato, participación voluntaria:** pueden bajar a Infantil el día 22 como monitores.
 - **Buenos días con más fondo:** el Sistema Preventivo (razón, religión y amor), la alegría como estilo de vida y no como evasión, y el «truco» de Don Bosco: ganarse el corazón para poder educar. Textos breves de las Memorias del Oratorio.
-- **Reflexión personal:** «¿Cuál es mi talento y para quién lo uso?». Puede hacerse en la urna de compromisos, como en «Presente».
+- **Reflexión personal:** «¿Cuál es mi talento y para quién lo uso?».
 - **Reto:** dedicar una hora de la semana a enseñar o acompañar a alguien más pequeño (hermanos, primos, alumnos del cole).
 
 ### CCFF · Tu oficio también es magia
@@ -285,7 +285,7 @@ Como la tutoría del 15 es solo una hora, conviene que el profesorado tenga ante
 
 | Material | Para quién | Notas |
 | --- | --- | --- |
-| Guía de la campaña (PDF) | Profesorado | Mismo formato que la de «Presente» |
+| Guía de la campaña (PDF) | Profesorado | Para el claustro |
 | Buenos días por etapa (Word y PDF) | Tutores | 14 días lectivos: 5 + 5 + 4 |
 | Láminas de la vida de Don Bosco | Todas las clases | Una por episodio, para los cuentos de Infantil y Primaria |
 | Carnets de aprendiz de mago y de mago | Infantil y Primaria | Tamaño tarjeta, 8 por A4 |
@@ -298,7 +298,7 @@ Como la tutoría del 15 es solo una hora, conviene que el profesorado tenga ante
 
 **Vídeos.** Un vídeo de presentación y tutoriales animados de 4 a 6 trucos, con manos ilustradas y voz de Alma (castellano) en ElevenLabs. Sin grabar a alumnos ni profesores. Máximo uno por semana en los Buenos días.
 
-**Web.** Una web como la de «Presente», con pestañas de Campaña, Buenos días por etapas, Escuela de magia, Trucos y Espacios comunes, instalable en el móvil. Cada truco tendría su página con la ficha y el vídeo, para que los mayores la consulten desde el iPad mientras ensayan.
+**Web.** Una web con pestañas de Campaña, Buenos días por etapas, Escuela de magia, Trucos y Espacios comunes, instalable en el móvil. Cada truco tendría su página con la ficha y el vídeo, para que los mayores la consulten desde el iPad mientras ensayan.
 
 **Jueves 28 · Cierre de la campaña en clase.** Último Buenos días con el anuncio de los ganadores del concurso. Graduación en clase: Infantil recibe el carnet de aprendiz de mago y Primaria el de mago, firmados.
 

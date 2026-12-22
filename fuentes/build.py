@@ -70,7 +70,7 @@ def buenos_dias(texto, etapa, nombre_etapa):
     """# Semana → bloque con color; ## Día → tarjeta con inicio, contenido y final, y descargas."""
     partes = re.split(r"^# (.+)$", texto, flags=re.M)
     salida = (f'<div class="dlbar"><div><strong>Buenos días de {html.escape(nombre_etapa)} en papel</strong>'
-              f'<small>Con el formato de los de Adviento. Cada día empieza en página nueva. También hay un documento por semana y otro por día.</small></div>'
+              f'<small>Cada día empieza en página nueva. También hay un documento por semana y otro por día.</small></div>'
               f'{descargas(etapa, "completo", "dl big")}</div>')
     salida += md(partes[0])
     cal = '<p class="cal-t">Calendario</p><div class="cal"><div class="cal-h"><span>L</span><span>M</span><span>X</span><span>J</span><span>V</span></div>'

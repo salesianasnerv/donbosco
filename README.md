@@ -1,6 +1,6 @@
 # Escuela de Magia de Don Bosco · Salesianas Nervión
 
-Web de la campaña de Don Bosco 2027 (https://donbosco-nervion.vercel.app/), con el mismo sistema visual que la web de Adviento «Presente».
+Web de la campaña de Don Bosco 2027 (https://donbosco-nervion.vercel.app/).
 
 ## Cómo se regenera
 ```
@@ -15,4 +15,4 @@ python3 fuentes/generar_iconos.py        # iconos de la app (Don Bosco mago)
 - `contenido/`: todos los textos en Markdown (hilo, Buenos días por etapa, escuela, concurso, recursos).
 - `recursos/`: páginas imprimibles (carnets, diploma, fichas de trucos en `trucos.js`, concurso, láminas en `laminas.js`).
 - `fuentes/chatgpt/`: originales de las imágenes hechas con ChatGPT (láminas y Don Bosco mago).
-- `fuentes/base-bbdd-adviento.docx`: Word de Adviento usado como base de estilos para los Buenos días.
+- `fuentes/base-bbdd.docx`: Word usado como base de estilos para los Buenos días.

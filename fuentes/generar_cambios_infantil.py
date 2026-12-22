@@ -7,7 +7,7 @@ from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
 
 R = pathlib.Path(__file__).resolve().parent.parent
-BASE = R / "fuentes" / "base-bbdd-adviento.docx"
+BASE = R / "fuentes" / "base-bbdd.docx"
 SAL = R / "descargas" / "infantil"
 AZUL = RGBColor(0x22, 0x70, 0x8C)
 

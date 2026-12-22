@@ -1,8 +1,8 @@
-"""Genera los Buenos días en Word (y PDF con LibreOffice) con el mismo formato que los de Adviento «Presente».
+"""Genera los Buenos días en Word (y PDF con LibreOffice).
 Uso (desde la raíz):  pip install python-docx markdown && python3 fuentes/generar_bbdd.py [--sin-pdf]
 Salida: descargas/<etapa>/word/*.docx y descargas/<etapa>/pdf/*.pdf
   BBDD_DonBosco_<etapa>_completo · _semana1..3 · _s1_lunes-11-ene ...
-Base de estilos: fuentes/base-bbdd-adviento.docx (un Word de Adviento: membrete «Aquí y ahora», Fira Sans y estilos propios).
+Base de estilos: fuentes/base-bbdd.docx (membrete «Aquí y ahora», Fira Sans y estilos propios).
 """
 import copy, re, sys, subprocess, pathlib, shutil
 from concurrent.futures import ThreadPoolExecutor
@@ -13,7 +13,7 @@ from enlaces import trozos, WEB
 from docx.shared import Mm
 
 R = pathlib.Path(__file__).resolve().parent.parent
-BASE = R / "fuentes" / "base-bbdd-adviento.docx"
+BASE = R / "fuentes" / "base-bbdd.docx"
 MASCOTA = R / "img" / "donbosco-mago-400.png"
 ETAPAS = [("infantil", "Infantil"), ("primaria-1-3", "Primaria 1º-3º"), ("primaria-4-6", "Primaria 4º-6º"),
           ("eso", "ESO"), ("bach-ccff", "Bachillerato y CCFF")]
@@ -28,7 +28,7 @@ PALABRA = {1: ("«Habla, Señor, que tu siervo escucha»", "1 Sam 3, 10"),
 RENOMBRA = {"Rezamos": "Oración", "Para pensar": "Para pensar", "Hablamos": "Para hablar"}
 DIAS = {"Lunes": "lunes", "Martes": "martes", "Miércoles": "miercoles", "Jueves": "jueves", "Viernes": "viernes"}
 
-# ---------- prototipos tomados del Word de Adviento ----------
+# ---------- prototipos tomados del Word base ----------
 _base = docx.Document(BASE)
 P = _base.paragraphs
 def _buscar(estilo, desde=0, texto=None):

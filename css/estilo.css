@@ -1,4 +1,4 @@
-/* Escuela de Magia de Don Bosco · mismo sistema visual que la web de Adviento «Presente» (continuidad del curso «Aquí y ahora») */
+/* Escuela de Magia de Don Bosco */
 :root{
   --bg:#f5f8f9; --surface:#fff; --ink:#1d2c33; --muted:#5a6d75; --line:#dbe5e8;
   --azul:#3490b0; --azul-ink:#22708c; --verde:#b6bc00; --verde-ink:#737800; --naranja:#ee712a; --naranja-ink:#c4531a; --amarillo:#ffc000; --amarillo-ink:#8a6800;
@@ -75,7 +75,7 @@ li{margin:.3em 0}
 li.tarea{list-style:none;position:relative}
 li.tarea::before{content:"☐";position:absolute;left:-1.3em}
 
-/* Buenos días: barra de descargas, calendario, semanas y días (como Adviento) */
+/* Buenos días: barra de descargas, calendario, semanas y días */
 .dlbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;padding:16px 18px;margin:0 0 20px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
 .dlbar strong{display:block;font:700 1rem var(--f-display)}.dlbar small{display:block;color:var(--muted);font-size:.85rem;max-width:52ch}
 .dl{display:inline-flex;gap:6px;flex-wrap:wrap}
